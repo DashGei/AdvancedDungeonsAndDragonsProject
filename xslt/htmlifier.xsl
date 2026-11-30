@@ -62,6 +62,14 @@
         </strong>
     </xsl:template>
     
+    <!--nrg: changes XML <label> to HTML <h1> for headers-->
+    <xsl:template match="label">
+        <h1>
+            <xsl:apply-templates/>
+        </h1>
+    </xsl:template>
+    
+    <!--nrg: accessing the document-->
     <xsl:variable name="glossary" as="document-node()"
         select="doc('../markup/glossary.xml')"/>
     
