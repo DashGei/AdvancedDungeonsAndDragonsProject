@@ -52,7 +52,7 @@
    </teiHeader>
    <text>
       <body>
-         <label>Magic-User</label>
+         <label>The Magic-User</label>
          <p part="N">It is absolutely essential to have high <rs type="#char_stats" ref="#int">intelligence</rs> for a character who
             is a magic-user - especially if a broad selection of spells is to be
             had, as well as the use of the highest <rs type="#char_build" ref="#level">level</rs> spells. A magic-user must
@@ -108,6 +108,312 @@
             monsters, thus ruling an area much as a noble. If this is accomplished,
             a revenue of 5 silver pieces per inhabitant per month is generated in
             the territory ruled. </p>
+         <fs type="table">
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     Experience Points
+                  </f>
+                  <f name="col">
+                     Experience <rs type="#char_build" ref="#level">Level</rs>
+                  </f>
+                  <f name="col">
+                     4-Sided Dice for Accumulated Hit Points
+                  </f>
+                  <f name="col">
+                     <rs type="#char_build" ref="#level">Level</rs> Title
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     0 - 2,500
+                  </f>
+                  <f name="col">
+                     1
+                  </f>
+                  <f name="col">
+                     1
+                  </f>
+                  <f name="col">
+                     Prestigidator
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     2,501 - 5,000
+                  </f>
+                  <f name="col">
+                     2
+                  </f>
+                  <f name="col">
+                     2
+                  </f>
+                  <f name="col">
+                     Evoker
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     5,000 - 10,000
+                  </f>
+                  <f name="col">
+                     3
+                  </f>
+                  <f name="col">
+                     3
+                  </f>
+                  <f name="col">
+                     Conjurer
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     10,001 - 22,500
+                  </f>
+                  <f name="col">
+                     4
+                  </f>
+                  <f name="col">
+                     4
+                  </f>
+                  <f name="col">
+                     Theurgist
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     22,501 - 40,000
+                  </f>
+                  <f name="col">
+                     5
+                  </f>
+                  <f name="col">
+                     5
+                  </f>
+                  <f name="col">
+                     Thaumaturgist
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     40,001 - 60,000
+                  </f>
+                  <f name="col">
+                     6
+                  </f>
+                  <f name="col">
+                     6
+                  </f>
+                  <f name="col">
+                     Magician
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     60,001 - 90,000
+                  </f>
+                  <f name="col">
+                     7
+                  </f>
+                  <f name="col">
+                     7
+                  </f>
+                  <f name="col">
+                     Enchanter
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     90,001 - 135,000
+                  </f>
+                  <f name="col">
+                     8
+                  </f>
+                  <f name="col">
+                     8
+                  </f>
+                  <f name="col">
+                     Warlock
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     135,001 - 250,000
+                  </f>
+                  <f name="col">
+                     9
+                  </f>
+                  <f name="col">
+                     9
+                  </f>
+                  <f name="col">
+                     Sorcerer
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     250,001 - 375,000
+                  </f>
+                  <f name="col">
+                     10
+                  </f>
+                  <f name="col">
+                     10
+                  </f>
+                  <f name="col">
+                     Necromancer
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     375,001 - 750,000
+                  </f>
+                  <f name="col">
+                     11
+                  </f>
+                  <f name="col">
+                     11
+                  </f>
+                  <f name="col">
+                     Wizard
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     750,001 - 1,125,000
+                  </f>
+                  <f name="col">
+                     12
+                  </f>
+                  <f name="col">
+                     11 +1
+                  </f>
+                  <f name="col">
+                     Wizard (12th <rs type="#char_build" ref="#level">level</rs>)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     1,125,001 - 1,500,000
+                  </f>
+                  <f name="col">
+                     13
+                  </f>
+                  <f name="col">
+                     11 + 2
+                  </f>
+                  <f name="col">
+                     Wizard (13th <rs type="#char_build" ref="#level">level</rs>)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     1,500,001 - 1,875,000
+                  </f>
+                  <f name="col">
+                     14
+                  </f>
+                  <f name="col">
+                     11 + 3
+                  </f>
+                  <f name="col">
+                     Wizard (14th <rs type="#char_build" ref="#level">level</rs>)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     1,875,001 - 2,250,000
+                  </f>
+                  <f name="col">
+                     15
+                  </f>
+                  <f name="col">
+                     11 + 4
+                  </f>
+                  <f name="col">
+                     Wizard (15th <rs type="#char_build" ref="#level">level</rs>)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     2,250,001 - 2,625,000
+                  </f>
+                  <f name="col">
+                     16
+                  </f>
+                  <f name="col">
+                     11 + 5
+                  </f>
+                  <f name="col">
+                     Wizard (16th <rs type="#char_build" ref="#level">level</rs>, or Mage)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     2,625,001 - 3,000,000
+                  </f>
+                  <f name="col">
+                     17
+                  </f>
+                  <f name="col">
+                     11 + 6
+                  </f>
+                  <f name="col">
+                     Wizard (17th <rs type="#char_build" ref="#level">level</rs>)
+                  </f>
+               </fs>
+            </f>
+            <f name="row">
+               <fs>
+                  <f name="col">
+                     3,000,001 - 3,375,000
+                  </f>
+                  <f name="col">
+                     18
+                  </f>
+                  <f name="col">
+                     11 + 7
+                  </f>
+                  <f name="col">
+                     Wizard (18th <rs type="#char_build" ref="#level">level</rs> or Arch-Mage)
+                  </f>
+               </fs>
+            </f>
+         </fs>
          <p resp="#nrg" part="N">This is a fake paragraph I am using to demonstrate that it can also find <rs type="#char_stats" ref="#str">strength</rs>, <rs type="#char_stats" ref="#wis">wisdom</rs>, <rs type="#char_stats" ref="#cha">charisma</rs>, and <rs type="#char_stats" ref="#con">constitution</rs>
             <rs type="#game_desc" ref="#adnd">Advanced Dungeons &amp; Dragons</rs>
          </p>

@@ -224,6 +224,7 @@ iframe {
     overflow-x: auto;
     break-inside: avoid;
     box-shadow: 0 5px 10px #2E2733;
+    max-height: 500px;
 }
 
 .styled-table tbody tr:nth-child(odd) {

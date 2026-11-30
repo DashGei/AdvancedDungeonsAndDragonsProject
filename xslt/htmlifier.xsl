@@ -48,11 +48,32 @@
        </html>
     </xsl:template> 
     
-    <!--nrg: adds in the body, currently all is formatted with <p> so no extra transformation needed -->
+    <!--nrg: adds in the body of the text -->
     <xsl:template match="p">
         <p>
             <xsl:apply-templates/>
         </p>
+    </xsl:template>
+    
+    <!--nrg: formats the tables-->
+    <xsl:template match="//fs[@type]">
+        <div class="table-scroll">
+            <table class="styled-table">
+                <xsl:apply-templates/>
+            </table>
+        </div>
+    </xsl:template>
+    
+    <xsl:template match="//f[@name='row']">
+        <tr>
+            <xsl:apply-templates/>
+        </tr>
+    </xsl:template>
+    
+    <xsl:template match="//f[@name='col']">
+        <td>
+            <xsl:apply-templates/>
+        </td>
     </xsl:template>
     
     <!--nrg: changes XML bolding to HTML bolding-->
