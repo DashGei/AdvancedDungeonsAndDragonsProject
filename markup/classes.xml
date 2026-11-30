@@ -35,7 +35,7 @@
    </teiHeader>
    <text>
       <body>
-         <label>Magic-User</label>
+         <label>The Magic-User</label>
          <p>It is absolutely essential to have high intelligence for a character who
             is a magic-user - especially if a broad selection of spells is to be
             had, as well as the use of the highest level spells. A magic-user must
@@ -91,6 +91,180 @@
             monsters, thus ruling an area much as a noble. If this is accomplished,
             a revenue of 5 silver pieces per inhabitant per month is generated in
             the territory ruled. </p>
+         <fs>
+            <f name="col1">
+               <fs>
+                  <f name="row1">
+                     Experience Points
+                  </f>
+                  <f name="row2">
+                     0 - 2,500
+                  </f>
+                  <f name="row3">
+                     2,501 - 5,000
+                  </f>
+                  <f name="row4">
+                     5,001 - 10,000
+                  </f>
+                  <f name="row5">
+                     10,001 - 22,500
+                  </f>
+                  <f name="row6">
+                     22,501 - 40,000
+                  </f>
+                  <f name="row7">
+                     40,001 - 60,000
+                  </f>
+                  <f name="row8">
+                     60,001 - 90,000
+                  </f>
+                  <f name="row9">
+                     90,001 - 135,000
+                  </f>
+                  <f name="row10">
+                     135,001 - 250,000
+                  </f>
+                  <f name="row11">
+                     250,001 - 375,000
+                  </f>
+                  <f name="row12">
+                     375,001 - 750,000
+                  </f>
+                  <f name="row13">
+                     750,001 - 1,125,000
+                  </f>
+               </fs>
+            </f>
+            <f name="col2">
+               <fs>
+                  <f name="row1">
+                     Experience Level
+                  </f>
+                  <f name="row2">
+                     1
+                  </f>
+                  <f name="row3">
+                     2
+                  </f>
+                  <f name="row4">
+                     3
+                  </f>
+                  <f name="row5">
+                     4
+                  </f>
+                  <f name="row6">
+                     5
+                  </f>
+                  <f name="row7">
+                     6
+                  </f>
+                  <f name="row8">
+                     7
+                  </f>
+                  <f name="row9">
+                     8
+                  </f>
+                  <f name="row10">
+                     9
+                  </f>
+                  <f name="row11">
+                     10
+                  </f>
+                  <f name="row12">
+                     11
+                  </f>
+                  <f name="row13">
+                     12
+                  </f>
+               </fs>
+            </f>
+            <f name="col3">
+               <fs>
+                  <f name="row1">
+                     4-Sided Dice for Accumulated Hit Points
+                  </f>
+                  <f name="row2">
+                     1
+                  </f>
+                  <f name="row3">
+                     2
+                  </f>
+                  <f name="row4">
+                     3
+                  </f>
+                  <f name="row5">
+                     4
+                  </f>
+                  <f name="row6">
+                     5
+                  </f>
+                  <f name="row7">
+                     6
+                  </f>
+                  <f name="row8">
+                     7
+                  </f>
+                  <f name="row9">
+                     8
+                  </f>
+                  <f name="row10">
+                     9
+                  </f>
+                  <f name="row11">
+                     10
+                  </f>
+                  <f name="row12">
+                     11
+                  </f>
+                  <f name="row13">
+                     11 + 1
+                  </f>
+               </fs>
+            </f>
+            <f name="col4">
+               <fs>
+                  <f name="row1">
+                     Level Title
+                  </f>
+                  <f name="row2">
+                     Prestidigitator
+                  </f>
+                  <f name="row3">
+                     Evoker
+                  </f>
+                  <f name="row4">
+                     Conjurer
+                  </f>
+                  <f name="row5">
+                     Theurgist
+                  </f>
+                  <f name="row6">
+                     Thaumaturgist
+                  </f>
+                  <f name="row7">
+                     Magician
+                  </f>
+                  <f name="row8">
+                     Enchanter
+                  </f>
+                  <f name="row9">
+                     Warlock
+                  </f>
+                  <f name="row10">
+                     Sorcerer
+                  </f>
+                  <f name="row11">
+                     Necromancer
+                  </f>
+                  <f name="row12">
+                     Wizard
+                  </f>
+                  <f name="row13">
+                     Wizard (12th level)
+                  </f>
+               </fs>
+            </f>
+         </fs>
          <p resp="#nrg">This is a fake paragraph I am using to demonstrate that it can also find strength, wisdom, charisma, and constitution
          Advanced Dungeons &amp; Dragons</p>
       </body>
