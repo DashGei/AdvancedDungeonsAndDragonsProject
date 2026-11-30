@@ -15,8 +15,29 @@ li {
 }
 
 @font-face {
-  font-family: MontenegrinGothicOne-Regular;
-  src: url("fonts/MontenegrinGothicOne-Regular.ttf");
+    font-family: MontenegrinGothicOne-Regular;
+    src: url("fonts/MontenegrinGothicOne-Regular.ttf");
+}
+
+@font-face {
+    font-family: Spectral;
+    src: url("fonts/Spectral.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Spectral;
+    src: url("fonts/Spectral-Bold.ttf");
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: Spectral;
+    src: url("fonts/Spectral-Italic.ttf");
+    font-weight: normal;
+    font-style: italic;
 }
 
 a {
@@ -61,7 +82,7 @@ body {
     background-color: #32253D;
     animation: scroll 10s linear infinite;
     line-height: 22px;
-    font-family: Calibri, Arial, "Times New Roman";
+    font-family: Spectral, Calibri, "Times New Roman";
     font-size: 20px;
     color: #FFFFEB;
 }
