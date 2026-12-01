@@ -61,8 +61,14 @@ navbar {
     justify-content: center;
 }
 
-figure {
-    
+pre {
+    background-color: #40394A;
+    border: 5px dashed;
+    box-shadow: 0 10px 20px #40394A;
+    border-color: #E7E8AC;
+    border-radius: 25px;
+    color: #FFFFEB;
+    width: 65%;
 }
 
 .text-frame {
@@ -136,8 +142,6 @@ span.tt-frame {
     width: max-content;
     max-width: min(750px, calc(100vw - 32px));
     box-sizing: border-box;
-
-    /* Fade setup */
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -214,8 +218,13 @@ iframe {
   overflow: hidden;
 }
 
+.no-transition span.tt-frame {
+    transition: none !important;
+}
+
 .content {
     border: 3px solid;
+    border-radius: 5px;
     padding: 10px;
     border-image: linear-gradient(to top left, #FAE4AF, #E7E8AC) 1;
 }

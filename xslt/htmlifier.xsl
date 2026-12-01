@@ -25,7 +25,7 @@
                <link rel="stylesheet" type="text/css" href="style.css" />
                <script type="text/javascript" src="script.js" defer="defer"/>
            </head>               
-           <body>
+           <body class="no-transition">
                 <div class="text-frame">
                     <header>
                         <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's

@@ -119,3 +119,7 @@ document.querySelectorAll('span.tt-frame iframe').forEach(function(iframe) {
   }
   iframe.addEventListener('load', bindIframe);
 });
+
+window.addEventListener('load', function() {
+  document.body.classList.remove('no-transition');
+});
