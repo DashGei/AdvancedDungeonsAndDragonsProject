@@ -68,7 +68,7 @@ pre {
     border-color: #E7E8AC;
     border-radius: 25px;
     color: #FFFFEB;
-    width: 65%;
+    max-width: 65%;
 }
 
 .text-frame {
@@ -210,12 +210,12 @@ iframe {
 }
 
 .active, .collapseButton:hover {
-  background-color: #ccc;
+    background-color: #ccc;
 }
 
 .collapsible {
-  display: none;
-  overflow: hidden;
+    display: none;
+    overflow: hidden;
 }
 
 .no-transition span.tt-frame {
