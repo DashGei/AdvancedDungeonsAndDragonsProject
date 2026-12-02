@@ -47,7 +47,7 @@
                      Visualization, and hoping to obtain a certificate in Human Factors, graduating
                      in 2028. For this project, Nick filled out a lot of the tooltip info in the
                      glossary, did lots of XSLT and Javascripting, and got on everyone's nerves.
-                     <!--Don't know what other information we should put in these?-->
+                                          <!--Don't know what other information we should put in these?-->
                   </item>
                </list>
                <label>Tooltip Information</label>
@@ -76,9 +76,7 @@
 
                                   ============
                                   USEFUL XPATH
-                                  ============
-                    //item[@xml:id="ID_BLANK"]/p[position() le NUM_WANTED]
-                    //item[@xml:id="INT"]/preceding-sibling::label[1]
+                                  ============ //item[@xml:id="ID_BLANK"]/p[position() le NUM_WANTED] //item[@xml:id="INT"]/preceding-sibling::label[1]
                   -->
                   <label>Strength</label>
                   <item xml:id="str" resp="#nrg" n="9">
@@ -116,7 +114,8 @@
                         is able to converse. <emph rend="italics">Non-human characters typically are
                            able to speak more languages than are human characters, but intelligence
                            likewise affects the upper limit of their abilities as well, and there
-                           are racial limitations.</emph></p>
+                           are racial limitations.</emph>
+                     </p>
                      <p n="3">Moreover, intelligence is the forte of magic-users, for they must be
                         perspicacious in order to correctly understand magic and memorize spells. </p>
                      <p n="4">Therefore, intelligence is the major characteristic of magic-users,
@@ -152,8 +151,7 @@
                      <p n="3">Dexterity affects a11 characters with regord to initiative in attack,
                         the projection of missiles from hand or other means, and in defensive
                         measures.</p>
-                     <p n="4">Dexterity is the maior characteristic of the <emph rend="italics"
-                           >thief</emph> class of character, and it affects their professional
+                     <p n="4">Dexterity is the maior characteristic of the <emph rend="italics">thief</emph> class of character, and it affects their professional
                         activities (such as picking pockets, opening lacks, and so forth)
                         accordingly. Thieves with a dexterity ability score of 16 or more gain a
                         bonus of 10% of earned experience. The two tables which follow outline the
@@ -295,7 +293,8 @@
                         character, it is then time to decide of what racial stock the character is
                         to be. For purposes of the game the racial stocks are limited to the
                         following: <emph rend="italics">dwarven, elven, gnome, half-elven, holfling,
-                           half-orc, and human.</emph></p>
+                           half-orc, and human.</emph>
+                     </p>
                      <p n="2">Each racial stock has advantages and disadvantages, although in
                         general human is superior to the others for reasons you will discover as you
                         read on. </p>
@@ -404,10 +403,23 @@
                         determine the order and number of strikes in a round.</p>
                   </item>
                </list>
+               <label>Cleric</label>
+               <item xml:id="cle" resp="#wdg" n="21">
+                  <p n="1" ana="#tto">This class of character bears a certain resemblance to religious orders of knighthood of medieval times... The cleric is dedicated to a deity, or deities, and at the same time a skilled combatant at arms. </p>
+                  <p n="2">The cleric can be of any alignment (q.v.) save (true) neutral (see Druid hereafter) alignment, depending upon that of the deity the cleric serves.</p>
+                  <p n="3">Strength is the forte of fighters, for they must be physically
+                        powerful in order to wear armor and wield heavy weapons. Therefore, strength
+                        is the major characteristic <emph rend="italics">(or prime requisite)</emph>
+                        of fighters, and those fighters with strength of 16 or more gain a bonus of
+                        10% of earned experience.</p>
+                  <p n="4">All clerics have certain holy symbols which aid them and give power to their spells. All are likewise forbidden to use edged and/or pointed weapons which shed blood. All clerics have their own spells, bestowed upon them by their deity for correct and diligent prayers and deeds.</emph>
+               </p>
             </item>
+         </item>
 
 
-            <!--nrg: copy-paste to add new items
+
+         <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
             <item>
                <list xml:id="example_desc" type="gloss">
@@ -416,7 +428,7 @@
                </list>
             </item>
             -->
-         </list>
-      </body>
-   </text>
+      </list>
+   </body>
+</text>
 </TEI>
