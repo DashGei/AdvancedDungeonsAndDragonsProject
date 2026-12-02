@@ -242,8 +242,8 @@ iframe {
     border-collapse: collapse;
     width: 100%;
     max-width: 100%;
-    box-shadow: 0 5px 10px #2E2733;
-    background-color: #11354b;
+    box-shadow: 0 5px 10px #312733;
+    background-color: #46284dd5;
     color: #eaebe2;
     text-align: left;
     font-size: 20px;
@@ -258,7 +258,7 @@ iframe {
 }
 
 .styled-table tbody tr:nth-child(odd) {
-    background-color: #08283a;
+    background-color: #39253edb;
 }
 
 .styled-table td,
@@ -267,5 +267,5 @@ iframe {
 }
 
 .styled-table tr.active-row {
-    background-color: #114360;
+    background-color: #371f35;
 }
