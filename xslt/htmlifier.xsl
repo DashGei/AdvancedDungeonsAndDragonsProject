@@ -7,46 +7,48 @@
     <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
         include-content-type="no" indent="yes"/>
     
-   <!--nrg: adds the header and navbar onto the HTML file-->
-    <!-- 2026-11-16 ebb: You didn't indicate what files are supposed to be processed by the tooltipper: You'd need to set up a collection variable to 
-    have this run over all the files in the collection. Currently it runs over whatever document is indicated in the oXygen processing window,
-    and it only works for glossary.xml. 
-    
-    We're going to do that work in a different XSLT file as an identity transformation to add new markup to your XML collection files.
-    This will simplify your project processing and effect a good separation of concerns. 
-    The processing here can be better applied to adding new markup
-    to the project. -->
-   <xsl:template match="/">
-       <html>
-           <head>
-               <title>AD&amp;D 1e Player's Handbook</title>
-               <meta charset="UTF-8" />
-               <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-               <link rel="stylesheet" type="text/css" href="style.css" />
-               <script type="text/javascript" src="script.js" defer="defer"/>
-           </head>               
-           <body class="no-transition">
+    <!--nrg: adds the header and navbar onto the HTML file-->
+    <xsl:template match="/">
+        <html>
+            <head>
+                <title>AD&amp;D 1e Player's Handbook</title>
+                <meta charset="UTF-8" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                <link rel="stylesheet" type="text/css" href="style.css" />
+                <script type="text/javascript" src="script.js" defer="defer"/>
+            </head>               
+            <body class="no-transition">
                 <div class="text-frame">
                     <header>
                         <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
                             Handbook</h1>
-                        <h2 class="header">Created by Dash Geiser, Rayne Robertson, and Nick Grundman for DIGIT 110 at PSU Behrend</h2>
+                        <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
+                            110 at PSU Behrend</h2>
                         <nav>
-                            <a href="index.html">home</a> | <a href="tables.html">tables</a> | <a
-                                href="class.html">CLASSES</a>
+                            <a href="index.html">HOME</a> | 
+                            <a href="classes.html">classes</a> |
+                            <a href="races.html">races</a> |
+                            <a href="spells.html">spells</a>
                         </nav>
                     </header>
                 </div>
-                <figure>
-                    <div class="text-frame">
-                        <div class="content-cols">
-                            <xsl:apply-templates select="//body"/>
-                        </div>
-                    </div>
-                </figure>
-           </body>
-       </html>
+                <xsl:apply-templates select="//body"/>
+            </body>
+        </html>
     </xsl:template> 
+    
+    <!--nrg: separates page into a new <figure> at every <label>-->
+    <xsl:template match="div[label] | body[label]">
+        <xsl:for-each-group select="*" group-starting-with="label">
+            <figure>
+                <div class="text-frame">
+                    <div class="content-cols">
+                        <xsl:apply-templates select="current-group()"/>
+                    </div>
+                </div>
+            </figure>
+        </xsl:for-each-group>
+    </xsl:template>
     
     <!--nrg: adds in the body of the text -->
     <xsl:template match="p">
@@ -63,7 +65,6 @@
             </table>
         </div>
     </xsl:template>
-    
     <xsl:template match="//f[@name='row']">
         <tr>
             <xsl:apply-templates/>
@@ -76,18 +77,30 @@
         </td>
     </xsl:template>
     
-    <!--nrg: changes XML bolding to HTML bolding-->
+    <!--nrg: changes TEI bolding to HTML bolding-->
     <xsl:template match="emph[@rend='bold']">
         <strong>
             <xsl:apply-templates/>
         </strong>
     </xsl:template>
     
-    <!--nrg: changes XML <label> to HTML <h1> for headers-->
+    <!--nrg: changes TEI <label> to HTML <h1> for headers-->
     <xsl:template match="label">
         <h1>
             <xsl:apply-templates/>
         </h1>
+    </xsl:template>
+    
+    <!--nrg: changes TEI lists to HTML unordered lists-->
+    <xsl:template match="list">
+        <ul>
+            <xsl:apply-templates/>
+        </ul>
+    </xsl:template>
+    <xsl:template match="item">
+        <li>
+            <xsl:apply-templates/>
+        </li>
     </xsl:template>
     
     <!--nrg: accessing the document-->
@@ -96,7 +109,7 @@
     
     <!-- ebb: Find the gloss item elements -->
     <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
-      
+    
     <xsl:template match="rs">
         <!--nrg: This is the HTML structure of a tooltip-->
         <span class="{concat(current()/substring-after(current()/@type, '#'), ' tooltip-trigger')}">
@@ -107,15 +120,14 @@
                     <xsl:value-of select="$matchingGloss/p[@ana = '#tto']"/><br/> <!--nrg: content of the tooltip-->
                     <span class="tt-desc">
                         Category: <xsl:value-of select="$glossary//list[@xml:id = substring-after(current()/@type, '#')]/../preceding-sibling::label[1]"/> | <!--nrg: category description-->
-                        Page: <xsl:value-of select="$matchingGloss/@n"/> (+1 in PDF) | <!--nrg: page number(s) of tooltip text-->
-                        Coded by: <xsl:value-of select="$glossary//item/list/item[@xml:id = substring-after($matchingGloss/@resp, '#')]/preceding-sibling::label[1]"/><br/><!--nrg: encoder info, should find in glossary later-->
+                        Page: <xsl:value-of select="$matchingGloss/@n"/> | <!--nrg: page number(s) of tooltip text-->
+                        Coded by: <xsl:value-of select="$glossary//item/list/item[@xml:id = substring-after($matchingGloss/@resp, '#')]/preceding-sibling::label[1]"/><!--nrg: encoder info, should find in glossary later-->
                     </span>
-                    <button type="button" class="collapseButton">Open Handbook</button>
+                    <button type="button" class="collapseButton">Handbook</button>
                     <iframe class="collapsible" src="{concat('content/players-handbook.pdf#page=', $matchingGloss/@n + 1)}"/>
                 </span>
             </span>
         </span>
-
     </xsl:template>
     
 </xsl:stylesheet>

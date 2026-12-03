@@ -117,6 +117,11 @@ span.combat_desc {
     text-shadow: 0.5px 0.5px 2px #E0ADA4;
 }
 
+span.class_desc{
+    color: #da8ff7;
+    text-shadow: 0.5px 0.5px 2px #da8ff7;
+}
+
 .tooltip-trigger {
     position: relative;
     cursor: help;

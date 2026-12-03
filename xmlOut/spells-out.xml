@@ -147,7 +147,7 @@
                      <f name="level">
                         <numeric value="1"/>
                      </f>
-                     <f name="desc"> Explanation/Description: This spell enables the cleric to isSue
+                     <f name="desc"> Explanation/Description: This spell enables the <rs type="#class_desc" ref="#cle">cleric</rs> to isSue
                         a command of a single word. The command must be uttered in a language which
                         the spell recipient is able to understand. The individual will obey to the
                         best of his/her/its ability only so long as the command is absolutely clear
