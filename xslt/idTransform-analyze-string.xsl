@@ -63,7 +63,7 @@
                  </xsl:processing-instruction>
                 <TEI>
                         <xsl:copy-of select="$teiHeader"/>
-                        <xsl:apply-templates select="descendant::text"/>                    
+                        <xsl:apply-templates select="descendant::text"/>
                 </TEI>
             </xsl:result-document>
         </xsl:for-each>
@@ -79,16 +79,24 @@
             <!--ebb: Store the current text node in a variable to call when we shift contexts in xsl:for-each below. -->
     
      <xsl:choose> 
-         <xsl:when test="matches($currentNode, $glossLabelBallofString, 'i')">   
+        <xsl:when test="matches($currentNode, $glossLabelBallofString, 'i')">   
         <xsl:analyze-string select="current()" regex="{$glossLabelBallofString}" flags="i">
                 <xsl:matching-substring>
                     <xsl:variable name="matchingGloss" as="element()?" 
                         select="$glossary//label[(normalize-space() ! lower-case(.) = regex-group(0) ! lower-case(.))]"/>
                     <!-- ebb: Our regex analyze-string matching substring is just regex-group(0) . Lower-case() both sides to ensure matches all round -->
-                    <rs type="#{$matchingGloss/parent::list/@xml:id}" 
-                        ref="#{$matchingGloss//following-sibling::item[1]/@xml:id}">
-                        <xsl:value-of select="."/>
-                    </rs>
+                    <!--nrg: this <xsl:if> prevents tooltips on text that matches the section it's in, i.e. "cleric" won't be tooltipped in "The Cleric" section-->
+                    <xsl:choose>
+                        <xsl:when test="not(contains(lower-case($currentNode/ancestor::div[1]/@n), lower-case(regex-group(0))))">
+                            <rs type="#{$matchingGloss/parent::list/@xml:id}" 
+                                ref="#{$matchingGloss//following-sibling::item[1]/@xml:id}">
+                                <xsl:value-of select="."/>
+                            </rs>
+                        </xsl:when>
+                        <xsl:otherwise>
+                            <xsl:value-of select="."/>
+                        </xsl:otherwise>
+                    </xsl:choose>
                 </xsl:matching-substring>
                 <xsl:non-matching-substring>
                     <xsl:value-of select="."/>

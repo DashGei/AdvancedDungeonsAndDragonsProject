@@ -52,601 +52,610 @@
    </teiHeader>
    <text>
       <body>
-         <label>The Magic-​user</label>
-         <p part="N">It is absolutely essential to have high <rs type="#char_stats" ref="#int">intelligence</rs> for a character who is a magic-​user
-            - especially if a broad selection of spells is to be had, as well as the use of the
-            highest <rs type="#char_build" ref="#level">level</rs> spells. A magic-​user must have an <rs type="#char_stats" ref="#int">intelligence</rs> of no less than 9 and a
-            minimum <rs type="#char_stats" ref="#dex">dexterity</rs> of 6. For details of the effects of <rs type="#char_stats" ref="#int">intelligence</rs> an spell use, see
-               <emph rend="bold">CHARACTER ABILITIES</emph>. A magic-​user with <rs type="#char_stats" ref="#int">intelligence</rs> of 16 or
-            more also gains the benefit of adding 10% to experience points awarded to him or her by
-            the Dungeon Master.</p>
-         <p part="N">Magic-​users draw upon arcane powers in order to exercise their profession. While they
-            have mighty spells of offensive, defensive, and informational nature, magic-​users are
-            very weak in <rs type="#combat_desc" ref="#combat">combat</rs>. They have but four-sided dice (d4) to determine how many hit points
-            of damage they can withstand, and magic-​users have the least favorable table and
-            progression as regards missile and melee <rs type="#combat_desc" ref="#combat">combat</rs>. Furthermore, they can wear no armor and
-            have few weapons they can use, for martial training is so foreign to magic-use as to
-            make the two almost mutually exclusive. Magicusers can be of any alignment (explained
-            hereafter). </p>
-         <p part="N">When a magic-​user begins his or her profession, the character is usually assumed to
-            possess a strange tome in which he or she has scribed the formulae for some of the
-            spells known to the character. This spell book, and each book later added (as the
-            magic-​user advances in <rs type="#char_build" ref="#level">level</rs>s of ability, a book of spells for each higher <rs type="#char_build" ref="#level">level</rs> of
-            spells which become usable will have to have been prepared through study and research),
-            must be maintained by the magic-​user. He or she must memorize and prepare for the use of
-            each spell, and its casting makes it necessary to reabsorb the incantation by consulting
-            the proper book of spells before it can again be cast. (See <emph rend="bold">CHARACTER
-               SPELLS</emph> for more details.) As with a11 other types of spells, those of
-            magic-​users must be spoken or read aloud. </p>
-         <p part="N">There are many powerful items of magic which only this class of character can employ.
-            Most magic scrolls, wands, staves, and many of the miscellaneous items of magic are
-            usable only by this class. Thus, while magic-​users are not strong in <rs type="#combat_desc" ref="#combat">combat</rs> with
-            weapons, they are possibly the most fearsome of all character classes when high <rs type="#char_build" ref="#level">level</rs>s
-            of ability are finally attained. Survival to that point can be a problem, however, as
-            low<rs type="#char_build" ref="#level">level</rs> magic-​users are quite weak. </p>
-         <p part="N">When a magic-​user attains 1 lth <rs type="#char_build" ref="#level">level</rs> (Wizard) or higher, he or she may enchant items or
-            scribe magic scrolls. This process requires the undivided attention of the magic-​user
-            for quite long periods of time - weeks to months - and it is also costly. As the Dungeon
-            Master is carefully instructed to keep exact record of game time spent in such activity,
-            the magic-​user will effectively remove himself or herself from a number of adventures
-            while enchanting items or inscribing scrolls of magic spells. As this relative
-            inactivity means that the character will not get experience points and treasure
-            (monetary or magical) gained from adventures which toke place during the inactive
-            period, it is not usual for a Wizard to manufacture many items or scrolls. However, as
-            occasional enchantment of items or penning of magic scrolls will take place, your
-            referee has complete information on the process, including probabilities, time required,
-            materials needed, and costs. </p>
-         <p part="N">It is possible for a magic-​user of 12th or higher <rs type="#char_build" ref="#level">level</rs> to construct a stronghold and
-            clear the countryside in a 10 or 20 mile radius of all monsters, thus ruling an area
-            much as a noble. If this is accomplished, a revenue of 5 silver pieces per inhabitant
-            per month is generated in the territory ruled. </p>
-         <fs type="table">
-            <f name="row">
-               <fs>
-                  <f name="col"> Experience Points </f>
-                  <f name="col"> Experience <rs type="#char_build" ref="#level">Level</rs>
-                  </f>
-                  <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
-                  <f name="col">
-                     <rs type="#char_build" ref="#level">Level</rs> Title </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 0 - 2,500 </f>
-                  <f name="col"> 1 </f>
-                  <f name="col"> 1 </f>
-                  <f name="col"> Prestigidator </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 2,501 - 5,000 </f>
-                  <f name="col"> 2 </f>
-                  <f name="col"> 2 </f>
-                  <f name="col"> Evoker </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 5,000 - 10,000 </f>
-                  <f name="col"> 3 </f>
-                  <f name="col"> 3 </f>
-                  <f name="col"> Conjurer </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 10,001 - 22,500 </f>
-                  <f name="col"> 4 </f>
-                  <f name="col"> 4 </f>
-                  <f name="col"> Theurgist </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 22,501 - 40,000 </f>
-                  <f name="col"> 5 </f>
-                  <f name="col"> 5 </f>
-                  <f name="col"> Thaumaturgist </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 40,001 - 60,000 </f>
-                  <f name="col"> 6 </f>
-                  <f name="col"> 6 </f>
-                  <f name="col"> Magician </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 60,001 - 90,000 </f>
-                  <f name="col"> 7 </f>
-                  <f name="col"> 7 </f>
-                  <f name="col"> Enchanter </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 90,001 - 135,000 </f>
-                  <f name="col"> 8 </f>
-                  <f name="col"> 8 </f>
-                  <f name="col"> Warlock </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 135,001 - 250,000 </f>
-                  <f name="col"> 9 </f>
-                  <f name="col"> 9 </f>
-                  <f name="col"> Sorcerer </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 250,001 - 375,000 </f>
-                  <f name="col"> 10 </f>
-                  <f name="col"> 10 </f>
-                  <f name="col"> Necromancer </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 375,001 - 750,000 </f>
-                  <f name="col"> 11 </f>
-                  <f name="col"> 11 </f>
-                  <f name="col"> Wizard </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 750,001 - 1,125,000 </f>
-                  <f name="col"> 12 </f>
-                  <f name="col"> 11 +1 </f>
-                  <f name="col"> Wizard (12th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 1,125,001 - 1,500,000 </f>
-                  <f name="col"> 13 </f>
-                  <f name="col"> 11 + 2 </f>
-                  <f name="col"> Wizard (13th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 1,500,001 - 1,875,000 </f>
-                  <f name="col"> 14 </f>
-                  <f name="col"> 11 + 3 </f>
-                  <f name="col"> Wizard (14th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 1,875,001 - 2,250,000 </f>
-                  <f name="col"> 15 </f>
-                  <f name="col"> 11 + 4 </f>
-                  <f name="col"> Wizard (15th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 2,250,001 - 2,625,000 </f>
-                  <f name="col"> 16 </f>
-                  <f name="col"> 11 + 5 </f>
-                  <f name="col"> Wizard (16th <rs type="#char_build" ref="#level">level</rs>, or Mage) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 2,625,001 - 3,000,000 </f>
-                  <f name="col"> 17 </f>
-                  <f name="col"> 11 + 6 </f>
-                  <f name="col"> Wizard (17th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 3,000,001 - 3,375,000 </f>
-                  <f name="col"> 18 </f>
-                  <f name="col"> 11 + 7 </f>
-                  <f name="col"> Wizard (18th <rs type="#char_build" ref="#level">level</rs> or Arch-Mage) </f>
-               </fs>
-            </f>
-         </fs>
-         <label>
-            <emph rend="bold">The Cle​ric</emph>
-         </label>
-         <p part="N">As has been stated previously in the section detailing <emph rend="bold">CHARACTER
-               ABILITIES</emph>, the principal attribute of a cle​ric is <rs type="#char_stats" ref="#wis">wisdom</rs>. A character must
-            have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> ability score of 9 (13 if a multi-classed half-elven cle​ric but 9
-            if a multi-classed half-orc cle​ric). If <rs type="#char_stats" ref="#wis">wisdom</rs> ability is greater than 15, the character
-            adds 10% to experience (9.v.) awarded to him or her by the referee. Example: A cle​ric
-            character gains an award of 975 experience points from the DM after a successful
-            adventure. Because the character has a <rs type="#char_stats" ref="#wis">wisdom</rs> ability score in excess of 15, he or she
-            then adds 98 experience points (975 X .10 = 97.5, or 98 E.P.) to the 975, for a total of
-            1,073 E.P. Of course, a cle​ric will benefit in other ways by having a high <rs type="#char_stats" ref="#wis">wisdom</rs> score.
-            He or she gains bonus spells from high <rs type="#char_stats" ref="#wis">wisdom</rs>, as well as a better chance to avoid the
-            effects of certain magical attacks.</p>
-         <p part="N">High ability scores in <rs type="#char_stats" ref="#str">strength</rs> and <rs type="#char_stats" ref="#con">constitution</rs> are also desirable for a character of
-            this class, and good <rs type="#char_stats" ref="#dex">dexterity</rs> is likewise of benefit.</p>
-         <p part="N">This class of character bears a certain resemblance to religious orders of knighthood of
-            medieval times. The cle​ric has an eight-sided die (d8) per <rs type="#char_build" ref="#level">level</rs> to determine how many
-            hit points (q.v.) he or she has. The cle​ric is dedicated to a deity, or deities, and at
-            the same time a skilled <rs type="#combat_desc" ref="#combat">combat</rs>ant at arms. The cle​ric can be of any alignment (q.v.)
-            save (true) neutral (see <rs type="#class_desc" ref="#dru">Druid</rs> hereafter) alignment, depending upon that of the deity
-            the cle​ric serves. All cle​rics have certain holy symbols which aid them and give power
-            to their spells. All are likewise forbidden to use edged and/or pointed weapons which
-            shed blood. All cle​rics have their own spells, bestowed upon them by their deity for
-            correct and diligent prayers and deeds.</p>
-         <p part="N">A study of the spells usable by cle​rics (see <emph rend="bold">CHARACTER SPELLS</emph>)
-            will convey the main purpose of the cle​ric. That is, the cle​ric serves to fortify,
-            protect, and revitalize. The cle​ric also has a limited number of attack spells, some of
-            which are simply the reverse form of curative incantations. Note that all spells must be
-            spoken or read aloud. In addition, the cle​ric has the ability to wear armor, carry
-            effective weaponry, and engage in hand-to-hand (melee) <rs type="#combat_desc" ref="#combat">combat</rs> with a reasonable chance
-            of success. Another important attribute of the cle​ric is the ability to turn away (or
-            actually command into service) the *undead* and less powerful *demons* and *devils*.</p>
-         <p part="N">The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons, spectres,
-            wights, wraiths, vampires, and zombies. These creatures, as well as demons and devils.
-            are detailed in <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>; MONSTER MANUAL. The matrix showing what
-            effect cle​rics of various <rs type="#char_build" ref="#level">level</rs>s have upon such creatures is for use by the Dungeon
-            Master only. As a rule of thumb, a cle​ric is effective against any undead monster whose
-            hit dice are not greater than those of the cle​ric. Only high <rs type="#char_build" ref="#level">level</rs> cle​rics have any hope
-            of driving away or influencing demons or devils.</p>
-         <p part="N">Only humans will normally hove cle​ricism as their sole class: thus they are the only
-            cle​rics with unlimited advancement in <rs type="#char_build" ref="#level">level</rs>.</p>
-         <p part="N">Cle​rics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fig">fighter</rs>s (the best
-            in such situations). They move upwards in <rs type="#combat_desc" ref="#combat">combat</rs> ability in steps consisting of three
-            ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) against magical and poison
-            attacks in like steps.</p>
-         <p part="N">Cle​rics can employ a fair number of magic items including most potions; cle​rical and
-            "protection" scrolls; most rings; some wands, rods, and staves; many other magical
-            items; and all of the non-edged, non-pointed magical weaponry. As they are able to wear
-            armor, cle​rics can employ all forms of magic and magic shields, too.</p>
-         <p part="N">When a cle​ric achieves 8th <rs type="#char_build" ref="#level">level</rs> (Patriarch or Matriarch) he or she automatically
-            attracts followers if the cle​ric establishes a place of worship — a building of not less
-            than 2,000 square feet in floor area and serve without pay so long as the cle​ric does
-            not change deities and/or alignment. These followers number between 20 and 200 (wd10,
-            totaled, and multiplied by 10). In addition, there will be followers who are
-            *men-at-arms* (q.v.), and your referee will relay the types and numbers at the
-            appropriate time.</p>
-         <p part="N">Upon reaching 9th <rs type="#char_build" ref="#level">level</rs> (High Priest or High Priestess), the cle​ric has the option of
-            constructing a religious stronghold. This fortified place must contain a large temple,
-            cathedral, or church of not less than 2500 square feet on the ground floor. It can be a
-            castle, a monastery, an abbey or the like. It must be dedicated to the cle​ric's deity
-            (or deities). The cost of construction will be only one-half the usual for such a place
-            because of religious help. If the cle​ric then clears the surrounding territory and
-            humans dwell in this area, there will be a monthly revenue of 9 silver pieces per
-            inhabitant from trade, taxation, and tithes.</p>
-         <p part="N">
-            <emph rend="bold">
-               <rs type="#class_desc" ref="#cle">CLERIC</rs>S TABLE I</emph>
-         </p>
-         <fs type="table">
-            <f name="row">
-               <fs>
-                  <f name="col"> Experience Points </f>
-                  <f name="col"> Experience <rs type="#char_build" ref="#level">Level</rs>
-                  </f>
-                  <f name="col"> 8-Sided Dice for Accumulated Hit Points </f>
-                  <f name="col">
-                     <rs type="#char_build" ref="#level">Level</rs> Title </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 0-1,500 </f>
-                  <f name="col"> 1 </f>
-                  <f name="col"> 1 </f>
-                  <f name="col"> Acolyte </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 1,501-3,000 </f>
-                  <f name="col"> 2 </f>
-                  <f name="col"> 2 </f>
-                  <f name="col"> Adept </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 3,001-6,000 </f>
-                  <f name="col"> 3 </f>
-                  <f name="col"> 3 </f>
-                  <f name="col"> Priest </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 6,001-13,000 </f>
-                  <f name="col"> 4 </f>
-                  <f name="col"> 4 </f>
-                  <f name="col"> Curate </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 13,001-27,000 </f>
-                  <f name="col"> 5 </f>
-                  <f name="col"> 5 </f>
-                  <f name="col"> - </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 27,501-55,000 </f>
-                  <f name="col"> 6 </f>
-                  <f name="col"> 6 </f>
-                  <f name="col"> Canon </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 55,001-110,000 </f>
-                  <f name="col"> 7 </f>
-                  <f name="col"> 7 </f>
-                  <f name="col"> Lama </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 110,001-225,000 </f>
-                  <f name="col"> 8 </f>
-                  <f name="col"> 8 </f>
-                  <f name="col"> Patriarch </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 225,000,450,000 </f>
-                  <f name="col"> 9 </f>
-                  <f name="col"> 9 </f>
-                  <f name="col"> High Priest </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 450,001-675,000 </f>
-                  <f name="col"> 10 </f>
-                  <f name="col"> 9+2 </f>
-                  <f name="col"> High Priest (10th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-            <f name="row">
-               <fs>
-                  <f name="col"> 675,001-900,000 </f>
-                  <f name="col"> 11 </f>
-                  <f name="col"> 9+4 </f>
-                  <f name="col"> high Priest (11th <rs type="#char_build" ref="#level">level</rs>) </f>
-               </fs>
-            </f>
-         </fs>
-         <p part="N">225,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> beyond the 11th. </p>
-         <p part="N">Cle​rics gain 2 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
-         <p part="N">
-            <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>-<rs type="#class_desc" ref="#cle">CLERIC</rs>S</emph>
-         </p>
-         <!--
-table to be inputted
--->
-         <p part="N">*Usable only by cle​rics of 17 or greater <rs type="#char_stats" ref="#wis">wisdom</rs>
-         </p>
-         <p part="N">**Usable only by cle​rics of 18 or greater <rs type="#char_stats" ref="#wis">wisdom</rs>
-         </p>
-         <label>
-            <emph rend="bold">The Dru​id</emph>
-         </label>
-         <p part="N">The dru​id is a sub-class of <rs type="#class_desc" ref="#cle">cleric</rs>s. They are the only absolute neutrals (see <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as balancing
-            forces of nature which are necessary for the continuation of all things. As priests of
-            nature, they must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> of 12 and a <rs type="#char_stats" ref="#cha">charisma</rs> of 15. Both of these major
-            attributes must exceed 15 if a dru​id is to gain a 10% bonus to earned experience.</p>
-         <p part="N">It will be noted that the spells usable by dru​ids are more attuned to nature and the
-            outdoors than are the spells of other <rs type="#class_desc" ref="#cle">cleric</rs>s or magic-users.</p>
-         <p part="N">Nonetheless, dru​ids serve to <rs type="#char_stats" ref="#str">strength</rs>en, protect, and revitalize as the usual <rs type="#class_desc" ref="#cle">cleric</rs>
-            does. The more powerful dru​idic spells, as well as their wider range of weaponry, make
-            up for the fact that dru​ids are unable to use any armor or shields other than leather
-            armor and wooden shields (metallic armor spoils their magical powers). They must speak
-            or read spells aloud. Due to their involvement with living, growing things, dru​ids have
-            no power to turn or control undead, demons, or devils. </p>
-         <p part="N">Dru​ids can be visualized as medieval cousins of what the ancient Celtic sect of Dru​ids
-            would have become had it survived the Roman conquest. They hold trees (particularly oak
-            and ash), the sun, and the moon as deities. Mistletoe is the holy symbol of dru​ids, and
-            it gives power to their spells. They have an obligation to protect trees and wild
-            plants, crops, and to a lesser extent, their human followers and animals. Thus, dru​ids
-            will never destroy woodlands or crops no matter what the circumstances. Even though a
-            woods, for example, were evilly hostile, dru​ids would not destroy it, although nothing
-            would prevent them from changing the nature of the place if the desire and wherewithal
-            existed. In similar fashion, they avoid slaying wild animals or even domestic ones
-            except as necessary for self-preservation and sustenance. </p>
-         <p part="N">If dru​ids observe any creature destroying their charges, the dru​ids are unlikely to risk
-            their lives to prevent the destruction. Rather, it is probable that the dru​ids will seek
-            retribution and revenge at a later date as opportunity presents itself. </p>
-         <p part="N">In connection with their nature worship, dru​ids have certain innate powers which are
-            gained at higher <rs type="#char_build" ref="#level">level</rs>. At 3rd <rs type="#char_build" ref="#level">level</rs> (Initiate of the 1st Circle), a dru​id gains the
-            following obilities:</p>
-         <list>
-            <item> 1. Identification of plant type </item>
-            <item> 2. Identification of animal type </item>
-            <item> 3. Identification of pure water </item>
-            <item> 4. Power to pass through overgrown areas (undergrowth of tangled thorns, briar
-               patches, etc.) without leaving a discernible trail and at normal movement rate (q.v.)
-            </item>
-         </list>
-         <p part="N">At 7th <rs type="#char_build" ref="#level">level</rs> (Initiate of the 5th Circle), the following additional powers are
-            gained:</p>
-         <list>
-            <item> 1. Immunity from charm spells cast by any creature basically associated with the
-               woodlands, i.e. dryads, nixies, sylphs, etc. </item>
-            <item> 2. Ability to change form up to three times per day, actually becoming, in all
-               respects save the mind, a reptile, bird or mammal. </item>
-            <item> A. Each type of creature form can be assumed but once per day. </item>
-            <item> B. The size of creature form assumed con vary from as small as a bullfrog,
-               bluejay or bat to as large as a large snake, an eagle, or a black bear (about double
-               the weight of the dru​id). </item>
-            <item> C. Each assumption of a new form removes from 10% to 60% (d6, multiply by 10) of
-               the hit points of damage, if any, the dru​id has sustained prior to changing form.
-            </item>
-         </list>
-         <p part="N">Dru​ids have their own secret language, and all speak it in addition to their other
-            tongues (alignment, common, and others known). Upon becoming a 3rd <rs type="#char_build" ref="#level">level</rs> dru​id (Initiate
-            of the 1st Circle), and with each <rs type="#char_build" ref="#level">level</rs> increase thereafter, a dru​id gains a language of
-            his choice: centaur, dryad, elvish, faun, gnome, green dragon, hill giant, lizardman,
-            manticore, nixie, pixie, sprite, treantish.</p>
-         <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs>, dru​ids fight as <rs type="#class_desc" ref="#cle">cleric</rs>s, but they do suffer somewhat from their
-            inability to wear protective armor of metal. They likewise make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> (9.v.) as
-            <rs type="#class_desc" ref="#cle">cleric</rs>s, but against fire and lightning (electrical) attacks they get a bonus of +2 on
-            their dice rolls.</p>
-         <p part="N">Dru​ids can use those magic items not otherwise proscribed which are for all classes and
-            those for regular <rs type="#class_desc" ref="#cle">cleric</rs>s which are not written, i.e. books and scrolls.</p>
-         <p part="N">At the upper <rs type="#char_build" ref="#level">level</rs>s there are only a limited number of characters. At 12th <rs type="#char_build" ref="#level">level</rs> (Dru​id)
-            there can be but nine of these nature priests. Each such 12th <rs type="#char_build" ref="#level">level</rs> dru​id is the leader
-            of a body of lesser dru​ids and will have an entourage of three of their underlings, i.e.
-            the lowest (in experience) Dru​id (12th <rs type="#char_build" ref="#level">level</rs>) will have three Aspirants (1st <rs type="#char_build" ref="#level">level</rs>) to
-            serve him or her, while the highest (in experience) will have three Initiates of the 7th
-            Circle (9th <rs type="#char_build" ref="#level">level</rs>). Initiates of the 8th and 9th Circles are under direct supervision of
-            the three Archdru​ids and The Great Dru​id respectively.</p>
-         <p part="N">Above all other dru​ids is a lone figure, The Great Dru​id. The supreme dru​id is always
-            attended by nine Initiates of the 9th Circle.</p>
-         <p part="N">(Note: It is possible that other henchmen and hirelings, as well as worshippers, will be
-            found with any particular dru​id. All servitors of upper-<rs type="#char_build" ref="#level">level</rs> dru​ids are faithful
-            protectors. They are not otherwise considered henchmen (q.v.) per se.) </p>
-         <p part="N">At such time as a dru​id class player character attains experience points sufficient to
-            advance him or her to Dru​id (12th <rs type="#char_build" ref="#level">level</rs>), the corresponding powers are gained only:</p>
-         <list>
-            <item> 1. If there are currently fewer than nine other characters of Dru​id <rs type="#char_build" ref="#level">level</rs>, or </item>
-            <item> 2. The player character bests one of the nine Dru​id <rs type="#char_build" ref="#level">level</rs> characters in spell or
-               hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs>. If the <rs type="#combat_desc" ref="#combat">combat</rs> is not mortal, the losing <rs type="#combat_desc" ref="#combat">combat</rs>ant drops the
-               exact number of experience points necessary to place him or her in the beginning of
-               the next lower <rs type="#char_build" ref="#level">level</rs>. </item>
-         </list>
-         <p part="N">If the player character succeeds, he or she becomes a Dru​id, with full powers, and the
-            former Dru​id (assuming case 2, above) becomes an Initiate of the 9th Circle. If the
-            player character loses, he or she remains at lower <rs type="#char_build" ref="#level">level</rs> and actually has fewer
-            experience points in the bargain. </p>
-         <p part="N">This process is repeated with respect to a Dru​id becoming an Archdru​id and for an
-            Archdru​id becoming the Great Dru​id. Multiple attempts to move upwards are possible as
-            long as the character survives.</p>
-         <p part="N">
-            <emph rend="bold">DRU​IDS (<rs type="#class_desc" ref="#cle">Cleric</rs>s) TABLE I.</emph>
-         </p>
-         <!--table to be inputted-->
-         <p part="N">
-            <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRU​IDS (<rs type="#class_desc" ref="#cle">CLERIC</rs>S)</emph>
-         </p>
-         <!--table to be inputted-->
-         <p part="N">Dru​ids as a class do not dwell permanently in castles, or even in cities or towns. All
-            dru​ids prefer to live in scared groves, dwelling in sod, log, or stone buildings of
-            smallish size. When attaining <rs type="#char_build" ref="#level">level</rs>s above the 1 lth, characters will generally inhabit
-            building complexes set in woodlands and similar natural surroundings.</p>
-         <label>
-            <emph rend="bold">The Fig​hter</emph>
-         </label>
-         <p part="N">The principal attribute of a fig​hter is <rs type="#char_stats" ref="#str">strength</rs>. To become a fig​hter, a character must
-            have a minimum <rs type="#char_stats" ref="#str">strength</rs> of 9 and a <rs type="#char_stats" ref="#con">constitution</rs> of 7 or greater. A good <rs type="#char_stats" ref="#dex">dexterity</rs> rating
-            is also highly desirable. If a fig​hter has <rs type="#char_stats" ref="#str">strength</rs> above 15, he or she adds 10% to
-            experience points awarded by the Dungeon Master. Also, high <rs type="#char_stats" ref="#str">strength</rs> gives the fig​hter a
-            better chance to hit an opponent and causes an increased amount of damage. </p>
-         <p part="N">Fig​hters have a ten-sided die (d10) for determination of their hit points per <rs type="#char_build" ref="#level">level</rs>. No
-            other class of character (save the <rs type="#class_desc" ref="#pal">paladin</rs> and ranger (qq.v.) sub-classes of fig​hters)
-            is so strong in this regard. Fig​hters ore the strongest of characters in regards to
-            sheer physical <rs type="#char_stats" ref="#str">strength</rs>, and they are the best at hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs> Any sort of armor
-            or weapon is usable by fig​hters. Fig​hters may be of any alignment - good or evil, lawful
-            or chaotic, or neutral. </p>
-         <p part="N">Although fig​hters do not have magic spells to use, their armor and weapons can
-            compensate. They have the most advantageous <rs type="#combat_desc" ref="#combat">combat</rs> table and generally have good saving
-            throw (q.v.) possibilities as well. </p>
-         <p part="N">Fig​hters can employ many magical items, including potions; "protection" scrolls; many
-            rings; a few wands; one rod; many other magic items; and all forms of armor, shields and
-            weapons. </p>
-         <p part="N">When a fig​hter attains 9th <rs type="#char_build" ref="#level">level</rs> (Lord), he or she may opt to establish a freehold. This
-            is done by building some type of castle and clearing the area in a radius of 20 to 50
-            miles around the stronghold, making it free from a11 sorts of hostile creatures.
-            Whenever such a freehold is established and cleared, the fig​hter will:</p>
-         <list>
-            <item> 1. Automatically attract a body of men-at-arms led by an aboveaverage fig​hter.
-               These men will serve as mercenaries so long as the fig​hter maintains his or her
-               freehold and pays the men-at-arms; and </item>
-            <item> 2. Collect a monthly revenue of 7 silver pieces for each and every inhabitant of
-               the freehold due to trade, tariffs, and taxes. </item>
-         </list>
-         <p part="N">
-            <emph rend="bold">FIG​HTERS TABLE</emph>
-         </p>
-         <!-- table to be filled out -->
-         <p part="N">250,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> beyond the 11th. </p>
-         <p part="N">Fig​hters gain 3 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
-         <label>
-            <emph rend="bold">The Pal​adin</emph>
-         </label>
-         <p part="N">A pal​adin character is a fig​hter sub-class, but unlike normal fig​hters, all pal​adins
-            must begin as lawful good in alignment (q.v.) and always remain lawful good or
-            absolutely lose all of the special powers which are given to them. They have both
-            fighting abilities and limited spell powers (at high <rs type="#char_build" ref="#level">level</rs>). To become a pal​adin a
-            character must be human, have a <rs type="#char_stats" ref="#str">strength</rs> of not less than 12, a minimum <rs type="#char_stats" ref="#int">intelligence</rs> of
-            9, a <rs type="#char_stats" ref="#wis">wisdom</rs> of 13 or more, a minimum <rs type="#char_stats" ref="#con">constitution</rs> of 9, and not less than 17 <rs type="#char_stats" ref="#cha">charisma</rs>.
-            If a pal​adin has both <rs type="#char_stats" ref="#str">strength</rs> and <rs type="#char_stats" ref="#wis">wisdom</rs> in excess of 15, he or she gains the benefit
-            of adding 10% to the experience points awarded by the Dungeon Master. </p>
-         <p part="N">Law and good deeds are the meat and drink of pal​adins. If they ever knowingly perform an
-            act which is chaotic in nature, they must seek a high <rs type="#char_build" ref="#level">level</rs> (7th or above) <rs type="#class_desc" ref="#cle">cleric</rs> of
-            lawful good alignment, confess their sin, and do penance as prescribed by the <rs type="#class_desc" ref="#cle">cleric</rs>. If
-            a pal​adin should ever knowingly and willingly perform on evil act, he or she loses the
-            status of pal​adinhood immediately and irrevocably All benefits are then lost, and no
-            deed or magic can restore the character to pal​adinhood; he or she is everafter a
-            fig​hter.</p>
-         <p part="N">The benefits of a pal​adin are:</p>
-         <list>
-            <item> 1. Detect evil at up to 60' distance, as often as desired, but only when the
-               pal​adin is concentrating on determining the presence of evil and seeking to detect it
-               in the right general direction. </item>
-            <item> 2. Make all *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) at +2 on the dice. </item>
-            <item> 3. Immunity to all forms of disease </item>
-            <item> 4. The ability to "lay on hands", either on others, or on his or her own person,
-               to cure wounds; this heals 2 hit points of damage per <rs type="#char_build" ref="#level">level</rs> of experience the pal​adin
-               has attained, but laying on hands can be performed but once per day. </item>
-            <item> 5. The ability to cure disease of any sort; this can be done once per week for
-               each five <rs type="#char_build" ref="#level">level</rs>s of experience the pal​adin has attained, i.e. at <rs type="#char_build" ref="#level">level</rs>s 1 through 5
-               one disease per week, at <rs type="#char_build" ref="#level">level</rs>s 6 through 10 two diseases, at <rs type="#char_build" ref="#level">level</rs>s 11 through 15
-               three diseases, ect. </item>
-            <item> 6. The continuing emanation of o protection from evil (see <emph rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the pal​adin. </item>
-         </list>
-         <p part="N">Furthermore:</p>
-         <list>
-            <item> 7. At 3rd <rs type="#char_build" ref="#level">level</rs>, the pal​adin gains the power to affect undead and devils and
-               demons as if he or she were a 1 st <rs type="#char_build" ref="#level">level</rs>
-               <rs type="#class_desc" ref="#cle">cleric</rs>, and this power goes upwards with
-               each <rs type="#char_build" ref="#level">level</rs> of experience the pal​adin gains; sa at 4th <rs type="#char_build" ref="#level">level</rs> the effect is that of a
-               2nd <rs type="#char_build" ref="#level">level</rs>
-               <rs type="#class_desc" ref="#cle">cleric</rs>, at 5th it is that of a 3rd <rs type="#char_build" ref="#level">level</rs>
-               <rs type="#class_desc" ref="#cle">cleric</rs>, etc. (See The <rs type="#class_desc" ref="#cle">Cleric</rs>
-               above.) </item>
-            <item> 8. At 4th <rs type="#char_build" ref="#level">level</rs> — or at any time thereafter — the pal​adin may call for his
-               warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice (5d8
-               plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it will magically
-               appear, but only one such animal is available every ten years, so that if the first
-               is lost the pal​adin must wait until the end of the period for another. </item>
-            <item> 9. If a pal​adin has a "Holy Sword" (a special Magic Sword which your referee is
-               aware of and will explain to you if the need arises), he or she projects a circle of
-               power 1" in diameter when the Holy Sword is unsheathed and held; and this power
-               dispels magic (see <emph rend="bold">CHARACTER SPELLS</emph>, dispel magic) at the
-               <rs type="#char_build" ref="#level">level</rs> of magic use equal to the experience <rs type="#char_build" ref="#level">level</rs> of the pal​adin. </item>
-            <item> 10. At 9th <rs type="#char_build" ref="#level">level</rs> (through 20th <rs type="#char_build" ref="#level">level</rs>) of experience, pal​adins gain the ability to
-               employ <rs type="#class_desc" ref="#cle">cleric</rs> spells (q.v.). They may never use scrolls of spells, however, except
-               those normally usable by <rs type="#class_desc" ref="#fig">fighter</rs>s. </item>
-         </list>
-         <p part="N">The following strictures apply to pal​adins:</p>
-         <list>
-            <item> 1. They may never retain more than ten magic items; these may never exceed: </item>
-            <item> armor, 1 (suit) </item>
-            <item> shield, 1 </item>
-            <item> weapons*, 4 </item>
-            <item> any other magic items, 4 </item>
-         </list>
-         <p part="N">*these include daggers, swords, etc.; and such items as magic bows and magic arrows are
-            considered as but 1 weapon</p>
+         <div n="magic-user" part="N" org="uniform" sample="complete">
+            <label>The Magic-​user</label>
+            <p part="N">It is absolutely essential to have high <rs type="#char_stats" ref="#int">intelligence</rs> for a character who is a magic-​user
+               - especially if a broad selection of spells is to be had, as well as the use of the
+               highest <rs type="#char_build" ref="#level">level</rs> spells. A magic-​user must have an <rs type="#char_stats" ref="#int">intelligence</rs> of no less than 9 and a
+               minimum <rs type="#char_stats" ref="#dex">dexterity</rs> of 6. For details of the effects of <rs type="#char_stats" ref="#int">intelligence</rs> an spell use, see
+                  <emph rend="bold">CHARACTER ABILITIES</emph>. A magic-​user with <rs type="#char_stats" ref="#int">intelligence</rs> of 16 or
+               more also gains the benefit of adding 10% to experience points awarded to him or her by
+               the Dungeon Master.</p>
+            <p part="N">Magic-​users draw upon arcane powers in order to exercise their profession. While they
+               have mighty spells of offensive, defensive, and informational nature, magic-​users are
+               very weak in <rs type="#combat_desc" ref="#combat">combat</rs>. They have but four-sided dice (d4) to determine how many hit points
+               of damage they can withstand, and magic-​users have the least favorable table and
+               progression as regards missile and melee <rs type="#combat_desc" ref="#combat">combat</rs>. Furthermore, they can wear no armor and
+               have few weapons they can use, for martial training is so foreign to magic-use as to
+               make the two almost mutually exclusive. Magicusers can be of any alignment (explained
+               hereafter). </p>
+            <p part="N">When a magic-​user begins his or her profession, the character is usually assumed to
+               possess a strange tome in which he or she has scribed the formulae for some of the
+               spells known to the character. This spell book, and each book later added (as the
+               magic-​user advances in <rs type="#char_build" ref="#level">level</rs>s of ability, a book of spells for each higher <rs type="#char_build" ref="#level">level</rs> of
+               spells which become usable will have to have been prepared through study and research),
+               must be maintained by the magic-​user. He or she must memorize and prepare for the use of
+               each spell, and its casting makes it necessary to reabsorb the incantation by consulting
+               the proper book of spells before it can again be cast. (See <emph rend="bold">CHARACTER
+                  SPELLS</emph> for more details.) As with a11 other types of spells, those of
+               magic-​users must be spoken or read aloud. </p>
+            <p part="N">There are many powerful items of magic which only this class of character can employ.
+               Most magic scrolls, wands, staves, and many of the miscellaneous items of magic are
+               usable only by this class. Thus, while magic-​users are not strong in <rs type="#combat_desc" ref="#combat">combat</rs> with
+               weapons, they are possibly the most fearsome of all character classes when high <rs type="#char_build" ref="#level">level</rs>s
+               of ability are finally attained. Survival to that point can be a problem, however, as
+               low<rs type="#char_build" ref="#level">level</rs> magic-​users are quite weak. </p>
+            <p part="N">When a magic-​user attains 1 lth <rs type="#char_build" ref="#level">level</rs> (Wizard) or higher, he or she may enchant items or
+               scribe magic scrolls. This process requires the undivided attention of the magic-​user
+               for quite long periods of time - weeks to months - and it is also costly. As the Dungeon
+               Master is carefully instructed to keep exact record of game time spent in such activity,
+               the magic-​user will effectively remove himself or herself from a number of adventures
+               while enchanting items or inscribing scrolls of magic spells. As this relative
+               inactivity means that the character will not get experience points and treasure
+               (monetary or magical) gained from adventures which toke place during the inactive
+               period, it is not usual for a Wizard to manufacture many items or scrolls. However, as
+               occasional enchantment of items or penning of magic scrolls will take place, your
+               referee has complete information on the process, including probabilities, time required,
+               materials needed, and costs. </p>
+            <p part="N">It is possible for a magic-​user of 12th or higher <rs type="#char_build" ref="#level">level</rs> to construct a stronghold and
+               clear the countryside in a 10 or 20 mile radius of all monsters, thus ruling an area
+               much as a noble. If this is accomplished, a revenue of 5 silver pieces per inhabitant
+               per month is generated in the territory ruled. </p>
+            <fs type="table">
+               <f name="row">
+                  <fs>
+                     <f name="col"> Experience Points </f>
+                     <f name="col"> Experience <rs type="#char_build" ref="#level">Level</rs>
+                     </f>
+                     <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
+                     <f name="col">
+                        <rs type="#char_build" ref="#level">Level</rs> Title </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 0 - 2,500 </f>
+                     <f name="col"> 1 </f>
+                     <f name="col"> 1 </f>
+                     <f name="col"> Prestigidator </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 2,501 - 5,000 </f>
+                     <f name="col"> 2 </f>
+                     <f name="col"> 2 </f>
+                     <f name="col"> Evoker </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 5,000 - 10,000 </f>
+                     <f name="col"> 3 </f>
+                     <f name="col"> 3 </f>
+                     <f name="col"> Conjurer </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 10,001 - 22,500 </f>
+                     <f name="col"> 4 </f>
+                     <f name="col"> 4 </f>
+                     <f name="col"> Theurgist </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 22,501 - 40,000 </f>
+                     <f name="col"> 5 </f>
+                     <f name="col"> 5 </f>
+                     <f name="col"> Thaumaturgist </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 40,001 - 60,000 </f>
+                     <f name="col"> 6 </f>
+                     <f name="col"> 6 </f>
+                     <f name="col"> Magician </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 60,001 - 90,000 </f>
+                     <f name="col"> 7 </f>
+                     <f name="col"> 7 </f>
+                     <f name="col"> Enchanter </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 90,001 - 135,000 </f>
+                     <f name="col"> 8 </f>
+                     <f name="col"> 8 </f>
+                     <f name="col"> Warlock </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 135,001 - 250,000 </f>
+                     <f name="col"> 9 </f>
+                     <f name="col"> 9 </f>
+                     <f name="col"> Sorcerer </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 250,001 - 375,000 </f>
+                     <f name="col"> 10 </f>
+                     <f name="col"> 10 </f>
+                     <f name="col"> Necromancer </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 375,001 - 750,000 </f>
+                     <f name="col"> 11 </f>
+                     <f name="col"> 11 </f>
+                     <f name="col"> Wizard </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 750,001 - 1,125,000 </f>
+                     <f name="col"> 12 </f>
+                     <f name="col"> 11 +1 </f>
+                     <f name="col"> Wizard (12th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 1,125,001 - 1,500,000 </f>
+                     <f name="col"> 13 </f>
+                     <f name="col"> 11 + 2 </f>
+                     <f name="col"> Wizard (13th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 1,500,001 - 1,875,000 </f>
+                     <f name="col"> 14 </f>
+                     <f name="col"> 11 + 3 </f>
+                     <f name="col"> Wizard (14th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 1,875,001 - 2,250,000 </f>
+                     <f name="col"> 15 </f>
+                     <f name="col"> 11 + 4 </f>
+                     <f name="col"> Wizard (15th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 2,250,001 - 2,625,000 </f>
+                     <f name="col"> 16 </f>
+                     <f name="col"> 11 + 5 </f>
+                     <f name="col"> Wizard (16th <rs type="#char_build" ref="#level">level</rs>, or Mage) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 2,625,001 - 3,000,000 </f>
+                     <f name="col"> 17 </f>
+                     <f name="col"> 11 + 6 </f>
+                     <f name="col"> Wizard (17th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 3,000,001 - 3,375,000 </f>
+                     <f name="col"> 18 </f>
+                     <f name="col"> 11 + 7 </f>
+                     <f name="col"> Wizard (18th <rs type="#char_build" ref="#level">level</rs> or Arch-Mage) </f>
+                  </fs>
+               </f>
+            </fs>
+         </div>
+         <div n="cleric" part="N" org="uniform" sample="complete">
+            <label>
+               <emph rend="bold">The Cleric</emph>
+            </label>
+            <p part="N">As has been stated previously in the section detailing <emph rend="bold">CHARACTER
+                  ABILITIES</emph>, the principal attribute of a cleric is <rs type="#char_stats" ref="#wis">wisdom</rs>. A character must
+               have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> ability score of 9 (13 if a multi-classed half-elven cle​ric but 9
+               if a multi-classed half-orc cle​ric). If <rs type="#char_stats" ref="#wis">wisdom</rs> ability is greater than 15, the character
+               adds 10% to experience (9.v.) awarded to him or her by the referee. Example: A cle​ric
+               character gains an award of 975 experience points from the DM after a successful
+               adventure. Because the character has a <rs type="#char_stats" ref="#wis">wisdom</rs> ability score in excess of 15, he or she
+               then adds 98 experience points (975 X .10 = 97.5, or 98 E.P.) to the 975, for a total of
+               1,073 E.P. Of course, a cle​ric will benefit in other ways by having a high <rs type="#char_stats" ref="#wis">wisdom</rs> score.
+               He or she gains bonus spells from high <rs type="#char_stats" ref="#wis">wisdom</rs>, as well as a better chance to avoid the
+               effects of certain magical attacks.</p>
+            <p part="N">High ability scores in <rs type="#char_stats" ref="#str">strength</rs> and <rs type="#char_stats" ref="#con">constitution</rs> are also desirable for a character of
+               this class, and good <rs type="#char_stats" ref="#dex">dexterity</rs> is likewise of benefit.</p>
+            <p part="N">This class of character bears a certain resemblance to religious orders of knighthood of
+               medieval times. The cle​ric has an eight-sided die (d8) per <rs type="#char_build" ref="#level">level</rs> to determine how many
+               hit points (q.v.) he or she has. The cle​ric is dedicated to a deity, or deities, and at
+               the same time a skilled <rs type="#combat_desc" ref="#combat">combat</rs>ant at arms. The cle​ric can be of any alignment (q.v.)
+               save (true) neutral (see <rs type="#class_desc" ref="#dru">Druid</rs> hereafter) alignment, depending upon that of the deity
+               the cle​ric serves. All cle​rics have certain holy symbols which aid them and give power
+               to their spells. All are likewise forbidden to use edged and/or pointed weapons which
+               shed blood. All cle​rics have their own spells, bestowed upon them by their deity for
+               correct and diligent prayers and deeds.</p>
+            <p part="N">A study of the spells usable by cle​rics (see <emph rend="bold">CHARACTER SPELLS</emph>)
+               will convey the main purpose of the cle​ric. That is, the cle​ric serves to fortify,
+               protect, and revitalize. The cle​ric also has a limited number of attack spells, some of
+               which are simply the reverse form of curative incantations. Note that all spells must be
+               spoken or read aloud. In addition, the cle​ric has the ability to wear armor, carry
+               effective weaponry, and engage in hand-to-hand (melee) <rs type="#combat_desc" ref="#combat">combat</rs> with a reasonable chance
+               of success. Another important attribute of the cleric is the ability to turn away (or
+               actually command into service) the *undead* and less powerful *demons* and *devils*.</p>
+            <p part="N">The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons, spectres,
+               wights, wraiths, vampires, and zombies. These creatures, as well as demons and devils.
+               are detailed in <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>; MONSTER MANUAL. The matrix showing what
+               effect cle​rics of various <rs type="#char_build" ref="#level">level</rs>s have upon such creatures is for use by the Dungeon
+               Master only. As a rule of thumb, a cle​ric is effective against any undead monster whose
+               hit dice are not greater than those of the cle​ric. Only high <rs type="#char_build" ref="#level">level</rs> cle​rics have any hope
+               of driving away or influencing demons or devils.</p>
+            <p part="N">Only humans will normally hove cle​ricism as their sole class: thus they are the only
+               cle​rics with unlimited advancement in <rs type="#char_build" ref="#level">level</rs>.</p>
+            <p part="N">Cle​rics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fig">fighter</rs>s (the best
+               in such situations). They move upwards in <rs type="#combat_desc" ref="#combat">combat</rs> ability in steps consisting of three
+               ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) against magical and poison
+               attacks in like steps.</p>
+            <p part="N">Cle​rics can employ a fair number of magic items including most potions; cle​rical and
+               "protection" scrolls; most rings; some wands, rods, and staves; many other magical
+               items; and all of the non-edged, non-pointed magical weaponry. As they are able to wear
+               armor, cle​rics can employ all forms of magic and magic shields, too.</p>
+            <p part="N">When a cle​ric achieves 8th <rs type="#char_build" ref="#level">level</rs> (Patriarch or Matriarch) he or she automatically
+               attracts followers if the cle​ric establishes a place of worship — a building of not less
+               than 2,000 square feet in floor area and serve without pay so long as the cle​ric does
+               not change deities and/or alignment. These followers number between 20 and 200 (wd10,
+               totaled, and multiplied by 10). In addition, there will be followers who are
+               *men-at-arms* (q.v.), and your referee will relay the types and numbers at the
+               appropriate time.</p>
+            <p part="N">Upon reaching 9th <rs type="#char_build" ref="#level">level</rs> (High Priest or High Priestess), the cle​ric has the option of
+               constructing a religious stronghold. This fortified place must contain a large temple,
+               cathedral, or church of not less than 2500 square feet on the ground floor. It can be a
+               castle, a monastery, an abbey or the like. It must be dedicated to the cle​ric's deity
+               (or deities). The cost of construction will be only one-half the usual for such a place
+               because of religious help. If the cle​ric then clears the surrounding territory and
+               humans dwell in this area, there will be a monthly revenue of 9 silver pieces per
+               inhabitant from trade, taxation, and tithes.</p>
+            <p part="N">
+               <emph rend="bold">CLERICS TABLE I</emph>
+            </p>
+            <fs type="table">
+               <f name="row">
+                  <fs>
+                     <f name="col"> Experience Points </f>
+                     <f name="col"> Experience <rs type="#char_build" ref="#level">Level</rs>
+                     </f>
+                     <f name="col"> 8-Sided Dice for Accumulated Hit Points </f>
+                     <f name="col">
+                        <rs type="#char_build" ref="#level">Level</rs> Title </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 0-1,500 </f>
+                     <f name="col"> 1 </f>
+                     <f name="col"> 1 </f>
+                     <f name="col"> Acolyte </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 1,501-3,000 </f>
+                     <f name="col"> 2 </f>
+                     <f name="col"> 2 </f>
+                     <f name="col"> Adept </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 3,001-6,000 </f>
+                     <f name="col"> 3 </f>
+                     <f name="col"> 3 </f>
+                     <f name="col"> Priest </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 6,001-13,000 </f>
+                     <f name="col"> 4 </f>
+                     <f name="col"> 4 </f>
+                     <f name="col"> Curate </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 13,001-27,000 </f>
+                     <f name="col"> 5 </f>
+                     <f name="col"> 5 </f>
+                     <f name="col"> - </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 27,501-55,000 </f>
+                     <f name="col"> 6 </f>
+                     <f name="col"> 6 </f>
+                     <f name="col"> Canon </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 55,001-110,000 </f>
+                     <f name="col"> 7 </f>
+                     <f name="col"> 7 </f>
+                     <f name="col"> Lama </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 110,001-225,000 </f>
+                     <f name="col"> 8 </f>
+                     <f name="col"> 8 </f>
+                     <f name="col"> Patriarch </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 225,000,450,000 </f>
+                     <f name="col"> 9 </f>
+                     <f name="col"> 9 </f>
+                     <f name="col"> High Priest </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 450,001-675,000 </f>
+                     <f name="col"> 10 </f>
+                     <f name="col"> 9+2 </f>
+                     <f name="col"> High Priest (10th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+               <f name="row">
+                  <fs>
+                     <f name="col"> 675,001-900,000 </f>
+                     <f name="col"> 11 </f>
+                     <f name="col"> 9+4 </f>
+                     <f name="col"> high Priest (11th <rs type="#char_build" ref="#level">level</rs>) </f>
+                  </fs>
+               </f>
+            </fs>
+            <p part="N">225,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> beyond the 11th. </p>
+            <p part="N">Cle​rics gain 2 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
+            <p part="N">
+               <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>-CLERICS</emph>
+            </p>
+            <!--
+            table to be inputted
+            -->
+            <p part="N">*Usable only by cle​rics of 17 or greater <rs type="#char_stats" ref="#wis">wisdom</rs>
+            </p>
+            <p part="N">**Usable only by cle​rics of 18 or greater <rs type="#char_stats" ref="#wis">wisdom</rs>
+            </p>
+         </div>
+         <div n="druid" part="N" org="uniform" sample="complete">
+            <label>
+               <emph rend="bold">The Dru​id</emph>
+            </label>
+            <p part="N">The dru​id is a sub-class of <rs type="#class_desc" ref="#cle">cleric</rs>s. They are the only absolute neutrals (see <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as balancing
+               forces of nature which are necessary for the continuation of all things. As priests of
+               nature, they must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> of 12 and a <rs type="#char_stats" ref="#cha">charisma</rs> of 15. Both of these major
+               attributes must exceed 15 if a dru​id is to gain a 10% bonus to earned experience.</p>
+            <p part="N">It will be noted that the spells usable by dru​ids are more attuned to nature and the
+               outdoors than are the spells of other <rs type="#class_desc" ref="#cle">cleric</rs>s or magic-users.</p>
+            <p part="N">Nonetheless, dru​ids serve to <rs type="#char_stats" ref="#str">strength</rs>en, protect, and revitalize as the usual <rs type="#class_desc" ref="#cle">cleric</rs>
+               does. The more powerful dru​idic spells, as well as their wider range of weaponry, make
+               up for the fact that dru​ids are unable to use any armor or shields other than leather
+               armor and wooden shields (metallic armor spoils their magical powers). They must speak
+               or read spells aloud. Due to their involvement with living, growing things, dru​ids have
+               no power to turn or control undead, demons, or devils. </p>
+            <p part="N">Dru​ids can be visualized as medieval cousins of what the ancient Celtic sect of Dru​ids
+               would have become had it survived the Roman conquest. They hold trees (particularly oak
+               and ash), the sun, and the moon as deities. Mistletoe is the holy symbol of dru​ids, and
+               it gives power to their spells. They have an obligation to protect trees and wild
+               plants, crops, and to a lesser extent, their human followers and animals. Thus, dru​ids
+               will never destroy woodlands or crops no matter what the circumstances. Even though a
+               woods, for example, were evilly hostile, dru​ids would not destroy it, although nothing
+               would prevent them from changing the nature of the place if the desire and wherewithal
+               existed. In similar fashion, they avoid slaying wild animals or even domestic ones
+               except as necessary for self-preservation and sustenance. </p>
+            <p part="N">If dru​ids observe any creature destroying their charges, the dru​ids are unlikely to risk
+               their lives to prevent the destruction. Rather, it is probable that the dru​ids will seek
+               retribution and revenge at a later date as opportunity presents itself. </p>
+            <p part="N">In connection with their nature worship, dru​ids have certain innate powers which are
+               gained at higher <rs type="#char_build" ref="#level">level</rs>. At 3rd <rs type="#char_build" ref="#level">level</rs> (Initiate of the 1st Circle), a dru​id gains the
+               following obilities:</p>
+            <list>
+               <item> 1. Identification of plant type </item>
+               <item> 2. Identification of animal type </item>
+               <item> 3. Identification of pure water </item>
+               <item> 4. Power to pass through overgrown areas (undergrowth of tangled thorns, briar
+                  patches, etc.) without leaving a discernible trail and at normal movement rate (q.v.)
+               </item>
+            </list>
+            <p part="N">At 7th <rs type="#char_build" ref="#level">level</rs> (Initiate of the 5th Circle), the following additional powers are
+               gained:</p>
+            <list>
+               <item> 1. Immunity from charm spells cast by any creature basically associated with the
+                  woodlands, i.e. dryads, nixies, sylphs, etc. </item>
+               <item> 2. Ability to change form up to three times per day, actually becoming, in all
+                  respects save the mind, a reptile, bird or mammal. </item>
+               <item> A. Each type of creature form can be assumed but once per day. </item>
+               <item> B. The size of creature form assumed con vary from as small as a bullfrog,
+                  bluejay or bat to as large as a large snake, an eagle, or a black bear (about double
+                  the weight of the dru​id). </item>
+               <item> C. Each assumption of a new form removes from 10% to 60% (d6, multiply by 10) of
+                  the hit points of damage, if any, the dru​id has sustained prior to changing form.
+               </item>
+            </list>
+            <p part="N">Dru​ids have their own secret language, and all speak it in addition to their other
+               tongues (alignment, common, and others known). Upon becoming a 3rd <rs type="#char_build" ref="#level">level</rs> dru​id (Initiate
+               of the 1st Circle), and with each <rs type="#char_build" ref="#level">level</rs> increase thereafter, a dru​id gains a language of
+               his choice: centaur, dryad, elvish, faun, gnome, green dragon, hill giant, lizardman,
+               manticore, nixie, pixie, sprite, treantish.</p>
+            <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs>, dru​ids fight as <rs type="#class_desc" ref="#cle">cleric</rs>s, but they do suffer somewhat from their
+               inability to wear protective armor of metal. They likewise make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> (9.v.) as
+               <rs type="#class_desc" ref="#cle">cleric</rs>s, but against fire and lightning (electrical) attacks they get a bonus of +2 on
+               their dice rolls.</p>
+            <p part="N">Dru​ids can use those magic items not otherwise proscribed which are for all classes and
+               those for regular <rs type="#class_desc" ref="#cle">cleric</rs>s which are not written, i.e. books and scrolls.</p>
+            <p part="N">At the upper <rs type="#char_build" ref="#level">level</rs>s there are only a limited number of characters. At 12th <rs type="#char_build" ref="#level">level</rs> (Dru​id)
+               there can be but nine of these nature priests. Each such 12th <rs type="#char_build" ref="#level">level</rs> dru​id is the leader
+               of a body of lesser dru​ids and will have an entourage of three of their underlings, i.e.
+               the lowest (in experience) Dru​id (12th <rs type="#char_build" ref="#level">level</rs>) will have three Aspirants (1st <rs type="#char_build" ref="#level">level</rs>) to
+               serve him or her, while the highest (in experience) will have three Initiates of the 7th
+               Circle (9th <rs type="#char_build" ref="#level">level</rs>). Initiates of the 8th and 9th Circles are under direct supervision of
+               the three Archdru​ids and The Great Dru​id respectively.</p>
+            <p part="N">Above all other druids is a lone figure, The Great Dru​id. The supreme dru​id is always
+               attended by nine Initiates of the 9th Circle.</p>
+            <p part="N">(Note: It is possible that other henchmen and hirelings, as well as worshippers, will be
+               found with any particular dru​id. All servitors of upper-<rs type="#char_build" ref="#level">level</rs> dru​ids are faithful
+               protectors. They are not otherwise considered henchmen (q.v.) per se.) </p>
+            <p part="N">At such time as a dru​id class player character attains experience points sufficient to
+               advance him or her to Dru​id (12th <rs type="#char_build" ref="#level">level</rs>), the corresponding powers are gained only:</p>
+            <list>
+               <item> 1. If there are currently fewer than nine other characters of Dru​id <rs type="#char_build" ref="#level">level</rs>, or </item>
+               <item> 2. The player character bests one of the nine Dru​id <rs type="#char_build" ref="#level">level</rs> characters in spell or
+                  hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs>. If the <rs type="#combat_desc" ref="#combat">combat</rs> is not mortal, the losing <rs type="#combat_desc" ref="#combat">combat</rs>ant drops the
+                  exact number of experience points necessary to place him or her in the beginning of
+                  the next lower <rs type="#char_build" ref="#level">level</rs>. </item>
+            </list>
+            <p part="N">If the player character succeeds, he or she becomes a Dru​id, with full powers, and the
+               former Dru​id (assuming case 2, above) becomes an Initiate of the 9th Circle. If the
+               player character loses, he or she remains at lower <rs type="#char_build" ref="#level">level</rs> and actually has fewer
+               experience points in the bargain. </p>
+            <p part="N">This process is repeated with respect to a Dru​id becoming an Archdru​id and for an
+               Archdru​id becoming the Great Dru​id. Multiple attempts to move upwards are possible as
+               long as the character survives.</p>
+            <p part="N">
+               <emph rend="bold">DRU​IDS (<rs type="#class_desc" ref="#cle">Cleric</rs>s) TABLE I.</emph>
+            </p>
+            <!--table to be inputted-->
+            <p part="N">
+               <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRU​IDS (<rs type="#class_desc" ref="#cle">CLERIC</rs>S)</emph>
+            </p>
+            <!--table to be inputted-->
+            <p part="N">Dru​ids as a class do not dwell permanently in castles, or even in cities or towns. All
+               dru​ids prefer to live in scared groves, dwelling in sod, log, or stone buildings of
+               smallish size. When attaining <rs type="#char_build" ref="#level">level</rs>s above the 1 lth, characters will generally inhabit
+               building complexes set in woodlands and similar natural surroundings.</p>
+         </div>
+         <div n="fighter" part="N" org="uniform" sample="complete">
+            <label>
+               <emph rend="bold">The Fig​hter</emph>
+            </label>
+            <p part="N">The principal attribute of a fighter is <rs type="#char_stats" ref="#str">strength</rs>. To become a fighter, a character must
+               have a minimum <rs type="#char_stats" ref="#str">strength</rs> of 9 and a <rs type="#char_stats" ref="#con">constitution</rs> of 7 or greater. A good <rs type="#char_stats" ref="#dex">dexterity</rs> rating
+               is also highly desirable. If a fig​hter has <rs type="#char_stats" ref="#str">strength</rs> above 15, he or she adds 10% to
+               experience points awarded by the Dungeon Master. Also, high <rs type="#char_stats" ref="#str">strength</rs> gives the fig​hter a
+               better chance to hit an opponent and causes an increased amount of damage. </p>
+            <p part="N">Fig​hters have a ten-sided die (d10) for determination of their hit points per <rs type="#char_build" ref="#level">level</rs>. No
+               other class of character (save the <rs type="#class_desc" ref="#pal">paladin</rs> and ranger (qq.v.) sub-classes of fig​hters)
+               is so strong in this regard. Fig​hters ore the strongest of characters in regards to
+               sheer physical <rs type="#char_stats" ref="#str">strength</rs>, and they are the best at hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs> Any sort of armor
+               or weapon is usable by fig​hters. Fig​hters may be of any alignment - good or evil, lawful
+               or chaotic, or neutral. </p>
+            <p part="N">Although fig​hters do not have magic spells to use, their armor and weapons can
+               compensate. They have the most advantageous <rs type="#combat_desc" ref="#combat">combat</rs> table and generally have good saving
+               throw (q.v.) possibilities as well. </p>
+            <p part="N">Fig​hters can employ many magical items, including potions; "protection" scrolls; many
+               rings; a few wands; one rod; many other magic items; and all forms of armor, shields and
+               weapons. </p>
+            <p part="N">When a fig​hter attains 9th <rs type="#char_build" ref="#level">level</rs> (Lord), he or she may opt to establish a freehold. This
+               is done by building some type of castle and clearing the area in a radius of 20 to 50
+               miles around the stronghold, making it free from a11 sorts of hostile creatures.
+               Whenever such a freehold is established and cleared, the fig​hter will:</p>
+            <list>
+               <item> 1. Automatically attract a body of men-at-arms led by an aboveaverage fig​hter.
+                  These men will serve as mercenaries so long as the fig​hter maintains his or her
+                  freehold and pays the men-at-arms; and </item>
+               <item> 2. Collect a monthly revenue of 7 silver pieces for each and every inhabitant of
+                  the freehold due to trade, tariffs, and taxes. </item>
+            </list>
+            <p part="N">
+               <emph rend="bold">FIG​HTERS TABLE</emph>
+            </p>
+            <!-- table to be filled out -->
+            <p part="N">250,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> beyond the 11th. </p>
+            <p part="N">Fig​hters gain 3 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
+         </div>
+         <div n="paladin" part="N" org="uniform" sample="complete">
+            <label>
+               <emph rend="bold">The Pal​adin</emph>
+            </label>
+            <p part="N">A pal​adin character is a fig​hter sub-class, but unlike normal fig​hters, all pal​adins
+               must begin as lawful good in alignment (q.v.) and always remain lawful good or
+               absolutely lose all of the special powers which are given to them. They have both
+               fighting abilities and limited spell powers (at high <rs type="#char_build" ref="#level">level</rs>). To become a pal​adin a
+               character must be human, have a <rs type="#char_stats" ref="#str">strength</rs> of not less than 12, a minimum <rs type="#char_stats" ref="#int">intelligence</rs> of
+               9, a <rs type="#char_stats" ref="#wis">wisdom</rs> of 13 or more, a minimum <rs type="#char_stats" ref="#con">constitution</rs> of 9, and not less than 17 <rs type="#char_stats" ref="#cha">charisma</rs>.
+               If a pal​adin has both <rs type="#char_stats" ref="#str">strength</rs> and <rs type="#char_stats" ref="#wis">wisdom</rs> in excess of 15, he or she gains the benefit
+               of adding 10% to the experience points awarded by the Dungeon Master. </p>
+            <p part="N">Law and good deeds are the meat and drink of pal​adins. If they ever knowingly perform an
+               act which is chaotic in nature, they must seek a high <rs type="#char_build" ref="#level">level</rs> (7th or above) <rs type="#class_desc" ref="#cle">cleric</rs> of
+               lawful good alignment, confess their sin, and do penance as prescribed by the <rs type="#class_desc" ref="#cle">cleric</rs>. If
+               a pal​adin should ever knowingly and willingly perform on evil act, he or she loses the
+               status of pal​adinhood immediately and irrevocably All benefits are then lost, and no
+               deed or magic can restore the character to pal​adinhood; he or she is everafter a
+               fig​hter.</p>
+            <p part="N">The benefits of a pal​adin are:</p>
+            <list>
+               <item> 1. Detect evil at up to 60' distance, as often as desired, but only when the
+                  pal​adin is concentrating on determining the presence of evil and seeking to detect it
+                  in the right general direction. </item>
+               <item> 2. Make all *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) at +2 on the dice. </item>
+               <item> 3. Immunity to all forms of disease </item>
+               <item> 4. The ability to "lay on hands", either on others, or on his or her own person,
+                  to cure wounds; this heals 2 hit points of damage per <rs type="#char_build" ref="#level">level</rs> of experience the pal​adin
+                  has attained, but laying on hands can be performed but once per day. </item>
+               <item> 5. The ability to cure disease of any sort; this can be done once per week for
+                  each five <rs type="#char_build" ref="#level">level</rs>s of experience the pal​adin has attained, i.e. at <rs type="#char_build" ref="#level">level</rs>s 1 through 5
+                  one disease per week, at <rs type="#char_build" ref="#level">level</rs>s 6 through 10 two diseases, at <rs type="#char_build" ref="#level">level</rs>s 11 through 15
+                  three diseases, ect. </item>
+               <item> 6. The continuing emanation of o protection from evil (see <emph rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the pal​adin. </item>
+            </list>
+            <p part="N">Furthermore:</p>
+            <list>
+               <item> 7. At 3rd <rs type="#char_build" ref="#level">level</rs>, the pal​adin gains the power to affect undead and devils and
+                  demons as if he or she were a 1 st <rs type="#char_build" ref="#level">level</rs>
+                  <rs type="#class_desc" ref="#cle">cleric</rs>, and this power goes upwards with
+                  each <rs type="#char_build" ref="#level">level</rs> of experience the pal​adin gains; sa at 4th <rs type="#char_build" ref="#level">level</rs> the effect is that of a
+                  2nd <rs type="#char_build" ref="#level">level</rs>
+                  <rs type="#class_desc" ref="#cle">cleric</rs>, at 5th it is that of a 3rd <rs type="#char_build" ref="#level">level</rs>
+                  <rs type="#class_desc" ref="#cle">cleric</rs>, etc. (See The <rs type="#class_desc" ref="#cle">Cleric</rs>
+                  above.) </item>
+               <item> 8. At 4th <rs type="#char_build" ref="#level">level</rs> — or at any time thereafter — the pal​adin may call for his
+                  warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice (5d8
+                  plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it will magically
+                  appear, but only one such animal is available every ten years, so that if the first
+                  is lost the pal​adin must wait until the end of the period for another. </item>
+               <item> 9. If a pal​adin has a "Holy Sword" (a special Magic Sword which your referee is
+                  aware of and will explain to you if the need arises), he or she projects a circle of
+                  power 1" in diameter when the Holy Sword is unsheathed and held; and this power
+                  dispels magic (see <emph rend="bold">CHARACTER SPELLS</emph>, dispel magic) at the
+                  <rs type="#char_build" ref="#level">level</rs> of magic use equal to the experience <rs type="#char_build" ref="#level">level</rs> of the pal​adin. </item>
+               <item> 10. At 9th <rs type="#char_build" ref="#level">level</rs> (through 20th <rs type="#char_build" ref="#level">level</rs>) of experience, pal​adins gain the ability to
+                  employ <rs type="#class_desc" ref="#cle">cleric</rs> spells (q.v.). They may never use scrolls of spells, however, except
+                  those normally usable by <rs type="#class_desc" ref="#fig">fighter</rs>s. </item>
+            </list>
+            <p part="N">The following strictures apply to pal​adins:</p>
+            <list>
+               <item> 1. They may never retain more than ten magic items; these may never exceed: </item>
+               <item> armor, 1 (suit) </item>
+               <item> shield, 1 </item>
+               <item> weapons*, 4 </item>
+               <item> any other magic items, 4 </item>
+            </list>
+            <p part="N">*these include daggers, swords, etc.; and such items as magic bows and magic arrows are
+               considered as but 1 weapon</p>
+         </div>
       </body>
    </text>
 </TEI>

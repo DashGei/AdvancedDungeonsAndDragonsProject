@@ -9,45 +9,45 @@
     
     <!--nrg: adds the header and navbar onto the HTML file-->
     <xsl:template match="/">
-        <html>
-            <head>
-                <title>AD&amp;D 1e Player's Handbook</title>
-                <meta charset="UTF-8" />
-                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                <link rel="stylesheet" type="text/css" href="style.css" />
-                <script type="text/javascript" src="script.js" defer="defer"/>
-            </head>               
-            <body class="no-transition">
-                <div class="text-frame">
-                    <header>
-                        <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
-                            Handbook</h1>
-                        <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
-                            110 at PSU Behrend</h2>
-                        <nav>
-                            <a href="index.html">HOME</a> | 
-                            <a href="classes.html">classes</a> |
-                            <a href="races.html">races</a> |
-                            <a href="spells.html">spells</a>
-                        </nav>
-                    </header>
-                </div>
-                <xsl:apply-templates select="//body"/>
-            </body>
-        </html>
+        <xsl:result-document href="../docs/classes.html">
+            <html>
+                <head>
+                    <title>AD&amp;D 1e Player's Handbook</title>
+                    <meta charset="UTF-8" />
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                    <link rel="stylesheet" type="text/css" href="style.css" />
+                    <script type="text/javascript" src="script.js" defer="defer"/>
+                </head>               
+                <body class="no-transition">
+                    <div class="text-frame">
+                        <header>
+                            <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
+                                Handbook</h1>
+                            <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
+                                110 at PSU Behrend</h2>
+                            <nav>
+                                <a href="index.html">HOME</a> | 
+                                <a href="classes.html">classes</a> |
+                                <a href="races.html">races</a> |
+                                <a href="spells.html">spells</a>
+                            </nav>
+                        </header>
+                    </div>
+                    <xsl:apply-templates select="//body"/>
+                </body>
+            </html>
+        </xsl:result-document>
     </xsl:template> 
     
-    <!--nrg: separates page into a new <figure> at every <label>-->
-    <xsl:template match="div[label] | body[label]">
-        <xsl:for-each-group select="*" group-starting-with="label">
+    <!--nrg: separates page into a new <figure> for every <div>-->
+    <xsl:template match="div">
             <figure>
                 <div class="text-frame">
                     <div class="content-cols">
-                        <xsl:apply-templates select="current-group()"/>
+                        <xsl:apply-templates/>
                     </div>
                 </div>
             </figure>
-        </xsl:for-each-group>
     </xsl:template>
     
     <!--nrg: adds in the body of the text -->
@@ -123,8 +123,6 @@
                         Page: <xsl:value-of select="$matchingGloss/@n"/> | <!--nrg: page number(s) of tooltip text-->
                         Coded by: <xsl:value-of select="$glossary//item/list/item[@xml:id = substring-after($matchingGloss/@resp, '#')]/preceding-sibling::label[1]"/><!--nrg: encoder info, should find in glossary later-->
                     </span>
-                    <button type="button" class="collapseButton">Handbook</button>
-                    <iframe class="collapsible" src="{concat('content/players-handbook.pdf#page=', $matchingGloss/@n + 1)}"/>
                 </span>
             </span>
         </span>
