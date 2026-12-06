@@ -27,24 +27,55 @@
                                 110 at PSU Behrend</h2>
                             <nav>
                                 <a href="index.html">HOME</a> | 
+                                <a href="toc.html">table of contents</a> | 
                                 <a href="classes.html">classes</a> |
                                 <a href="races.html">races</a> |
                                 <a href="spells.html">spells</a>
                             </nav>
                         </header>
                     </div>
-                    <div class="text-frame" id="toc">
-                        <div class="content">
-                            <table class="styled-table">
-                                <thead>
-                                    <th>Class</th>
-                                    <th>Tooltip Information</th>
-                                </thead>
-                                <xsl:apply-templates mode="toc" select="//body"/>
-                            </table>
-                        </div>
-                    </div>
                     <xsl:apply-templates select="//body"/>
+                </body>
+            </html>
+        </xsl:result-document>
+        <xsl:result-document href="../docs/toc.html">
+            <html>
+                <head>
+                    <title>AD&amp;D 1e Player's Handbook</title>
+                    <meta charset="UTF-8" />
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                    <link rel="stylesheet" type="text/css" href="style.css" />
+                    <script type="text/javascript" src="script.js" defer="defer"/>
+                </head>               
+                <body class="no-transition">
+                    <div class="text-frame">
+                        <header>
+                            <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
+                                Handbook</h1>
+                            <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
+                                110 at PSU Behrend</h2>
+                            <nav>
+                                <a href="index.html">HOME</a> | 
+                                <a href="toc.html">table of contents</a> | 
+                                <a href="classes.html">classes</a> |
+                                <a href="races.html">races</a> |
+                                <a href="spells.html">spells</a>
+                            </nav>
+                        </header>
+                    </div>
+                    <figure>
+                        <div class="text-frame" id="toc">
+                            <div class="content">
+                                <table class="styled-table">
+                                    <tr>
+                                        <th>Class</th>
+                                        <th>Tooltip Information</th>
+                                    </tr>
+                                    <xsl:apply-templates mode="toc" select="//body"/>
+                                </table>
+                            </div>
+                        </div>
+                    </figure>
                 </body>
             </html>
         </xsl:result-document>
@@ -62,27 +93,28 @@
             <td>
                 <a href="classes.html#{@n}">
                     <!--nrg: returns the id of each class with the first letter uppercased-->
-                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>                </a>
+                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>
+                </a>
             </td>
             <td>
                 <div class="content">
-                <table class="styled-table">
-                    <thead>
-                        <th>Tooltip</th>
-                        <th>Count</th>
-                    </thead>
-                    <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
-                        <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
+                    <table class="styled-table" id="{lower-case(current()/@n)}">
                         <tr>
-                            <td>
-                                <xsl:value-of select="lower-case(current())"/>
-                            </td>
-                            <td>
-                                <xsl:value-of select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"/>
-                            </td>
+                            <th>Tooltip</th>
+                            <th>Count</th>
                         </tr>
-                    </xsl:for-each>
-                </table>
+                        <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
+                            <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
+                            <tr>
+                                <td>
+                                    <xsl:value-of select="lower-case(current())"/>
+                                </td>
+                                <td>
+                                    <xsl:value-of select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"/>
+                                </td>
+                            </tr>
+                        </xsl:for-each>
+                    </table>
                 </div>
             </td>
         </tr>
@@ -139,7 +171,7 @@
         <h1>
             <xsl:apply-templates/>
         </h1>
-        <a href="classes.html#toc">Back to TOC</a>
+        <a href="toc.html#{parent::div/@n}">Back to TOC</a>
     </xsl:template>
     
     <!--nrg: changes TEI lists to HTML unordered lists-->
