@@ -44,6 +44,11 @@ a {
     color: #A4A4ED;
 }
 
+a.tooltip {
+    color: inherit;
+    text-decoration: inherit;
+}
+
 header {
     text-align: center;
     align-items: center;
@@ -149,14 +154,12 @@ span.tt-frame {
     box-sizing: border-box;
     opacity: 0;
     visibility: hidden;
-    pointer-events: none;
     transition: opacity 0.15s ease, visibility 0.15s ease;
 }
 
 .tooltip-trigger.is-open span.tt-frame {
     opacity: 1;
     visibility: visible;
-    pointer-events: auto;
 }
 
 span.tt-cont {

@@ -33,16 +33,47 @@
                             </nav>
                         </header>
                     </div>
+                    <div class="text-frame" id="toc">
+                        <div class="content">
+                            <table class="styled-table">
+                                <thead>
+                                    <th>Class</th>
+                                    <th>Tooltip Information</th>
+                                </thead>
+                                <xsl:apply-templates mode="toc" select="//body"/>
+                            </table>
+                        </div>
+                    </div>
                     <xsl:apply-templates select="//body"/>
                 </body>
             </html>
         </xsl:result-document>
     </xsl:template> 
     
+    <!--nrg: accessing the glossary-->
+    <xsl:variable name="glossary" as="document-node()"
+        select="doc('../markup/glossary.xml')"/>
+    
+    <!--nrg: creates the table of contents links and populates with tooltip data-->
+    <xsl:template match="div" mode="toc">
+        <tr>
+            <td>
+                <a href="classes.html#{@n}">
+                    <!--nrg: returns the id of each class with the first letter uppercased-->
+                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>                </a>
+            </td>
+            <td>
+                <table class="styled-table">
+                    <xsl:value-of select="descendant::rs => count()"/>
+                </table>
+            </td>
+        </tr>
+    </xsl:template>
+    
     <!--nrg: separates page into a new <figure> for every <div>-->
     <xsl:template match="div">
             <figure>
-                <div class="text-frame">
+                <div class="text-frame" id="{@n}">
                     <div class="content-cols">
                         <xsl:apply-templates/>
                     </div>
@@ -84,11 +115,13 @@
         </strong>
     </xsl:template>
     
-    <!--nrg: changes TEI <label> to HTML <h1> for headers-->
+    <!--nrg: changes TEI <label> to HTML <h1> for headers,
+            also adds in the link to return to the TOC-->
     <xsl:template match="label">
         <h1>
             <xsl:apply-templates/>
         </h1>
+        <a href="classes.html#toc">Back to TOC</a>
     </xsl:template>
     
     <!--nrg: changes TEI lists to HTML unordered lists-->
@@ -103,10 +136,6 @@
         </li>
     </xsl:template>
     
-    <!--nrg: accessing the document-->
-    <xsl:variable name="glossary" as="document-node()"
-        select="doc('../markup/glossary.xml')"/>
-    
     <!-- ebb: Find the gloss item elements -->
     <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
     
@@ -114,7 +143,9 @@
         <!--nrg: This is the HTML structure of a tooltip-->
         <span class="{concat(current()/substring-after(current()/@type, '#'), ' tooltip-trigger')}">
             <xsl:variable name="matchingGloss" as="element()+" select="$glossary//item/list/item[@xml:id = substring-after(current()/@ref, '#')]"/>
-            <xsl:apply-templates/> <!--nrg: matching string, text that contains the tooltip-->
+            <a class="tooltip" href="content/players-handbook.pdf#page={$matchingGloss/(@n + 1)}"> <!--nrg: this links to the matching page in the handbook. will maybe get a dedicated page in the future -->
+                <xsl:apply-templates/> <!--nrg: matching string, text that contains the tooltip-->
+            </a> 
             <span class="tt-frame">
                 <span class="tt-cont">
                     <xsl:value-of select="$matchingGloss/p[@ana = '#tto']"/><br/> <!--nrg: content of the tooltip-->
