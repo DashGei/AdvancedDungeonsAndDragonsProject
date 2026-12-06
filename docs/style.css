@@ -256,6 +256,7 @@ iframe {
     text-align: left;
     font-size: 20px;
     padding: 12px 15px;
+    table-layout: fixed;
 }
 
 .table-scroll {
@@ -271,7 +272,7 @@ iframe {
 
 .styled-table td,
 .styled-table th {
-    padding: 12px 15px;
+    padding: 6px 6px;
 }
 
 .styled-table tr.active-row {
