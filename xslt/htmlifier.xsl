@@ -56,6 +56,8 @@
     
     <!--nrg: creates the table of contents links and populates with tooltip data-->
     <xsl:template match="div" mode="toc">
+        <xsl:variable name="currentDiv" as="element(div)" select="current()"/>
+        
         <tr>
             <td>
                 <a href="classes.html#{@n}">
@@ -63,9 +65,25 @@
                     <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>                </a>
             </td>
             <td>
+                <div class="content">
                 <table class="styled-table">
-                    <xsl:value-of select="descendant::rs => count()"/>
+                    <thead>
+                        <th>Tooltip</th>
+                        <th>Count</th>
+                    </thead>
+                    <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
+                        <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
+                        <tr>
+                            <td>
+                                <xsl:value-of select="lower-case(current())"/>
+                            </td>
+                            <td>
+                                <xsl:value-of select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"/>
+                            </td>
+                        </tr>
+                    </xsl:for-each>
                 </table>
+                </div>
             </td>
         </tr>
     </xsl:template>
