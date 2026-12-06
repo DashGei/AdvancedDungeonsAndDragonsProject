@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>Home - AD&amp;D 1e Player's Handbook</title>
+        <link rel="icon" type="image/png" sizes="32x32" href="content/icon.png"/>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" type="text/css" href="style.css" />
+    </head>
+    
+    <body>
+        <div class="text-frame">
+            <header>
+                <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
+                    Handbook</h1>
+                <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
+                    110 at PSU Behrend</h2>
+                <nav>
+                    <a href="index.html">home</a> | 
+                    <a href="toc.html">table of contents</a> | 
+                    <a href="classes.html">classes</a> |
+                    <a href="races.html">races</a>
+                </nav>
+            </header>
+        </div>
+        <figure>
+            <div class="text-frame">
+                <div class="content-cols">
+                    <div class="centered"><h1>About The Project</h1></div>
+                    <p>The main process for the tool-tipped classes, races, and (WIP) spells pages are:</p>
+                    <ol>
+                        <li>Handcode a simple <strong>XML</strong> file with <code>&lt;p&gt;</code> elements for text and <code>&lt;fs&gt;</code> for charts</li>
+                        <li>Run an <strong>XSLT</strong> identity transformation on the initial <strong>XML</strong> file that adds <code>&lt;rs&gt;</code> elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary</li>
+                        <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages</li>
+                    </ol>
+                    <div class="centered"><img src="content/awesome_guys.png"/></div>
+                </div>
+            </div>
+            <div class="text-frame">
+                <div class="content">
+                    <div class="centered"><h1>Encoding Examples</h1></div>
+                    <p>Here is an example of the encoding methods in glossary.xml, shortened down to just one entry in the Character Stats category:</p>
+                        <pre class="table-scroll"><code>
+&lt;list type="gloss"&gt;
+    &lt;label&gt;Character Stats&lt;/label&gt;
+    &lt;item&gt;
+        &lt;list xml:id="char_stats" type="gloss"&gt;
+            &lt;label&gt;Intelligence&lt;/label&gt;
+            &lt;item xml:id="int" resp="#nrg" n="10"&gt;
+                &lt;p n="1" ana="#tto"&gt; Intelligence is quite similar to what is currently known
+                    as intelligence quotient, but it also includes mnemonic ability, reasoning,
+                    and learning ability outside those measured by the written word. &lt;/p&gt;
+                &lt;p n="2"&gt;Intelligence dictates the number of languages in which the character
+                    is able to converse. &lt;emph rend="italics"&gt;Non-human characters typically are
+                        able to speak more languages than are human characters, but intelligence
+                        likewise affects the upper limit of their abilities as well, and there
+                        are racial limitations.&lt;/emph&gt;&lt;/p&gt;
+                &lt;p n="3"&gt;Moreover, intelligence is the forte of magic-users, for they must be
+                    perspicacious in order to correctly understand magic and memorize spells. &lt;/p&gt;
+                &lt;p n="4"&gt;Therefore, intelligence is the major characteristic of magic-users,
+                    and those with intelligence of 16 or more gain a bonus of 10% of earned
+                    experience. Spells above 4th level cannot be learned by magic-users with
+                    minimal intelligence, and intelligence similarly dictates how many spells
+                    may be known and what level spells may be known, for only the highest
+                    intelligence is able to comprehend the mighty magics contained in 9th level
+                    spells.&lt;/p&gt;
+            &lt;/item&gt;
+        &lt;/list&gt;
+    &lt;/item&gt;
+&lt;/list&gt;
+                        </code></pre>
+                </div>
+            </div>
+            <div class="text-frame">
+                <div class="content">
+                    <div class="centered"><h1>AD&amp;D History</h1></div>
+                    <p>AD&amp;D was created by Gary Gygax and his company, TSR Inc. The original blah blah blah</p>
+                </div>
+            </div>
+            <div class="text-frame">
+                <div class="content">
+                    <div class="centered"><h1>The Creators</h1></div>
+                    <dl>
+                        <dt><strong>Dash Geiser</strong></dt>
+                        <dd>yucky</dd>
+                        <dt><strong>Rayne Robertson</strong></dt>
+                        <dd>stinky</dd>
+                        <dt><strong>Nick Grundman</strong></dt>
+                        <dd>smelly</dd>
+                    </dl>
+                </div>
+            </div>
+            <div class="text-frame">
+                <div class="content">
+                    <div class="centered"><h1>Sources</h1></div>
+                    <p>Title font</p>
+                    <p>AD&amp;D guidebook</p>
+                    <p>Background image</p>
+                </div>
+            </div>
+            <div class="text-frame">
+                <div class="content centered">
+                    <h1>The Whole Guidebook</h1>
+                    <p>Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's handbook for you to read through and experience the challenges we underwent marking up and analyzing this document. It is also accessible directly <a href="content/players-handbook.pdf">here</a> if you want a fullscreen version.</p>
+                    <iframe src="content/players-handbook.pdf"/>
+                </div>                    
+            </div>
+        </figure>
+    </body>
+</html>

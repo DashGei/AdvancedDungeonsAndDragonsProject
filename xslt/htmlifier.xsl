@@ -13,15 +13,16 @@
             <xsl:call-template name="page-shell">
                 <xsl:with-param name="page-title" select="'Classes - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
-                    <xsl:apply-templates select="//body"/>
+                    <xsl:apply-templates mode="classes" select="//body/div[@n='classes']"/>
                 </xsl:with-param>
             </xsl:call-template>
         </xsl:result-document>
         
-        <xsl:result-document href="../docs/toc.html">
+        <xsl:result-document href="../docs/index.html">
             <xsl:call-template name="page-shell">
-                <xsl:with-param name="page-title" select="'Table of Contents - AD&amp;D 1e Player''s Handbook'"/>
+                <xsl:with-param name="page-title" select="'Home - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
+                    <xsl:apply-templates mode="index" select="//body/div[@n='index']"/>
                     <figure>
                         <div class="text-frame" id="toc">
                             <div class="content">
@@ -30,7 +31,7 @@
                                         <th>Class</th>
                                         <th>Tooltip Information</th>
                                     </tr>
-                                    <xsl:apply-templates mode="toc" select="//body"/>
+                                    <xsl:apply-templates mode="toc" select="//body/div[@n='classes']/div"/>
                                 </table>
                             </div>
                         </div>
@@ -63,7 +64,6 @@
                             110 at PSU Behrend</h2>
                         <nav>
                             <a href="index.html">home</a> | 
-                            <a href="toc.html">table of contents</a> | 
                             <a href="classes.html">classes</a> |
                             <a href="races.html">races</a> 
                         </nav>
@@ -79,8 +79,23 @@
     <xsl:variable name="glossary" as="document-node()"
         select="doc('../markup/glossary.xml')"/>
     
-    <!--nrg: creates the table of contents links and populates with tooltip data-->
-    <xsl:template match="div" mode="toc">
+    <!--nrg: these templates are unique to index.html-->
+    <!--nrg: turns the index div in content.xml into a readable HTML page-->
+    <xsl:template match="div[@n='index']" mode="index">
+        <xsl:apply-templates mode="#current"/>
+    </xsl:template>
+    <xsl:template match="div" mode="index">
+        <figure>
+            <div class="text-frame" id="{@n}">
+                <div class="content-cols">
+                    <xsl:apply-templates mode="#current"/>
+                </div>
+            </div>
+        </figure>
+    </xsl:template>
+    
+    <!--nrg: creates the table of contents, its links, and populates with tooltip data-->
+    <xsl:template match="div[@n='classes']/div" mode="toc">
         <xsl:variable name="currentDiv" as="element(div)" select="current()"/>
         
         <tr>
@@ -114,26 +129,33 @@
         </tr>
     </xsl:template>
     
-    <!--nrg: separates page into a new <figure> for every <div>-->
-    <xsl:template match="div">
-            <figure>
-                <div class="text-frame" id="{@n}">
-                    <div class="content-cols">
-                        <xsl:apply-templates/>
-                    </div>
-                </div>
-            </figure>
+    <!--nrg: these templates are specific to classes.html-->
+    <!--nrg: separates page into a new <figure> for every <div>, each with its own title-->
+    <xsl:template match="div[@n='classes']" mode="classes">
+        <xsl:apply-templates mode="#current"/>
     </xsl:template>
     
+    <xsl:template match="div" mode="classes">
+        <figure>
+            <div class="text-frame" id="{@n}">
+                <div class="content-cols">
+                    <xsl:apply-templates mode="#current"/>
+                </div>
+            </div>
+        </figure>
+    </xsl:template>
+    
+    
+    <!--nrg: all of these are not specific to any one page, thus they require mode="#all"-->
     <!--nrg: adds in the body of the text -->
-    <xsl:template match="p">
+    <xsl:template match="p" mode="#all">
         <p>
             <xsl:apply-templates/>
         </p>
     </xsl:template>
     
     <!--nrg: wraps the tables with basic formatting-->
-    <xsl:template match="fs[@type='table']">
+    <xsl:template match="fs[@type='table']" mode="#all">
         <div class="table-scroll">
             <table class="styled-table">
                 <xsl:apply-templates/>
@@ -142,28 +164,28 @@
     </xsl:template>
     
     <!--nrg: rows within the table-->
-    <xsl:template match="f[@name='row']">
+    <xsl:template match="f[@name='row']" mode="#all">
         <tr>
             <xsl:apply-templates/>
         </tr>
     </xsl:template>
     
     <!--nrg: only the first row within the table, is a header-->
-    <xsl:template match="f[@name='row'][1]/fs/f[@name='col']">
+    <xsl:template match="f[@name='row'][1]/fs/f[@name='col']" mode="#all">
         <th>
             <xsl:apply-templates/>
         </th>
     </xsl:template>
     
     <!--nrg: every other row in the table-->
-    <xsl:template match="f[@name='row'][position() gt 1]/fs/f[@name='col']">
+    <xsl:template match="f[@name='row'][position() gt 1]/fs/f[@name='col']" mode="#all">
         <td>
             <xsl:apply-templates/>
         </td>
     </xsl:template>
     
     <!--nrg: changes TEI bolding to HTML bolding-->
-    <xsl:template match="emph[@rend='bold']">
+    <xsl:template match="emph[@rend='bold']" mode="#all">
         <strong>
             <xsl:apply-templates/>
         </strong>
@@ -171,20 +193,28 @@
     
     <!--nrg: changes TEI <label> to HTML <h1> for headers,
             also adds in the link to return to the TOC-->
-    <xsl:template match="label">
+    <xsl:template match="label" mode="classes">
         <h1>
             <xsl:apply-templates/>
         </h1>
-        <a href="toc.html#{parent::div/@n}">Back to TOC</a>
+        <a href="index.html#{parent::div/@n}">Back to TOC</a>
+    </xsl:template>
+    
+    <xsl:template match="label" mode="index">
+        <div class="centered">
+            <h1>
+                <xsl:apply-templates/>
+            </h1>
+        </div>
     </xsl:template>
     
     <!--nrg: changes TEI lists to HTML unordered lists-->
-    <xsl:template match="list">
+    <xsl:template match="list" mode="#all">
         <ul>
             <xsl:apply-templates/>
         </ul>
     </xsl:template>
-    <xsl:template match="item">
+    <xsl:template match="item" mode="#all">
         <li>
             <xsl:apply-templates/>
         </li>
@@ -193,10 +223,10 @@
     <!-- ebb: Find the gloss item elements -->
     <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
     
-    <xsl:template match="rs">
+    <xsl:template match="rs" mode="#all">
         <!--nrg: This is the HTML structure of a tooltip-->
         <span class="{concat(current()/substring-after(current()/@type, '#'), ' tooltip-trigger')}">
-            <xsl:variable name="matchingGloss" as="element()+" select="$glossary//item/list/item[@xml:id = substring-after(current()/@ref, '#')]"/>
+            <xsl:variable name="matchingGloss" as="element()?" select="$glossary//item/list/item[@xml:id = substring-after(current()/@ref, '#')]"/>
             <a class="tooltip" href="content/players-handbook.pdf#page={$matchingGloss/(@n + 1)}"> <!--nrg: this links to the matching page in the handbook. will maybe get a dedicated page in the future -->
                 <xsl:apply-templates/> <!--nrg: matching string, text that contains the tooltip-->
             </a> 
