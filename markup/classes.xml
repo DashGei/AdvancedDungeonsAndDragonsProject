@@ -85,7 +85,7 @@
                per month is generated in the territory ruled. </p>
             <fs type="table">
                <f name="row">
-                  <fs>
+                  <fs >
                      <f name="col"> Experience Points </f>
                      <f name="col"> Experience Level </f>
                      <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>

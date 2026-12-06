@@ -7,62 +7,21 @@
     <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
         include-content-type="no" indent="yes"/>
     
-    <!--nrg: adds the header and navbar onto the HTML file-->
+    <!--nrg: generates each HTML page using the shared template-->
     <xsl:template match="/">
         <xsl:result-document href="../docs/classes.html">
-            <html>
-                <head>
-                    <title>AD&amp;D 1e Player's Handbook</title>
-                    <meta charset="UTF-8" />
-                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                    <link rel="stylesheet" type="text/css" href="style.css" />
-                    <script type="text/javascript" src="script.js" defer="defer"/>
-                </head>               
-                <body class="no-transition">
-                    <div class="text-frame">
-                        <header>
-                            <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
-                                Handbook</h1>
-                            <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
-                                110 at PSU Behrend</h2>
-                            <nav>
-                                <a href="index.html">HOME</a> | 
-                                <a href="toc.html">table of contents</a> | 
-                                <a href="classes.html">classes</a> |
-                                <a href="races.html">races</a> |
-                                <a href="spells.html">spells</a>
-                            </nav>
-                        </header>
-                    </div>
+            <xsl:call-template name="page-shell">
+                <xsl:with-param name="page-title" select="'Classes - AD&amp;D 1e Player''s Handbook'"/>
+                <xsl:with-param name="content">
                     <xsl:apply-templates select="//body"/>
-                </body>
-            </html>
+                </xsl:with-param>
+            </xsl:call-template>
         </xsl:result-document>
+        
         <xsl:result-document href="../docs/toc.html">
-            <html>
-                <head>
-                    <title>AD&amp;D 1e Player's Handbook</title>
-                    <meta charset="UTF-8" />
-                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                    <link rel="stylesheet" type="text/css" href="style.css" />
-                    <script type="text/javascript" src="script.js" defer="defer"/>
-                </head>               
-                <body class="no-transition">
-                    <div class="text-frame">
-                        <header>
-                            <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
-                                Handbook</h1>
-                            <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
-                                110 at PSU Behrend</h2>
-                            <nav>
-                                <a href="index.html">HOME</a> | 
-                                <a href="toc.html">table of contents</a> | 
-                                <a href="classes.html">classes</a> |
-                                <a href="races.html">races</a> |
-                                <a href="spells.html">spells</a>
-                            </nav>
-                        </header>
-                    </div>
+            <xsl:call-template name="page-shell">
+                <xsl:with-param name="page-title" select="'Table of Contents - AD&amp;D 1e Player''s Handbook'"/>
+                <xsl:with-param name="content">
                     <figure>
                         <div class="text-frame" id="toc">
                             <div class="content">
@@ -76,10 +35,45 @@
                             </div>
                         </div>
                     </figure>
-                </body>
-            </html>
+                </xsl:with-param>
+            </xsl:call-template>
         </xsl:result-document>
-    </xsl:template> 
+    </xsl:template>
+    
+    <!--nrg: reusable HTML shell with the header and navbar-->
+    <xsl:template name="page-shell">
+        <xsl:param name="page-title" select="'AD&amp;D 1e Player''s Handbook'"/>
+        <xsl:param name="content" as="node()*"/>
+        
+        <html>
+            <head>
+                <title><xsl:value-of select="$page-title"/></title>
+                <link rel="icon" type="image/png" sizes="32x32" href="content/icon.png"/>
+                <meta charset="UTF-8" />
+                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                <link rel="stylesheet" type="text/css" href="style.css" />
+                <script type="text/javascript" src="script.js" defer="defer"/>
+            </head>               
+            <body class="no-transition">
+                <div class="text-frame">
+                    <header>
+                        <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
+                            Handbook</h1>
+                        <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
+                            110 at PSU Behrend</h2>
+                        <nav>
+                            <a href="index.html">home</a> | 
+                            <a href="toc.html">table of contents</a> | 
+                            <a href="classes.html">classes</a> |
+                            <a href="races.html">races</a> 
+                        </nav>
+                    </header>
+                </div>
+                <xsl:sequence select="$content"/>
+            </body>
+        </html>
+    </xsl:template>
+    
     
     <!--nrg: accessing the glossary-->
     <xsl:variable name="glossary" as="document-node()"
@@ -101,7 +95,7 @@
                     <table class="styled-table" id="{lower-case(current()/@n)}">
                         <tr>
                             <th>Tooltip</th>
-                            <th>Count</th>
+                            <th>Count (Total: <xsl:value-of select="descendant::rs => count()"/>)</th>
                         </tr>
                         <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
                             <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
@@ -138,21 +132,31 @@
         </p>
     </xsl:template>
     
-    <!--nrg: formats the tables-->
-    <xsl:template match="//fs[@type]">
+    <!--nrg: wraps the tables with basic formatting-->
+    <xsl:template match="fs[@type='table']">
         <div class="table-scroll">
             <table class="styled-table">
                 <xsl:apply-templates/>
             </table>
         </div>
     </xsl:template>
-    <xsl:template match="//f[@name='row']">
+    
+    <!--nrg: rows within the table-->
+    <xsl:template match="f[@name='row']">
         <tr>
             <xsl:apply-templates/>
         </tr>
     </xsl:template>
     
-    <xsl:template match="//f[@name='col']">
+    <!--nrg: only the first row within the table, is a header-->
+    <xsl:template match="f[@name='row'][1]/fs/f[@name='col']">
+        <th>
+            <xsl:apply-templates/>
+        </th>
+    </xsl:template>
+    
+    <!--nrg: every other row in the table-->
+    <xsl:template match="f[@name='row'][position() gt 1]/fs/f[@name='col']">
         <td>
             <xsl:apply-templates/>
         </td>

@@ -47,7 +47,7 @@
                      Visualization, and hoping to obtain a certificate in Human Factors, graduating
                      in 2028. For this project, Nick filled out a lot of the tooltip info in the
                      glossary, did lots of XSLT and Javascripting, and got on everyone's nerves.
-                                                               <!--Don't know what other information we should put in these?-->
+                     <!--Don't know what other information we should put in these?-->
                   </item>
                </list>
                <label>Tooltip Information</label>
@@ -150,7 +150,8 @@
                      <p n="3">Dexterity affects a11 characters with regord to initiative in attack,
                         the projection of missiles from hand or other means, and in defensive
                         measures.</p>
-                     <p n="4">Dexterity is the maior characteristic of the <emph rend="italics">thief</emph> class of character, and it affects their professional
+                     <p n="4">Dexterity is the maior characteristic of the <emph rend="italics"
+                           >thief</emph> class of character, and it affects their professional
                         activities (such as picking pockets, opening lacks, and so forth)
                         accordingly. Thieves with a dexterity ability score of 16 or more gain a
                         bonus of 10% of earned experience. The two tables which follow outline the
@@ -313,7 +314,8 @@
                   <item xml:id="cle" resp="#wdg" n="20">
                      <p n="1" ana="#tto">This class of character bears a certain resemblance to
                         religious orders of knighthood of medieval times... The cleric is dedicated
-                        to a deity, or deities, and at the same time a skilled combatant at arms. </p>
+                        to a deity, or deities, and at the same time a skilled combatant at arms.
+                     </p>
                   </item>
                   <label>Druid</label>
                   <item xml:id="dru" resp="#wdg" n="21">
@@ -340,111 +342,110 @@
                         which are given to them. They have both fighting abilities and limited spell
                         powers (at high level).</p>
                   </item>
+                  <label>Ranger</label>
+                  <item xml:id="ran" resp="#wdg" n="25">
+                     <p n="1" ana="#tto">Rangers are a sub-class of fighter who are adept at
+                        woodcraft, tracking, scouting, and infiltration and spying.</p>
+                  </item>
                </list>
-               <label>Ranger</label>
-               <item xml:id="ran" resp="#wdg" n="25">
-                  <p n="1" ana="#tto">Rangers are a sub-class of fighter who are adept at woodcraft, tracking,
-scouting, and infiltration and spying.</p>
-               </item>
-            </list>
-         </item>
-         <label>Combat Descriptions</label>
-         <item>
-            <list xml:id="combat_desc" type="gloss">
-               <label>Combat</label>
-               <item xml:id="combat" resp="#nrg" n="104">
-                  <!--nrg: Should have a handwritten TTe-->
-                  <p n="1" ana="#tto">This broad heading covers all forms of attack and fighting.
+            </item>
+            <label>Combat Descriptions</label>
+            <item>
+               <list xml:id="combat_desc" type="gloss">
+                  <label>Combat</label>
+                  <item xml:id="combat" resp="#nrg" n="104">
+                     <!--nrg: Should have a handwritten TTe-->
+                     <p n="1" ana="#tto">This broad heading covers all forms of attack and fighting.
                         It includes clerical turning undead, magical control, spell attacks, breath
                         and gaze weapon attacks, magical device attacks, missile discharge, and
                         melee (hand-to-hand combat).</p>
-                  <p n="2">Combat occurs when communication and negotiation are undesired or
+                     <p n="2">Combat occurs when communication and negotiation are undesired or
                         unsuccessful. The clever character does not attack first and ask questions
                         (of self or monster) later, but every adventure will be likely to have
                         combat for him or her at some point</p>
-                  <p n="3">Most magical combat and breath weapons do not require the attacker to
+                     <p n="3">Most magical combat and breath weapons do not require the attacker to
                         determine if the weapon hits, but the target creatures are allowed saving
                         throws to see if they avoided the attack or at least partially negated
                         it.</p>
-                  <p n="4">Other attacks require a "to hit" dice roll by the attackers, ond
+                     <p n="4">Other attacks require a "to hit" dice roll by the attackers, ond
                         damage is always scored if the hit is made. A further saving throw might be
                         required if the hit scored has other possible effects such as death due to
                         poison, parolyzation, etc. Whether or not a hit is scored depends on the
                         power of the attacker and the armor class of the defender. </p>
-               </item>
-               <label>Initiative</label>
-               <item xml:id="initiative" resp="#nrg" n="104">
-                  <p n="1" ana="#tto">The initiative factor affects who can do what and when
+                  </item>
+                  <label>Initiative</label>
+                  <item xml:id="initiative" resp="#nrg" n="104">
+                     <p n="1" ana="#tto">The initiative factor affects who can do what and when
                         during the course of an encounter of any sort.</p>
-                  <p n="2">Initiative allows one group, the party or the monster(s), to begin
+                     <p n="2">Initiative allows one group, the party or the monster(s), to begin
                         some course of action prior to the other group.</p>
-                  <p n="3">The initiative check is typically made with 2 six-sided dice, ld6 for
+                     <p n="3">The initiative check is typically made with 2 six-sided dice, ld6 for
                         the party, and another of a different size or color for the creatures
                         encountered. This check is made each round of play where first action is a
                         factor.</p>
-                  <p n="4">Actions affected by initiative are many and include slamming a door,
+                     <p n="4">Actions affected by initiative are many and include slamming a door,
                         fleeing, moving to grapple or melee, a call for a truce or surrender, firing
                         wands, discharging missiles, beginning a spell, and so on.</p>
-                  <p n="5">Because a round is a full minute long, dexterity seldom is a factor in
+                     <p n="5">Because a round is a full minute long, dexterity seldom is a factor in
                         the determination of which side acts first. However, if one group is slowed
                         or hasted, or one or more members of the group are, the initiative will
                         always go to the non-slowed or hasted side. In most other cases, the group
                         with the higher die score will always act first.</p>
-                  <p n="6">Surprise obviates the need for initiative checks, as the surprising
+                     <p n="6">Surprise obviates the need for initiative checks, as the surprising
                         party has complete freedom of action for a time. However, surprise
                         eventually wanes, and then, just as in other circumstances, the relative
                         weight of action must be determined.</p>
-               </item>
-               <label>Saving Throws</label>
-               <item xml:id="saving_throws" resp="#nrg" n="105">
-                  <p n="1" ana="#tto">The chance to avoid or partially negate magical and breath
+                  </item>
+                  <label>Saving Throws</label>
+                  <item xml:id="saving_throws" resp="#nrg" n="105">
+                     <p n="1" ana="#tto">The chance to avoid or partially negate magical and breath
                         attack forms is known as the save.</p>
-                  <p n="2">Note that magic items and even normal items and weapons must be saved
+                     <p n="2">Note that magic items and even normal items and weapons must be saved
                         for due to such attacks, falls or blows.</p>
-                  <p n="3">Consider the fate of a cloak when exposed to dragon fire, a suit of
+                     <p n="3">Consider the fate of a cloak when exposed to dragon fire, a suit of
                         magic armor struck by a lightning bolt, or a magic hammer flying through a
                         cone of cold prior to striking its target.</p>
-                  <p n="4">Your Dungeon Master has tables which show the saving throw scores for
+                     <p n="4">Your Dungeon Master has tables which show the saving throw scores for
                         these attack forms, by class of character, by level of experience in class.
                         These base numbers are modified by the power of the attack, and by magical
                         protections and character class and race.</p>
-               </item>
-               <label>Armor Class</label>
-               <item xml:id="armor_class" resp="#nrg" n="105">
-                  <!--nrg: Should have a handwritten TTe-->
-                  <p n="1" ana="#tto"> The type of armor worn, the inclusion of a shield, magical
+                  </item>
+                  <label>Armor Class</label>
+                  <item xml:id="armor_class" resp="#nrg" n="105">
+                     <!--nrg: Should have a handwritten TTe-->
+                     <p n="1" ana="#tto"> The type of armor worn, the inclusion of a shield, magical
                         factors, and dexterity are inclusions in overall armor class. </p>
-                  <p n="2"> The size ratio is also important at times, i.e. a dwarf adds 4
+                     <p n="2"> The size ratio is also important at times, i.e. a dwarf adds 4
                         factors to his armor class if his opponent is a giant. For example, splint
                         mail is armor class 4, and if a shield is added the armor class becomes 3,
                         but suppose it is a magical + 1 shield; then armor class becomes 2. </p>
-                  <p n="3">Now assume that the character has a <emph rend="italics">displacer
+                     <p n="3">Now assume that the character has a <emph rend="italics">displacer
                            cloak</emph>, so the armor class becomes 0, and furthermore, because the
                         character has a 16 dexterity, a final bonus of +2 is given, and the armor
                         class of this character is -2. If the character is a dwarf, a giant
                         attempting to hit him or her would have to hit AC -6, because of the size
                         differential penalty. </p>
-               </item>
-               <label>First Strike</label>
-               <!--nrg: much of these specific terms are useless and Dash said I should stop encoding them-->
-               <item xml:id="first_strike" resp="#nrg" n="105">
-                  <p n="1">The 1 minute melee round assumes much activity - rushes, retreats,
+                  </item>
+                  <label>First Strike</label>
+                  <!--nrg: much of these specific terms are useless and Dash said I should stop encoding them-->
+                  <item xml:id="first_strike" resp="#nrg" n="105">
+                     <p n="1">The 1 minute melee round assumes much activity - rushes, retreats,
                         feints, parries, checks, and so on. Once during this period each combatant
                         has the opportunity to get a real blow in.</p>
-                  <p n="2">Usually this is indicated by initiative, but sometimes other
+                     <p n="2">Usually this is indicated by initiative, but sometimes other
                         circumstances will prevail. High level fighters get multiple blows per
                         round, so they will usually strike first and last in a round. Slowed
                         creatures always strike last. Hasted/speeded creatures strike first. A solid
                         formation of creatures with long weapons will strike opponents with shorter
                         weapons first, a rushing opponent will be struck first by a pole arm/spear
                         set in its path. </p>
-                  <p n="3">Your DM will adjudicate such matters with common sense, When important
+                     <p n="3">Your DM will adjudicate such matters with common sense, When important
                         single combats occur, then dexterities and weapons factors will be used to
                         determine the order and number of strikes in a round.</p>
-               </item>
-            </list>
-         </item>
-         <!--nrg: copy-paste to add new items
+                  </item>
+               </list>
+            </item>
+            <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
             <item>
                <list xml:id="example_desc" type="gloss">
@@ -453,7 +454,7 @@ scouting, and infiltration and spying.</p>
                </list>
             </item>
             -->
-      </list>
-   </body>
-</text>
+         </list>
+      </body>
+   </text>
 </TEI>
