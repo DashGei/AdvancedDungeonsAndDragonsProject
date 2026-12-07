@@ -70,6 +70,28 @@
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
+            <div n="coders"
+                 resp="#nrg"
+                 part="N"
+                 org="uniform"
+                 sample="complete">
+               <label>About The Encoders</label>
+               <p part="N">
+                  <emph rend="bold">
+                     <rs type="#encoders" ref="#wdg">Dash Geiser</rs>
+                  </emph>
+               </p>
+               <p part="N">
+                  <emph rend="bold">
+                     <rs type="#encoders" ref="#arr">Rayne Robertson</rs>
+                  </emph>
+               </p>
+               <p part="N">
+                  <emph rend="bold">
+                     <rs type="#encoders" ref="#nrg">Nick Grundman</rs>
+                  </emph>
+               </p>
+            </div>
             <div n="toc"
                  resp="#nrg"
                  part="N"
@@ -89,7 +111,7 @@
                  sample="complete">
                <label>AD&amp;D 1e Player's Handbook</label>
                <p part="N">
-                  Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's handbook for you to read through and experience the challenges we underwent marking up, analyzing, and HTMLifying this document. It is also accessible directly by clicking on any tooltip if you want a fullscreen version.
+                  Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's handbook for you to read through and experience the challenges we underwent marking up, analyzing, and HTMLifying this document. It is also accessible directly <ref source="content/players-handbook.pdf">here</ref>, or by clicking on any tooltip if you want a fullscreen version.
                </p>
                <figure type="handbook"/>
                <!--nrg: location of the player's handbook-->

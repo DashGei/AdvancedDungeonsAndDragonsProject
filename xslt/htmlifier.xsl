@@ -75,13 +75,13 @@
         <figure>
             <div class="text-frame" id="{@n}">
                 <!--nrg: uses content-cols if not the table of contents-->
-                <xsl:if test="not(current()/@n eq 'toc')">
+                <xsl:if test="not(current()/@n eq 'toc' or current()/@n eq 'handbook')">
                     <div class="content-cols">
                         <xsl:apply-templates mode="#current"/>
                     </div>
                 </xsl:if>
                 <!--nrg: uses content instead of content-cols for the table of contents-->
-                <xsl:if test="current()/@n eq 'toc'">
+                <xsl:if test="current()/@n eq 'toc' or current()/@n eq 'handbook'">
                     <div class="content">
                         <xsl:apply-templates mode="#current"/>
                     </div>
@@ -100,10 +100,17 @@
     </xsl:template>
     
     <!--nrg: changes TEI <graphic> to HTML <img>-->
-    <xsl:template match="graphic" mode="#all">
+    <xsl:template match="graphic" mode="#all"> <!--nrg: not sure why this doesn't work if mode index, but it shouldn't be a problem if it's in all-->
         <div class="centered">
             <img src="{@url}"/>
         </div>
+    </xsl:template>
+    
+    <!--nrg: changes TEI <ref> to HTML <a href="">-->
+    <xsl:template match="ref" mode="#all">
+        <a href="{./@source}">
+            <xsl:apply-templates/>
+        </a>
     </xsl:template>
     
     <!--nrg: transforms the <figure type="toc"/> into the full table of contents-->
