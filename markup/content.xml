@@ -55,10 +55,10 @@
                </p>
                <figure type="toc"/> <!--nrg: location of the table of contents-->
             </div>
-            <div n="toc" resp="#nrg">
+            <div n="handbook" resp="#nrg">
                <label>AD&amp;D 1e Player's Handbook</label>
                <p>
-                  This is the entire PDF of the Player's Handbook that we were working with. Feel free to look through it yourself and experience the same difficulties we did in transforming it into a readable HTML site!
+                  Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's handbook for you to read through and experience the challenges we underwent marking up, analyzing, and HTMLifying this document. It is also accessible directly by clicking on any tooltip if you want a fullscreen version.
                </p>
                <figure type="handbook"/> <!--nrg: location of the player's handbook-->
             </div>
@@ -1497,7 +1497,7 @@
                <list>
                   <item> 7. At 3rd level, the paladin gains the power to affect undead and devils
                      and demons as if he or she were a 1st level cleric, and this power goes
-                     upwards with each level of experience the paladin gains; sa at 4th level the
+                     upwards with each level of experience the paladin gains; so at 4th level the
                      effect is that of a 2nd level cleric, at 5th it is that of a 3rd level cleric,
                      etc. (See The Cleric above.) </item>
                   <item> 8. At 4th level — or at any time thereafter — the paladin may call for his
