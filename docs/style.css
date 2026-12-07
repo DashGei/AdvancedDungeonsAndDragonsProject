@@ -49,6 +49,10 @@ a.tooltip {
     text-decoration: inherit;
 }
 
+a.toc {
+    font-size: 36px;
+}
+
 header {
     text-align: center;
     align-items: center;

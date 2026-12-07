@@ -23,18 +23,27 @@
             <div class="content-cols">
                
                <div class="centered">
-                  <h1>Woo hoo!</h1>
+                  <h1>About The Project</h1>
                </div>
                
-               <p>Test content. I love <span class="char_build tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=9">level</a><span class="tt-frame"><span class="tt-cont">
-                           An indication of character power: A player
-                           character begins the game at 1st level, i.e. the lowest possible level for a
-                           player character. The higher the level number, the more powerful the
-                           character is. <br/><span class="tt-desc">
-                              Category: Character Building | 
-                              Page: 8 | 
-                              Coded by: Nick Grundman</span></span></span></span>ing up in my game! Yes!!!!!!
-                  AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</p>
+               <p>All of the pages on this site are contained within one XML file, 'content.xml', with
+                  the tool-tips being referenced from another, 'glossary.xml'. The transformation from
+                  XML -&gt; HTML is follows:</p>
+               
+               <ul>
+                  
+                  <li>Handcode a simple <strong>XML</strong> file with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt;
+                     for</li>
+                  
+                  <li>Run an <strong>XSLT</strong> identity transformation on the initial <strong>XML</strong> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching
+                     the tooltip in our glossary</li>
+                  
+                  <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages</li>
+                  </ul>
+               
+               
+               <div class="centered"><img src="content/awesome_guys.png"/></div>
+               
                </div>
          </div>
       </figure>
@@ -42,16 +51,19 @@
       <figure>
          <div class="text-frame" id="toc">
             <div class="content">
-               <table class="styled-table">
+               <div class="centered">
+                  <h1>Table of Contents</h1>
+               </div>
+               <p>
+                  This table links to the respective sections on the left and, on the right, shows the
+                  number of times each unique tooltip appears in each section of the text we have encoded,
+                  ordered highest to lowest.
+                  </p>
+               <table>
                   <tr>
-                     <th>Class</th>
-                     <th>Tooltip Information</th>
-                  </tr>
-                  <tr>
-                     <td><a href="classes.html#magic-user">Magic-user</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#magic-user" id="magic-user">Magic-user</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="magic-user">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 24)</th>
@@ -73,14 +85,12 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                   <tr>
-                     <td><a href="classes.html#cleric">Cleric</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#cleric" id="cleric">Cleric</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="cleric">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 35)</th>
@@ -126,14 +136,12 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                   <tr>
-                     <td><a href="classes.html#druid">Druid</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#druid" id="druid">Druid</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="druid">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 38)</th>
@@ -167,14 +175,12 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                   <tr>
-                     <td><a href="classes.html#fighter">Fighter</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#fighter" id="fighter">Fighter</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="fighter">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 20)</th>
@@ -208,14 +214,12 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                   <tr>
-                     <td><a href="classes.html#paladin">Paladin</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#paladin" id="paladin">Paladin</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="paladin">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 52)</th>
@@ -257,14 +261,12 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                   <tr>
-                     <td><a href="classes.html#ranger">Ranger</a></td>
-                     <td>
+                     <td><a class="toc" href="classes.html#ranger" id="ranger">Ranger</a><p></p>
                         <div class="content">
-                           <table class="styled-table" id="ranger">
+                           <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
                                  <th>Count (Total: 32)</th>
@@ -306,8 +308,7 @@
                                  <td>1</td>
                               </tr>
                            </table>
-                        </div>
-                     </td>
+                        </div><br/></td>
                   </tr>
                </table>
             </div>

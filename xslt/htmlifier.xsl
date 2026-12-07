@@ -26,11 +26,11 @@
                     <figure>
                         <div class="text-frame" id="toc">
                             <div class="content">
-                                <table class="styled-table">
-                                    <tr>
-                                        <th>Class</th>
-                                        <th>Tooltip Information</th>
-                                    </tr>
+                                <div class="centered"><h1>Table of Contents</h1></div>
+                                <p>
+                                    This table links to the respective sections on the left and, on the right, shows the number of times each unique tooltip appears in each section of the text we have encoded, ordered highest to lowest.
+                                </p>
+                                <table>
                                     <xsl:apply-templates mode="toc" select="//body/div[@n='classes']/div"/>
                                 </table>
                             </div>
@@ -94,20 +94,35 @@
         </figure>
     </xsl:template>
     
+    <!--nrg: changes TEI <label> to HTML <h1> for headers and centers it in a div-->
+    <xsl:template match="label" mode="index">
+        <div class="centered">
+            <h1>
+                <xsl:apply-templates/>
+            </h1>
+        </div>
+    </xsl:template>
+    
+    <!--nrg: changes TEI <graphic> to HTML <img>-->
+    <xsl:template match="graphic" mode="#all">
+        <div class="centered">
+            <img src="{@url}"/>
+        </div>
+    </xsl:template>
+    
+    
     <!--nrg: creates the table of contents, its links, and populates with tooltip data-->
     <xsl:template match="div[@n='classes']/div" mode="toc">
         <xsl:variable name="currentDiv" as="element(div)" select="current()"/>
-        
         <tr>
             <td>
-                <a href="classes.html#{@n}">
+                <a class="toc" href="classes.html#{@n}" id="{lower-case(current()/@n)}">
                     <!--nrg: returns the id of each class with the first letter uppercased-->
                     <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>
                 </a>
-            </td>
-            <td>
+                <p/> <!--nrg: doesn't work as a <br/> for some reason???-->
                 <div class="content">
-                    <table class="styled-table" id="{lower-case(current()/@n)}">
+                    <table class="styled-table">
                         <tr>
                             <th>Tooltip</th>
                             <th>Count (Total: <xsl:value-of select="descendant::rs => count()"/>)</th>
@@ -125,6 +140,7 @@
                         </xsl:for-each>
                     </table>
                 </div>
+                <br/>
             </td>
         </tr>
     </xsl:template>
@@ -145,6 +161,13 @@
         </figure>
     </xsl:template>
     
+    <!-- nrg: changes TEI <label> to HTML <h1> for headers and adds Back to TOC-->
+    <xsl:template match="label" mode="classes">
+        <h1>
+            <xsl:apply-templates/>
+        </h1>
+        <a href="index.html#{parent::div/@n}">Back to TOC</a>
+    </xsl:template>
     
     <!--nrg: all of these are not specific to any one page, thus they require mode="#all"-->
     <!--nrg: adds in the body of the text -->
@@ -189,23 +212,6 @@
         <strong>
             <xsl:apply-templates/>
         </strong>
-    </xsl:template>
-    
-    <!--nrg: changes TEI <label> to HTML <h1> for headers,
-            also adds in the link to return to the TOC-->
-    <xsl:template match="label" mode="classes">
-        <h1>
-            <xsl:apply-templates/>
-        </h1>
-        <a href="index.html#{parent::div/@n}">Back to TOC</a>
-    </xsl:template>
-    
-    <xsl:template match="label" mode="index">
-        <div class="centered">
-            <h1>
-                <xsl:apply-templates/>
-            </h1>
-        </div>
     </xsl:template>
     
     <!--nrg: changes TEI lists to HTML unordered lists-->

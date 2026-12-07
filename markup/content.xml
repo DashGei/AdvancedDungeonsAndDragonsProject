@@ -36,9 +36,16 @@
       <body>
          <div n="index">
             <div n="intro">
-               <label>Woo hoo!</label>
-               <p>Test content. I love leveling up in my game! Yes!!!!!!
-                  AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</p>
+               <label>About The Project</label>
+               <p>All of the pages on this site are contained within one XML file, 'content.xml', with the tool-tips being referenced from another, 'glossary.xml'. The transformation from XML -> HTML is follows:</p>
+               <list>
+                  <item>Handcode a simple <emph rend="bold">XML</emph> file with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for</item>
+                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary</item>
+                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages</item>
+               </list>
+               <figure>
+                  <graphic url="content/awesome_guys.png"/>
+               </figure>
             </div>
          </div>
          <div n="classes">
