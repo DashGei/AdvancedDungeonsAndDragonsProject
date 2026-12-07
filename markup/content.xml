@@ -39,7 +39,7 @@
             <div n="intro" resp="#nrg">
                <label>About The Project</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file, 'content.xml', with the tool-tips being referenced from another TEI file, 'glossary.xml'. The transformation from PDF -> TEI -> HTML is as follows:</p>
-               <list>
+               <list type="unordered">
                   <item>Handcode a simple, human-readable <emph rend="bold">XML</emph> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</item>
                   <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary. This also allows us to easily scan for the number of tooltips in a section and record it in the Table of Contents without sacrificing readability on our hand-coded document.</item>
                   <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages such as this one.</item>
@@ -897,13 +897,13 @@
                   are gained at higher level. At 3rd level (Initiate of the 1st Circle), a druid
                   gains the following obilities:</p>
 
-               <list>
-                  <item> 1. Identification of plant type </item>
-                  <item> 2. Identification of animal type </item>
+               <list type="numeric" n="1">
+                  <item> Identification of plant type </item>
+                  <item> Identification of animal type </item>
 
-                  <item> 3. Identification of pure water </item>
+                  <item> Identification of pure water </item>
 
-                  <item> 4. Power to pass through overgrown areas (undergrowth of tangled thorns,
+                  <item> Power to pass through overgrown areas (undergrowth of tangled thorns,
                      briar patches, etc.) without leaving a discernible trail and at normal movement
                      rate (q.v.) </item>
                </list>
@@ -911,18 +911,22 @@
                <p>At 7th level (Initiate of the 5th Circle), the following additional powers are
                   gained:</p>
 
-               <list>
-                  <item> 1. Immunity from charm spells cast by any creature basically associated
+               <list type="numeric" n="1">
+                  <item> Immunity from charm spells cast by any creature basically associated
                      with the woodlands, i.e. dryads, nixies, sylphs, etc. </item>
-                  <item> 2. Ability to change form up to three times per day, actually becoming, in
+                  <item> Ability to change form up to three times per day, actually becoming, in
                      all respects save the mind, a reptile, bird or mammal. </item>
-                  <item> A. Each type of creature form can be assumed but once per day. </item>
-                  <item> B. The size of creature form assumed can vary from as small as a bullfrog,
-                     bluejay or bat to as large as a large snake, an eagle, or a black bear (about
-                     double the weight of the druid). </item>
-                  <item> C. Each assumption of a new form removes from 10% to 60% (d6, multiply by
-                     10) of the hit points of damage, if any, the druid has sustained prior to
-                     changing form. </item>
+                  <item>
+                     <list type="alpha" n="1">
+                        <item> Each type of creature form can be assumed but once per day. </item>
+                        <item> The size of creature form assumed can vary from as small as a bullfrog,
+                           bluejay or bat to as large as a large snake, an eagle, or a black bear (about
+                           double the weight of the druid). </item>
+                        <item> Each assumption of a new form removes from 10% to 60% (d6, multiply by
+                           10) of the hit points of damage, if any, the druid has sustained prior to
+                           changing form. </item>
+                     </list>
+                  </item>
                </list>
 
                <p>Druids have their own secret language, and all speak it in addition to their other
@@ -960,10 +964,10 @@
                   sufficient to advance him or her to Druid (12th level), the corresponding powers
                   are gained only:</p>
 
-               <list>
-                  <item> 1. If there are currently fewer than nine other characters of Druid level,
+               <list type="numeric" n="1">
+                  <item> If there are currently fewer than nine other characters of Druid level,
                      or </item>
-                  <item> 2. The player character bests one of the nine Druid level characters in
+                  <item> The player character bests one of the nine Druid level characters in
                      spell or hand-to-hand combat. If the combat is not mortal, the losing combatant
                      drops the exact number of experience points necessary to place him or her in
                      the beginning of the next lower level. </item>
@@ -1342,11 +1346,11 @@
                   radius of 20 to 50 miles around the stronghold, making it free from all sorts of
                   hostile creatures. Whenever such a freehold is established and cleared, the
                   fighter will:</p>
-               <list>
-                  <item> 1. Automatically attract a body of men-at-arms led by an above-average
+               <list type="numeric">
+                  <item> Automatically attract a body of men-at-arms led by an above-average
                      fighter. These men will serve as mercenaries so long as the fighter maintains
                      his or her freehold and pays the men-at-arms; and </item>
-                  <item> 2. Collect a monthly revenue of 7 silver pieces for each and every
+                  <item> Collect a monthly revenue of 7 silver pieces for each and every
                      inhabitant of the freehold due to trade, tariffs, and taxes. </item>
                </list>
 
@@ -1482,52 +1486,54 @@
 
                <p>The benefits of a paladin are:</p>
 
-               <list>
-                  <item> 1. Detect evil at up to 60' distance, as often as desired, but only when
+               <list type="numeric" n="1">
+                  <item> Detect evil at up to 60' distance, as often as desired, but only when
                      the paladin is concentrating on determining the presence of evil and seeking to
                      detect it in the right general direction. </item>
-                  <item> 2. Make all <emph rend="italic">saving throws</emph> (q.v.) at +2 on the dice. </item>
-                  <item> 3. Immunity to all forms of disease </item>
-                  <item> 4. The ability to "lay on hands", either on others, or on his or her own
+                  <item> Make all <emph rend="italic">saving throws</emph> (q.v.) at +2 on the dice. </item>
+                  <item> Immunity to all forms of disease </item>
+                  <item> The ability to "lay on hands", either on others, or on his or her own
                      person, to cure wounds; this heals 2 hit points of damage per level of
                      experience the paladin has attained, but laying on hands can be performed but
                      once per day. </item>
-                  <item> 5. The ability to cure disease of any sort; this can be done once per week
+                  <item> The ability to cure disease of any sort; this can be done once per week
                      for each five levels of experience the paladin has attained, i.e. at levels 1
                      through 5 one disease per week, at levels 6 through 10 two diseases, at levels
                      11 through 15 three diseases, ect. </item>
-                  <item> 6. The continuing emanation of a protection from evil (see <emph
+                  <item> The continuing emanation of a protection from evil (see <emph
                         rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the paladin.
                   </item>
                </list>
 
                <p>Furthermore:</p>
 
-               <list>
-                  <item> 7. At 3rd level, the paladin gains the power to affect undead and devils
+               <list type="numeric" n="7" >
+                  <item> At 3rd level, the paladin gains the power to affect undead and devils
                      and demons as if he or she were a 1st level cleric, and this power goes
                      upwards with each level of experience the paladin gains; so at 4th level the
                      effect is that of a 2nd level cleric, at 5th it is that of a 3rd level cleric,
                      etc. (See The Cleric above.) </item>
-                  <item> 8. At 4th level — or at any time thereafter — the paladin may call for his
+                  <item> At 4th level — or at any time thereafter — the paladin may call for his
                      warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice
                      (5d8 plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it
                      will magically appear, but only one such animal is available every ten years,
                      so that if the first is lost the paladin must wait until the end of the period
                      for another. </item>
-                  <item> 9. If a paladin has a "Holy Sword" (a special Magic Sword which your
+                  <item> If a paladin has a "Holy Sword" (a special Magic Sword which your
                      referee is aware of and will explain to you if the need arises), he or she
                      projects a circle of power 1" in diameter when the Holy Sword is unsheathed and
                      held; and this power dispels magic (see <emph rend="bold">CHARACTER
                         SPELLS</emph>, dispel magic) at the level of magic use equal to the
                      experience level of the paladin. </item>
-                  <item> 10. At 9th level (through 20th level) of experience, paladins gain the
+                  <item> At 9th level (through 20th level) of experience, paladins gain the
                      ability to employ cleric spells (q.v.). They may never use scrolls of spells,
                      however, except those normally usable by fighters. </item>
                </list>
                <p>The following strictures apply to paladins:</p>
-               <list>
-                  <item> 1. They may never retain more than ten magic items; these may never exceed: </item>
+               <list type="numeric" n="1">
+                  <item> They may never retain more than ten magic items; these may never exceed: </item>
+               </list>
+               <list type="unordered">
                   <item> armor, 1 (suit) </item>
                   <item> shield, 1 </item>
                   <item> weapons*, 4 </item>
@@ -1537,21 +1543,21 @@
                   arrows are considered as but 1 weapon</emph></p>
                <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic bows and magic
                   arrows are considered as but 1 weapon</emph></p>
-               <list>
-                  <item> 2. They will never retain wealth, keeping only sufficient treasures to
+               <list type="numeric" n="2">
+                  <item> They will never retain wealth, keeping only sufficient treasures to
                      support themselves in a modest manner, pay henchmen, men-at-arms, and
                      servitors, and to construct or maintain a small castle. (Your DM will give
                      details of this as necessary.) Excess is given away, as is the tithe (see 3.
                      below). </item>
-                  <item> 3. An immediate tithe (10%) of all income - be it treasure, wages, or
+                  <item> An immediate tithe (10%) of all income - be it treasure, wages, or
                      whatever - must be given to whatever charitable religious institution (not a
                      clerical player character) of lawful good alignment the paladin selects.</item>
-                  <item> 4. Paladins will have henchmen of lawful good alignment and none other;
+                  <item> Paladins will have henchmen of lawful good alignment and none other;
                      they will associate only with characters and creatures of good alignment;
                      paladins can join a company of adventurers which contains non-evil neutrals
                      only on a single expedition basis, and only if some end which will further the
                      cause of lawful good is purposed. </item>
-                  <item> 5. If possible, paladins will take service or form an alliance with lawful
+                  <item> If possible, paladins will take service or form an alliance with lawful
                      good characters, whether players or not, who are clerics or fighters (of noble
                      status). </item>
                </list>
@@ -1801,8 +1807,8 @@
                   considerable prowess as fighters, rangers have druidic and magical spell
                   capabilities when they attain high level; thus, they are very formidable
                   opponents, for they have other abilities and benefits as well:</p>
-               <list>
-                  <item>1. When fighting humanoid-type creatures of the "giant class", listed
+               <list type="numeric" n="1">
+                  <item>When fighting humanoid-type creatures of the "giant class", listed
                      hereafter, rangers add 1 hit point for each level of experience they have
                      attained to the points of damage scored when they hit in melee combat. Giant
                      class creatures are: bugbears, ettins, giants, gnolls, goblins, hobgoblins,
@@ -1811,13 +1817,17 @@
                      according to the ranger's weapon type, modified by strength, and +5 (for his
                      or her experience level) because the opponent is a bugbear — a "giant class"
                      humanoid.</item>
-                  <item>2. Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through
+                  <item>Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through
                      3) and are themselves surprised only 16⅔% of time (d6, score 1).</item>
-                  <item>3. Tracking is possible both outdoors and underground in dungeons and like
+                  <item>Tracking is possible both outdoors and underground in dungeons and like
                      settings:</item>
-                  <item> a. Underground the ranger must have observed the creature to be tracked
-                     within 3 turns (30 minutes) of the commencement of tracking, and the ranger
-                     must begin tracking at a place where the creature was observed:</item>
+                  <item>
+                     <list type="alpha" n="1">
+                        <item>Underground the ranger must have observed the creature to be tracked
+                           within 3 turns (30 minutes) of the commencement of tracking, and the ranger
+                           must begin tracking at a place where the creature was observed:</item>
+                     </list>
+                  </item>
                </list>
                <fs type="table">
                   <f name="row">
@@ -1864,8 +1874,8 @@
                      </fs>
                   </f>
                </fs>
-               <list>
-                  <item> b. Outdoors there is a base 90% chance of a ranger being able to follow a
+               <list type="alpha" n="2">
+                  <item> Outdoors there is a base 90% chance of a ranger being able to follow a
                      creature, modified as follows:</item>
                </list>
                <fs type="table">
@@ -1890,31 +1900,31 @@
                      </fs>
                   </f>
                </fs>
-               <list>
-                  <item> 4. At 8th level, rangers gain limited druidic spell ability, and
+               <list type="4" n="4">
+                  <item> At 8th level, rangers gain limited druidic spell ability, and
                      additional spells are added through 17th level. </item>
-                  <item> 5. At 9th level rangers gain limited magic-user spell ability, as with
+                  <item> At 9th level rangers gain limited magic-user spell ability, as with
                      druidic spell ability. Rangers cannot read druid or magic-user spells from
                      magic scrolls in any event. </item>
-                  <item> 6. At 10th level (Ranger Lord), rangers are able to employ all
+                  <item> At 10th level (Ranger Lord), rangers are able to employ all
                      non-written magic items which pertain to clairaudience, clairvoyance, ESP, and
                      telepathy. </item>
-                  <item> 7. Also at 10th level, each ranger attracts a body of 2-24 followers. Note
+                  <item> Also at 10th level, each ranger attracts a body of 2-24 followers. Note
                      that these henchmen once lost, can never be replaced, although mercenaries can
                      be hired, of course. These followers are determined by the DM who then informs
                      the ranger.</item>
                </list>
                <p>The following restrictions and strictures apply to rangers:</p>
-               <list>
-                  <item>1. Any change to non-good alignment immediately strips the ranger of all
+               <list type="4" n="1">
+                  <item> Any change to non-good alignment immediately strips the ranger of all
                      benefits, and the character becomes a fighter, with eight-sided hit dice, ever
                      after, and can never regain ranger status.</item>
 
-                  <item> 2. Rangers may not hire men-at-arms, servants, aides, or henchmen until
+                  <item> Rangers may not hire men-at-arms, servants, aides, or henchmen until
                      they attain 8th or higher level. </item>
-                  <item> 3. No more than three rangers may ever operate together at any
+                  <item> No more than three rangers may ever operate together at any
                      time.</item>
-                  <item> 4. Rangers may own only those goods and treasure which they can carry on
+                  <item> Rangers may own only those goods and treasure which they can carry on
                      their person and/or place upon their mount; all excess must be donated to a
                      worthy communal or institutional cause (but never to another player character).
                      (cf. Paladin above.)</item>
@@ -1922,6 +1932,118 @@
                <p>Although rangers do not attract a body of mercenaries to serve them when, and if,
                   rangers construct strongholds, they conform to the fighter class in other
                   respects</p>
+               <p>
+                  <emph rend="bold">RANGERS (FIGHTERS) TABLE I.</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience Level </f>
+                        <f name="col"> 8-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col"> Level Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0-2,250 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Runner </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,251-4,500 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Strider </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4,501-10,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Scout</f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10,001-20,000 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Courser</f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 20,001-40,000 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Tracker </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 40,001-90,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Guide </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 90,001-150,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Pathfinder </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 150,001-225,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Ranger </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 255,001,325,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Ranger Knight </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 325,001,650,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> Ranger Lord </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 650,001-975,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 11+2 </f>
+                        <f name="col"> Ranger Lord (11th level)</f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 975,001-1,300,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 11+4 </f>
+                        <f name="col"> Ranger Lord (12th level)</f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>325,000 experience points per level for each additional level above the12th</p>
+               <p>Rangers gain 2 h.p. per level after the 10th.</p>
+               
             </div>
          </div>
       </body>

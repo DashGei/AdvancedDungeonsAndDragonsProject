@@ -235,11 +235,23 @@
         </span>
     </xsl:template>
     
-    <!--nrg: changes TEI lists to HTML unordered lists-->
+    <!--nrg: changes TEI lists to HTML lists depending on their type-->
     <xsl:template match="list" mode="#all">
-        <ul>
-            <xsl:apply-templates/>
-        </ul>
+        <xsl:if test="./@type='unordered'">
+            <ul>
+                <xsl:apply-templates/>
+            </ul>
+        </xsl:if>
+        <xsl:if test="./@type='numeric'">
+            <ol type="1" start="{./@n}">
+                <xsl:apply-templates/>
+            </ol>
+        </xsl:if>
+        <xsl:if test="./@type='alpha'">
+            <ol type="a" start="{./@n}">
+                <xsl:apply-templates/>
+            </ol>
+        </xsl:if>
     </xsl:template>
     <xsl:template match="item" mode="#all">
         <li>
