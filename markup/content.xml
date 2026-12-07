@@ -38,10 +38,10 @@
          <div n="index">
             <div n="intro" resp="#nrg">
                <label>About The Project</label>
-               <p>All of the pages on this site are contained within one XML file, 'content.xml', with the tool-tips being referenced from another, 'glossary.xml'. The transformation from PDF -> XML -> HTML is as follows:</p>
+               <p>All of the pages on this site are contained within one TEI-compliant XML file, 'content.xml', with the tool-tips being referenced from another TEI file, 'glossary.xml'. The transformation from PDF -> TEI -> HTML is as follows:</p>
                <list>
-                  <item>Handcode a simple <emph rend="bold">XML</emph> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</item>
-                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary. This also allows us to easily scan for the number of tooltips in a section and record it in the Table of Contents.</item>
+                  <item>Handcode a simple, human-readable <emph rend="bold">XML</emph> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</item>
+                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary. This also allows us to easily scan for the number of tooltips in a section and record it in the Table of Contents without sacrificing readability on our hand-coded document.</item>
                   <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages such as this one.</item>
                </list>
                <figure type="graphic">
@@ -50,6 +50,9 @@
             </div>
             <div n="coders" resp="#nrg">
                <label>About The Encoders</label>
+               <figure type="graphic">
+                  <graphic url="content/encoders.png"/>
+               </figure>
                <p><emph rend="bold">Dash Geiser</emph></p>
                <p><emph rend="bold">Rayne Robertson</emph></p>
                <p><emph rend="bold">Nick Grundman</emph></p>
