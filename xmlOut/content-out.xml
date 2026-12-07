@@ -52,20 +52,50 @@
    </teiHeader>
    <text>
       <body>
+         <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index" part="N" org="uniform" sample="complete">
-            <div n="intro" part="N" org="uniform" sample="complete">
+            <div n="intro"
+                 resp="#nrg"
+                 part="N"
+                 org="uniform"
+                 sample="complete">
                <label>About The Project</label>
-               <p part="N">All of the pages on this site are contained within one XML file, 'content.xml', with the tool-tips being referenced from another, 'glossary.xml'. The transformation from XML -&gt; HTML is follows:</p>
+               <p part="N">All of the pages on this site are contained within one XML file, 'content.xml', with the tool-tips being referenced from another, 'glossary.xml'. The transformation from PDF -&gt; XML -&gt; HTML is as follows:</p>
                <list>
-                  <item>Handcode a simple <emph rend="bold">XML</emph> file with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for</item>
-                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary</item>
-                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages</item>
+                  <item>Handcode a simple <emph rend="bold">XML</emph> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</item>
+                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary. This also allows us to easily scan for the number of tooltips in a section and record it in the Table of Contents.</item>
+                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages such as this one.</item>
                </list>
-               <figure>
+               <figure type="graphic">
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
+            <div n="toc"
+                 resp="#nrg"
+                 part="N"
+                 org="uniform"
+                 sample="complete">
+               <label>Table of Contents</label>
+               <p part="N">
+                  This label is created through an XSLT transformation that finds every section in 'content.xml', counts how many of each unique tooltip there are, and creates this table here. Clicking on a title will send you to the full, marked-up description of the listed class or race.
+               </p>
+               <figure type="toc"/>
+               <!--nrg: location of the table of contents-->
+            </div>
+            <div n="toc"
+                 resp="#nrg"
+                 part="N"
+                 org="uniform"
+                 sample="complete">
+               <label>AD&amp;D 1e Player's Handbook</label>
+               <p part="N">
+                  
+               </p>
+               <figure type="handbook"/>
+               <!--nrg: location of the player's handbook-->
+            </div>
          </div>
+         <!--nrg: here and beyond is handled by mode="classes" in the htmlifier-->
          <div n="classes" part="N" org="uniform" sample="complete">
             <div n="magic-user" part="N" org="uniform" sample="complete">
                <label>The Magic-user</label>
@@ -309,7 +339,7 @@
                   cleric has the ability to wear armor, carry effective weaponry, and engage in
                   hand-to-hand (melee) <rs type="#combat_desc" ref="#combat">combat</rs> with a reasonable chance of success. Another important
                   attribute of the cleric is the ability to turn away (or actually command into
-                  service) the *undead* and less powerful *demons* and *devils*.</p>
+                  service) the <emph rend="italic">undead</emph> and less powerful <emph rend="italic">demons</emph> and <emph rend="italic">devils</emph>.</p>
                <p part="N">The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
                   demons and devils. are detailed in <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>; MONSTER
@@ -322,7 +352,9 @@
                   only clerics with unlimited advancement in <rs type="#char_build" ref="#level">level</rs>.</p>
                <p part="N">Clerics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fig">fighter</rs>s (the
                   best in such situations). They move upwards in <rs type="#combat_desc" ref="#combat">combat</rs> ability in steps consisting
-                  of three ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) against
+                  of three ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make <emph rend="italic">
+                     <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>
+                  </emph> (q.v.) against
                   magical and poison attacks in like steps.</p>
                <p part="N">Clerics can employ a fair number of magic items including most potions; clerical
                   and "protection" scrolls; most rings; some wands, rods, and staves; many other
@@ -334,7 +366,7 @@
                   not less than 2,000 square feet in floor area and serve without pay so long as the
                   cleric does not change deities and/or alignment. These followers number between 20
                   and 200 (wd10, totaled, and multiplied by 10). In addition, there will be
-                  followers who are *men-at-arms* (q.v.), and your referee will relay the types and
+                  followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee will relay the types and
                   numbers at the appropriate time.</p>
                <p part="N">Upon reaching 9th <rs type="#char_build" ref="#level">level</rs> (High Priest or High Priestess), the cleric has the option
                   of constructing a religious stronghold. This fortified place must contain a large
@@ -495,6 +527,7 @@
                         <f name="col"> 3 </f>
                         <f name="col"> 2 </f>
                         <f name="col"> 1 </f>
+                        <f name="col"> - </f>
                         <f name="col"> - </f>
                         <f name="col"> - </f>
                         <f name="col"> - </f>
@@ -1099,6 +1132,7 @@
                         <f name="col"> - </f>
                         <f name="col"> - </f>
                         <f name="col"> - </f>
+                        <f name="col"> - </f>
                      </fs>
                   </f>
                   <f name="row">
@@ -1405,7 +1439,9 @@
                   <item> 1. Detect evil at up to 60' distance, as often as desired, but only when
                      the paladin is concentrating on determining the presence of evil and seeking to
                      detect it in the right general direction. </item>
-                  <item> 2. Make all *<rs type="#combat_desc" ref="#saving_throws">saving throws</rs>* (q.v.) at +2 on the dice. </item>
+                  <item> 2. Make all <emph rend="italic">
+                        <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>
+                     </emph> (q.v.) at +2 on the dice. </item>
                   <item> 3. Immunity to all forms of disease </item>
                   <item> 4. The ability to "lay on hands", either on others, or on his or her own
                      person, to cure wounds; this heals 2 hit points of damage per <rs type="#char_build" ref="#level">level</rs> of
@@ -1785,28 +1821,28 @@
                <list>
                   <item> b. Outdoors there is a base 90% chance of a ranger being able to follow a
                      creature, modified as follows:</item>
-                  <fs type="table">
-                     <f name="row">
-                        <fs>
-                           <f name="col"> -for each creature above 1 in the party being tracked </f>
-                           <f name="col"> +02% </f>
-                        </fs>
-                     </f>
-                     <f name="row">
-                        <fs>
-                           <f name="col"> for every 24 ghours which have elapsed between making the
-                              track and tracking </f>
-                           <f name="col"> -10% </f>
-                        </fs>
-                     </f>
-                     <f name="row">
-                        <fs>
-                           <f name="col"> for each hour of precipitation </f>
-                           <f name="col"> -25% </f>
-                        </fs>
-                     </f>
-                  </fs>
                </list>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> -for each creature above 1 in the party being tracked </f>
+                        <f name="col"> +02% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> for every 24 hours which have elapsed between making the
+                           track and tracking </f>
+                        <f name="col"> -10% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> for each hour of precipitation </f>
+                        <f name="col"> -25% </f>
+                     </fs>
+                  </f>
+               </fs>
                <list>
                   <item> 4. At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability, and
                      additional spells are added through 17th <rs type="#char_build" ref="#level">level</rs>. </item>

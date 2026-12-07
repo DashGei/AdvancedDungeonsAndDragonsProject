@@ -23,19 +23,6 @@
                 <xsl:with-param name="page-title" select="'Home - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
                     <xsl:apply-templates mode="index" select="//body/div[@n='index']"/>
-                    <figure>
-                        <div class="text-frame" id="toc">
-                            <div class="content">
-                                <div class="centered"><h1>Table of Contents</h1></div>
-                                <p>
-                                    This table links to the respective sections on the left and, on the right, shows the number of times each unique tooltip appears in each section of the text we have encoded, ordered highest to lowest.
-                                </p>
-                                <table>
-                                    <xsl:apply-templates mode="toc" select="//body/div[@n='classes']/div"/>
-                                </table>
-                            </div>
-                        </div>
-                    </figure>
                 </xsl:with-param>
             </xsl:call-template>
         </xsl:result-document>
@@ -87,9 +74,18 @@
     <xsl:template match="div" mode="index">
         <figure>
             <div class="text-frame" id="{@n}">
-                <div class="content-cols">
-                    <xsl:apply-templates mode="#current"/>
-                </div>
+                <!--nrg: uses content-cols if not the table of contents-->
+                <xsl:if test="not(current()/@n eq 'toc')">
+                    <div class="content-cols">
+                        <xsl:apply-templates mode="#current"/>
+                    </div>
+                </xsl:if>
+                <!--nrg: uses content instead of content-cols for the table of contents-->
+                <xsl:if test="current()/@n eq 'toc'">
+                    <div class="content">
+                        <xsl:apply-templates mode="#current"/>
+                    </div>
+                </xsl:if>
             </div>
         </figure>
     </xsl:template>
@@ -110,6 +106,17 @@
         </div>
     </xsl:template>
     
+    <!--nrg: transforms the <figure type="toc"/> into the full table of contents-->
+    <xsl:template mode="index" match="figure[@type='toc']">
+       <table>
+           <xsl:apply-templates mode="toc" select="//body/div[@n='classes']/div"/>
+       </table>
+    </xsl:template>
+    
+    <!--nrg: transforms the <figure type="handbook"/> into the iframe for the player's handbook-->
+    <xsl:template mode="index" match="figure[@type='handbook']">
+        <iframe src="./content/players-handbook.pdf"/>
+    </xsl:template>
     
     <!--nrg: creates the table of contents, its links, and populates with tooltip data-->
     <xsl:template match="div[@n='classes']/div" mode="toc">
@@ -216,9 +223,9 @@
     
     <!--nrg: changes TEI bolding to HTML bolding-->
     <xsl:template match="emph[@rend='italics']" mode="#all">
-        <div class="italic">
+        <span class="italic">
             <xsl:apply-templates/>
-        </div>
+        </span>
     </xsl:template>
     
     <!--nrg: changes TEI lists to HTML unordered lists-->

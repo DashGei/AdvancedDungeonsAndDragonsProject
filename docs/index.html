@@ -28,17 +28,18 @@
                
                <p>All of the pages on this site are contained within one XML file, 'content.xml', with
                   the tool-tips being referenced from another, 'glossary.xml'. The transformation from
-                  XML -&gt; HTML is follows:</p>
+                  PDF -&gt; XML -&gt; HTML is as follows:</p>
                
                <ul>
                   
-                  <li>Handcode a simple <strong>XML</strong> file with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt;
-                     for</li>
+                  <li>Handcode a simple <strong>XML</strong> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and
+                     other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</li>
                   
                   <li>Run an <strong>XSLT</strong> identity transformation on the initial <strong>XML</strong> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching
-                     the tooltip in our glossary</li>
+                     the tooltip in our glossary. This also allows us to easily scan for the number of
+                     tooltips in a section and record it in the Table of Contents.</li>
                   
-                  <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages</li>
+                  <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages such as this one.</li>
                   </ul>
                
                
@@ -51,14 +52,18 @@
       <figure>
          <div class="text-frame" id="toc">
             <div class="content">
+               
                <div class="centered">
                   <h1>Table of Contents</h1>
                </div>
+               
                <p>
-                  This table links to the respective sections on the left and, on the right, shows the
-                  number of times each unique tooltip appears in each section of the text we have encoded,
-                  ordered highest to lowest.
+                  This label is created through an XSLT transformation that finds every section in 'content.xml',
+                  counts how many of each unique tooltip there are, and creates this table here. Clicking
+                  on a title will send you to the full, marked-up description of the listed class or
+                  race.
                   </p>
+               
                <table>
                   <tr>
                      <td><a class="toc" href="classes.html#magic-user" id="magic-user">Magic-user</a><p></p>
@@ -311,8 +316,26 @@
                         </div><br/></td>
                   </tr>
                </table>
-            </div>
+               
+               </div>
          </div>
       </figure>
-   </body>
+      
+      <figure>
+         <div class="text-frame" id="toc">
+            <div class="content">
+               
+               <div class="centered">
+                  <h1>AD&amp;D 1e Player's Handbook</h1>
+               </div>
+               
+               <p>
+                  
+                  </p>
+               <iframe src="./content/players-handbook.pdf"></iframe>
+               
+               </div>
+         </div>
+      </figure>
+      </body>
 </html>

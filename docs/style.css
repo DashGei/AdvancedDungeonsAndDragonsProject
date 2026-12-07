@@ -102,10 +102,6 @@ body {
     color: #FFFFEB;
 }
 
-span {
-    cursor: pointer;
-}
-
 span.char_stats {
     color: #F0C271;
     text-shadow: 0.5px 0.5px 2px #F0C271;
@@ -194,13 +190,13 @@ strong {
     color: #eceed8;
 }
 
-italic {
+span.italic {
     font-style: italic;
 }
 
 img {
     width: 100%;
-    max-width: 500px;
+    max-width: 600px;
 }
 
 .centered {
