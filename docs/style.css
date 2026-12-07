@@ -159,6 +159,7 @@ span.tt-frame {
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.15s ease, visibility 0.15s ease;
+    font-weight: normal;
 }
 
 .tooltip-trigger.is-open span.tt-frame {
@@ -191,6 +192,10 @@ span.tt-desc {
 
 strong {
     color: #eceed8;
+}
+
+italic {
+    font-style: italic;
 }
 
 img {

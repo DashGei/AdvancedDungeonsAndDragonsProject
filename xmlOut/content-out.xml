@@ -1711,37 +1711,37 @@
             </div>
             <div n="ranger" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The R​anger</emph>
+                  <emph rend="bold">The Ranger</emph>
                </label>
-               <p part="N">R​angers are a sub-class of <rs type="#class_desc" ref="#fig">fighter</rs> who are adept at woodcraft, tracking,
-                  scouting, and infiltration and spying. All r​angers must be of good alignment
-                  (q.v.), although they can be lawful, chaotic, or neutral otherwise. A r​anger must
+               <p part="N">Rangers are a sub-class of <rs type="#class_desc" ref="#fig">fighter</rs> who are adept at woodcraft, tracking,
+                  scouting, and infiltration and spying. All rangers must be of good alignment
+                  (q.v.), although they can be lawful, chaotic, or neutral otherwise. A ranger must
                   have <rs type="#char_stats" ref="#str">strength</rs> of not less than 13, <rs type="#char_stats" ref="#int">intelligence</rs> of not less than 13, <rs type="#char_stats" ref="#wis">wisdom</rs> of not
-                  less than 14, and a 14 or greater <rs type="#char_stats" ref="#con">constitution</rs>. If the r​anger has ability scores
+                  less than 14, and a 14 or greater <rs type="#char_stats" ref="#con">constitution</rs>. If the ranger has ability scores
                   of greater than 15 in <rs type="#char_stats" ref="#str">strength</rs>, <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#wis">wisdom</rs>, he or she gains the
                   benefit of adding 10% to experience points awarded by the referee.</p>
-               <p part="N">Unlike other <rs type="#class_desc" ref="#fig">fighter</rs>-types, r​angers have eight-sided hit dice (d8) but at first
+               <p part="N">Unlike other <rs type="#class_desc" ref="#fig">fighter</rs>-types, rangers have eight-sided hit dice (d8) but at first
                   <rs type="#char_build" ref="#level">level</rs> they get two, rather than but one, hit dice. It should also be noted that
-                  r​angers get 11 hit dice rather than the 9 of other <rs type="#class_desc" ref="#fig">fighter</rs>-types. In addition to
-                  considerable prowess as <rs type="#class_desc" ref="#fig">fighter</rs>s, r​angers have <rs type="#class_desc" ref="#dru">druid</rs>ic and magical spell
+                  rangers get 11 hit dice rather than the 9 of other <rs type="#class_desc" ref="#fig">fighter</rs>-types. In addition to
+                  considerable prowess as <rs type="#class_desc" ref="#fig">fighter</rs>s, rangers have <rs type="#class_desc" ref="#dru">druid</rs>ic and magical spell
                   capabilities when they attain high <rs type="#char_build" ref="#level">level</rs>; thus, they are very formidable
                   opponents, for they have other abilities and benefits as well:</p>
                <list>
                   <item>1. When fighting humanoid-type creatures of the "giant class", listed
-                     hereafter, r​angers add 1 hit point for each <rs type="#char_build" ref="#level">level</rs> of experience they have
+                     hereafter, rangers add 1 hit point for each <rs type="#char_build" ref="#level">level</rs> of experience they have
                      attained to the points of damage scored when they hit in melee <rs type="#combat_desc" ref="#combat">combat</rs>. Giant
                      class creatures are: bugbears, ettins, giants, gnolls, goblins, hobgoblins,
-                     kobolds, ogres, ogre magi, orcs, and trolls. Example: a 5th <rs type="#char_build" ref="#level">level</rs> r​anger hits
+                     kobolds, ogres, ogre magi, orcs, and trolls. Example: a 5th <rs type="#char_build" ref="#level">level</rs> ranger hits
                      a bugbear in melee <rs type="#combat_desc" ref="#combat">combat</rs>, and the damage done to the opponent will be
-                     according to the r​anger's weapon type, modified by <rs type="#char_stats" ref="#str">strength</rs>, and +5 (for his
+                     according to the ranger's weapon type, modified by <rs type="#char_stats" ref="#str">strength</rs>, and +5 (for his
                      or her experience <rs type="#char_build" ref="#level">level</rs>) because the opponent is a bugbear — a "giant class"
                      humanoid.</item>
-                  <item>2. R​angers surprise (q.v.) opponents 50% of the time (d6, scare 1 through
+                  <item>2. Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through
                      3) and are themselves surprised only 16⅔% of time (d6, score 1).</item>
                   <item>3. Tracking is possible both outdoors and underground in dungeons and like
                      settings:</item>
-                  <item> a. Underground the r​anger must have observed the creature to be tracked
-                     within 3 turns (30 minutes) of the commencement of tracking, and the r​anger
+                  <item> a. Underground the ranger must have observed the creature to be tracked
+                     within 3 turns (30 minutes) of the commencement of tracking, and the ranger
                      must begin tracking at a place where the creature was observed:</item>
                </list>
                <fs type="table">
@@ -1783,7 +1783,7 @@
                   </f>
                </fs>
                <list>
-                  <item> b. Outdoors there is a base 90% chance of a r​​anger being able to follow a
+                  <item> b. Outdoors there is a base 90% chance of a ranger being able to follow a
                      creature, modified as follows:</item>
                   <fs type="table">
                      <f name="row">
@@ -1808,35 +1808,35 @@
                   </fs>
                </list>
                <list>
-                  <item> 4. At 8th <rs type="#char_build" ref="#level">level</rs>, r​​angers gain limited <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability, and
+                  <item> 4. At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability, and
                      additional spells are added through 17th <rs type="#char_build" ref="#level">level</rs>. </item>
-                  <item> 5. At 9th <rs type="#char_build" ref="#level">level</rs> r​angers gain limited magic-user spell ability, as with
-                     <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability. R​​angers cannot read <rs type="#class_desc" ref="#dru">druid</rs> or magic-user spells from
+                  <item> 5. At 9th <rs type="#char_build" ref="#level">level</rs> rangers gain limited magic-user spell ability, as with
+                     <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability. Rangers cannot read <rs type="#class_desc" ref="#dru">druid</rs> or magic-user spells from
                      magic scrolls in any event. </item>
-                  <item> 6. At 10th <rs type="#char_build" ref="#level">level</rs> (R​anger Lord), r​angers are able to employ all
+                  <item> 6. At 10th <rs type="#char_build" ref="#level">level</rs> (Ranger Lord), rangers are able to employ all
                      non-written magic items which pertain to clairaudience, clairvoyance, ESP, and
                      telepathy. </item>
-                  <item> 7. Also at 10th <rs type="#char_build" ref="#level">level</rs>, each r​anger attracts a body of 2-24 followers. Note
+                  <item> 7. Also at 10th <rs type="#char_build" ref="#level">level</rs>, each ranger attracts a body of 2-24 followers. Note
                      that these henchmen once lost, can never be replaced, although mercenaries can
                      be hired, of course. These followers are determined by the DM who then informs
-                     the r​anger.</item>
+                     the ranger.</item>
                </list>
-               <p part="N">The following restrictions and strictures apply to r​angers:</p>
+               <p part="N">The following restrictions and strictures apply to rangers:</p>
                <list>
-                  <item>1. Any change to non-good alignment immediately strips the r​anger of all
+                  <item>1. Any change to non-good alignment immediately strips the ranger of all
                      benefits, and the character becomes a <rs type="#class_desc" ref="#fig">fighter</rs>, with eight-sided hit dice, ever
-                     after, and can never regain r​anger status.</item>
-                  <item> 2. R​angers may not hire men-at-arms, servants, aides, or henchmen until
+                     after, and can never regain ranger status.</item>
+                  <item> 2. Rangers may not hire men-at-arms, servants, aides, or henchmen until
                      they attain 8th or higher <rs type="#char_build" ref="#level">level</rs>. </item>
-                  <item> 3. No more than three r​angers may ever operate together at any
+                  <item> 3. No more than three rangers may ever operate together at any
                      time.</item>
-                  <item> 4. R​angers may own only those goods and treasure which they can carry on
+                  <item> 4. Rangers may own only those goods and treasure which they can carry on
                      their person and/or place upon their mount; all excess must be donated to a
                      worthy communal or institutional cause (but never to another player character).
                      (cf. <rs type="#class_desc" ref="#pal">Paladin</rs> above.)</item>
                </list>
-               <p part="N">Although r​angers do not attract a body of mercenaries to serve them when, and if,
-                  r​angers construct strongholds, they conform to the <rs type="#class_desc" ref="#fig">fighter</rs> class in other
+               <p part="N">Although rangers do not attract a body of mercenaries to serve them when, and if,
+                  rangers construct strongholds, they conform to the <rs type="#class_desc" ref="#fig">fighter</rs> class in other
                   respects</p>
             </div>
          </div>

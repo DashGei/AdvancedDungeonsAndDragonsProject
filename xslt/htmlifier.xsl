@@ -214,6 +214,13 @@
         </strong>
     </xsl:template>
     
+    <!--nrg: changes TEI bolding to HTML bolding-->
+    <xsl:template match="emph[@rend='italics']" mode="#all">
+        <div class="italic">
+            <xsl:apply-templates/>
+        </div>
+    </xsl:template>
+    
     <!--nrg: changes TEI lists to HTML unordered lists-->
     <xsl:template match="list" mode="#all">
         <ul>
