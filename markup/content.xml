@@ -58,7 +58,7 @@
             <div n="toc" resp="#nrg">
                <label>AD&amp;D 1e Player's Handbook</label>
                <p>
-                  
+                  This is the entire PDF of the Player's Handbook that we were working with. Feel free to look through it yourself and experience the same difficulties we did in transforming it into a readable HTML site!
                </p>
                <figure type="handbook"/> <!--nrg: location of the player's handbook-->
             </div>
@@ -81,7 +81,7 @@
                   the least favorable table and progression as regards missile and melee combat.
                   Furthermore, they can wear no armor and have few weapons they can use, for martial
                   training is so foreign to magic-use as to make the two almost mutually exclusive.
-                  Magicusers can be of any alignment (explained hereafter). </p>
+                  Magic-users can be of any alignment (explained hereafter). </p>
                <p>When a magic-user begins his or her profession, the character is usually assumed
                   to possess a strange tome in which he or she has scribed the formulae for some of
                   the spells known to the character. This spell book, and each book later added (as
@@ -97,8 +97,8 @@
                   magic are usable only by this class. Thus, while magic-users are not strong in
                   combat with weapons, they are possibly the most fearsome of all character classes
                   when high levels of ability are finally attained. Survival to that point can be a
-                  problem, however, as lowlevel magic-users are quite weak. </p>
-               <p>When a magic-user attains 1 lth level (Wizard) or higher, he or she may enchant
+                  problem, however, as low-level magic-users are quite weak. </p>
+               <p>When a magic-user attains 11th level (Wizard) or higher, he or she may enchant
                   items or scribe magic scrolls. This process requires the undivided attention of
                   the magic-user for quite long periods of time - weeks to months - and it is also
                   costly. As the Dungeon Master is carefully instructed to keep exact record of game
@@ -106,7 +106,7 @@
                   herself from a number of adventures while enchanting items or inscribing scrolls
                   of magic spells. As this relative inactivity means that the character will not get
                   experience points and treasure (monetary or magical) gained from adventures which
-                  toke place during the inactive period, it is not usual for a Wizard to manufacture
+                  take place during the inactive period, it is not usual for a Wizard to manufacture
                   many items or scrolls. However, as occasional enchantment of items or penning of
                   magic scrolls will take place, your referee has complete information on the
                   process, including probabilities, time required, materials needed, and costs. </p>
@@ -279,7 +279,7 @@
                      ABILITIES</emph>, the principal attribute of a cleric is wisdom. A character
                   must have a minimum wisdom ability score of 9 (13 if a multi-classed half-elven
                   cleric but 9 if a multi-classed half-orc cleric). If wisdom ability is greater
-                  than 15, the character adds 10% to experience (9.v.) awarded to him or her by the
+                  than 15, the character adds 10% to experience (q.v.) awarded to him or her by the
                   referee. Example: A cleric character gains an award of 975 experience points from
                   the DM after a successful adventure. Because the character has a wisdom ability
                   score in excess of 15, he or she then adds 98 experience points (975 X .10 = 97.5,
@@ -321,7 +321,7 @@
                   the cleric. Only high level clerics have any hope of driving away or influencing
                   demons or devils.</p>
 
-               <p>Only humans will normally hove clericism as their sole class: thus they are the
+               <p>Only humans will normally have clericism as their sole class: thus they are the
                   only clerics with unlimited advancement in level.</p>
 
                <p>Clerics have nearly as good a prospect of success in melee combat as fighters (the
@@ -339,7 +339,7 @@
                   attracts followers if the cleric establishes a place of worship — a building of
                   not less than 2,000 square feet in floor area and serve without pay so long as the
                   cleric does not change deities and/or alignment. These followers number between 20
-                  and 200 (wd10, totaled, and multiplied by 10). In addition, there will be
+                  and 200 (2d10, totaled, and multiplied by 10). In addition, there will be
                   followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee will relay the types and
                   numbers at the appropriate time.</p>
 
@@ -840,8 +840,8 @@
                   </f>
                </fs>
 
-               <p>*Usable only by clerics of 17 or greater wisdom</p>
-               <p>**Usable only by clerics of 18 or greater wisdom</p>
+               <p><emph rend="italics">*Usable only by clerics of 17 or greater wisdom</emph></p>
+               <p><emph rend="italics">**Usable only by clerics of 18 or greater wisdom</emph></p>
             </div>
 
             <div n="druid">
@@ -908,7 +908,7 @@
                   <item> 2. Ability to change form up to three times per day, actually becoming, in
                      all respects save the mind, a reptile, bird or mammal. </item>
                   <item> A. Each type of creature form can be assumed but once per day. </item>
-                  <item> B. The size of creature form assumed con vary from as small as a bullfrog,
+                  <item> B. The size of creature form assumed can vary from as small as a bullfrog,
                      bluejay or bat to as large as a large snake, an eagle, or a black bear (about
                      double the weight of the druid). </item>
                   <item> C. Each assumption of a new form removes from 10% to 60% (d6, multiply by
@@ -924,7 +924,7 @@
 
                <p>In melee combat, druids fight as clerics, but they do suffer somewhat from their
                   inability to wear protective armor of metal. They likewise make saving throws
-                  (9.v.) as clerics, but against fire and lightning (electrical) attacks they get a
+                  (q.v.) as clerics, but against fire and lightning (electrical) attacks they get a
                   bonus of +2 on their dice rolls.</p>
 
                <p>Druids can use those magic items not otherwise proscribed which are for all
@@ -1330,11 +1330,11 @@
 
                <p>When a fighter attains 9th level (Lord), he or she may opt to establish a
                   freehold. This is done by building some type of castle and clearing the area in a
-                  radius of 20 to 50 miles around the stronghold, making it free from a11 sorts of
+                  radius of 20 to 50 miles around the stronghold, making it free from all sorts of
                   hostile creatures. Whenever such a freehold is established and cleared, the
                   fighter will:</p>
                <list>
-                  <item> 1. Automatically attract a body of men-at-arms led by an aboveaverage
+                  <item> 1. Automatically attract a body of men-at-arms led by an above-average
                      fighter. These men will serve as mercenaries so long as the fighter maintains
                      his or her freehold and pays the men-at-arms; and </item>
                   <item> 2. Collect a monthly revenue of 7 silver pieces for each and every
@@ -1487,7 +1487,7 @@
                      for each five levels of experience the paladin has attained, i.e. at levels 1
                      through 5 one disease per week, at levels 6 through 10 two diseases, at levels
                      11 through 15 three diseases, ect. </item>
-                  <item> 6. The continuing emanation of o protection from evil (see <emph
+                  <item> 6. The continuing emanation of a protection from evil (see <emph
                         rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the paladin.
                   </item>
                </list>
@@ -1496,7 +1496,7 @@
 
                <list>
                   <item> 7. At 3rd level, the paladin gains the power to affect undead and devils
-                     and demons as if he or she were a 1 st level cleric, and this power goes
+                     and demons as if he or she were a 1st level cleric, and this power goes
                      upwards with each level of experience the paladin gains; sa at 4th level the
                      effect is that of a 2nd level cleric, at 5th it is that of a 3rd level cleric,
                      etc. (See The Cleric above.) </item>
@@ -1524,10 +1524,10 @@
                   <item> weapons*, 4 </item>
                   <item> any other magic items, 4 </item>
                </list>
-               <p>*these include daggers, swords, etc.; and such items as magic bows and magic
-                  arrows are considered as but 1 weapon</p>
-               <p>*these include daggers, swords, etc.; and such items as magic bows and magic
-                  arrows are considered as but 1 weapon</p>
+               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic bows and magic
+                  arrows are considered as but 1 weapon</emph></p>
+               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic bows and magic
+                  arrows are considered as but 1 weapon</emph></p>
                <list>
                   <item> 2. They will never retain wealth, keeping only sufficient treasures to
                      support themselves in a modest manner, pay henchmen, men-at-arms, and
