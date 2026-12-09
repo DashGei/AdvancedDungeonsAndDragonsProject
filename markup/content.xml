@@ -2046,7 +2046,7 @@
                
             </div>
          </div>
-         
+         <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
          <div n="races">
             <div n="dwarves">
                <label>
@@ -2317,6 +2317,108 @@
                   it. If the character is actively seeking to discover such doors, he or she has 
                   a 2 in 6 chance (33 1/3%) of spotting a secret door and o 3 in 6 chance 
                   (So%) of locating a concealed door.</p>
+            </div>
+            
+            <div n="halflings">
+               <label>
+                  <emph rend="bold">Halflings</emph>
+               </label>
+               
+               <p>Halflings are very much like small humans, thus their name. As player 
+                  characters, it is assumed that any of the sub-races of the race of halflings 
+                  can be considered as that of the halfling character in question. Complete 
+                  information on halflings is found in <emph rend="bold">ADVANCED DUNGEONS L 
+                     DRAGONS, MONSTER MANUAL.</emph> </p>
+               <p>A character of the halfling race can be a fighter, a thief, or a fighter/thief. 
+                  As halflings ore unable to work beyond 6th level as fighters, it is most 
+                  probable that the character will be a thief or a multi-classed fighter/thief. 
+                  In the latter case the character is limited to the armor and weaponry of a 
+                  thief whenever any such functions are to be performed during the course 
+                  of an adventure. Furthermore, earned experience is always divided 
+                  evenly between the two classes, even though the character may no longer 
+                  be able to gain additional levels as a fighter. </p>
+               <p>All halfling characters have a high resistance to magic spells, so for every 
+                  3% points of constitution ability the character possesses, he or she gains a +1 on saving throws versus wands, staves, rods, and spells. This converts to the following bonuses for constitution: 4-6 = + 1,7-10 = +2, 11-13 = 
+                  +3,14-17 = +4,and 18 = +5. </p>
+               <p>As halflings also have a similar resistance to poisons of all sorts, they gain 
+                  a constitution bonus identical to that for saving throws versus magical 
+                  attacks when they make saving throws versus poison, i.e. +1 to +5 
+                  depending on constitution score.</p>
+               <p>All halfling characters are able to speak the following languages in 
+                  addition to mankind's "common tongue" and the alignment language: 
+                  dwarven, elven, gnome, goblin, halfling, and orcish. Halflings with intelli- 
+                  gence above 16 can learn one additional language for every point of intei-, 
+                  ligence they possess above the 16 minimum, so at 17 intelligence the 
+                  character can learn one additional language, and at 18 intelligence two 
+                  can be learned. </p>
+               <p>Certain halfling characters have infravision. Those with mixed blood are 
+                  assumed to have infravision which functions up to 30' distant, while those 
+                  of pure Stoutish blood are able to see heat radiation variation at up to 60' 
+                  (normal infravision). </p>
+               <p>Similarly, halflings of mixed type and those of pure Stoutish blood are able 
+                  to note if a passage is an up or down grade 75% (d4, 1-3) of the time, and 
+                  they can determine direction 50% of the time. Note that these abilities 
+                  function only when the character is concentrating on the desired 
+                  information to the exclusion of all other thought and activity. </p>
+               <p>If alone (or well in advance - 90' or more - of a party which does not 
+                  consist entirely of halflings or elves not in metal armor) and not in metal 
+                  armor, halfling characters are able to move very silently; thus, if they do 
+                  not have to open some form of door or other screen, they will surprise 
+                  (q.v.) a monster 66 2/3% (d6, 1-4) of the time. If a door must be opened, 
+                  chance for surprise drops to 33 1 /3% (d6,l-2). </p>
+               <p>Halfling characters must accept a penalty of -1 from their initially 
+                  generated strength ability score, and they gain a bonus of 
+                  + 1 on dexterity.</p>
+            </div>
+            
+            <div n="halforcs">
+               <label>
+                  <emph rend="bold">Half-Orcs</emph>
+               </label>
+               
+               <p>Orcs are fecund and create many cross-breeds, most of the offspring of 
+                  such being typically orcish. However, some one-tenth of orc-human 
+                  mongrels ore sufficiently non-orcish to pass for human. Complete details 
+                  of orcs and crossbreeds will be found under the heading Orc in 
+                  <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph>.</p>
+               <p>As it is assumed that player characters which are of half-orc race are 
+                  within the superior lo%, they have certain advantages. A half-orc 
+                  character can become a cleric (maximum of 4th level), a fighter 
+                  (maximum of 10th level), a thief (maximum of 8th level), or an assassin. It 
+                  is also possible for a half-orc character to operate in two classes at the 
+                  same time: cleric/fighter, cleric/thief, cleric/assassin, fighter/thief, or 
+                  fighter/assassin. When playing a multi-classed character, the half-orc 
+                  must abide by the restrictions of the least favorable class with regard only 
+                  to armor. All earned experience is always divided equally between the 
+                  player's two classes, even though the character might no longer be able to 
+                  progress upwards in level in one of the two classes. (See <emph rend="bold">CHARACTER 
+                     CLASSES</emph> for more information regarding this subject.) </p>
+               <p>Half-orc characters are able to speak the "common tongue" of humanity, 
+                  their alignment language, and orcish as well. These characters are able to 
+                  learn a maximum of two additional languages. </p>
+               <p>Half-orcs have infravision, so that they can detect varying degrees of heat 
+                  radiation up to 60' distant in the dark. </p>
+               <p>As has been shown before, half-orc characters have bonuses of 
+                  + 1 to both 
+                  their strength and constitution scores initially rolled, but they must subtract 
+                  a charisma penalty of -2. Note that this penalty is in regard to those non- 
+                  player character henchmen who are not themselves of half-orc race, so 
+                  the initial, unaltered, charisma ability score should be recorded (cf. 
+                  Dwarves). </p>
+            </div>
+            
+            <div n="humans">
+               <label>
+                  <emph rend="bold">Humans</emph>
+               </label>
+               
+               <p>Human characters are neither given penalties nor bonuses, as they are 
+                  established as the norm upon which these subtractions or additions for 
+                  racial stock are based. Human characters are not limited as to what class of 
+                  character they can become, nor do they have any maximum limit - other than that intrinsic to the class - of level they can attain within a class. As 
+                  they are the rule rather than the exception, the basic information given 
+                  always applies to humans, and racial changes are noted for differences as 
+                  applicable for non-human or part-human stocks. </p>
             </div>
          </div>
       </body>
