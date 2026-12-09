@@ -52,7 +52,7 @@
    </teiHeader>
    <text>
       <body>
-         <div part="N" org="uniform" sample="complete">
+         <div>
             <fs type="Spells">
                <f name="Fireball">
                   <fs type="attributes">

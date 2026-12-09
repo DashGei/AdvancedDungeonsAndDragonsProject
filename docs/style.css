@@ -68,12 +68,9 @@ nav {
     display: flex;
     justify-content: space-between;
     padding: 0.5em;
-}tt
-
-nav a {
-    font-size: 36px;
-    padding-left: 0.5em;
-    padding-righT: 0.5em;
+    font-size: 30px;
+    padding-left: 2em;
+    padding-right: 2em;
 }
 
 pre {
@@ -97,7 +94,7 @@ pre {
 }
 
 figure {
-    width: 90%;
+    width: 95%;
 }
 
 body {
