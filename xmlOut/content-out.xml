@@ -330,7 +330,8 @@
             </div>
             <div n="cleric" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Cleric</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#cleric">Cleric</rs>
+                  </emph>
                </label>
                <p part="N">As has been stated previously in the section detailing <emph rend="bold">CHARACTER
                      ABILITIES</emph>, the principal attribute of a cleric is <rs type="#char_stats" ref="#wis">wisdom</rs>. A character
@@ -350,7 +351,7 @@
                   knighthood of medieval times. The cleric has an eight-sided die (d8) per <rs type="#char_build" ref="#level">level</rs> to
                   determine how many hit points (q.v.) he or she has. The cleric is dedicated to a
                   deity, or deities, and at the same time a skilled <rs type="#combat_desc" ref="#combat">combat</rs>ant at arms. The cleric
-                  can be of any alignment (q.v.) save (true) neutral (see <rs type="#class_desc" ref="#dru">Druid</rs> hereafter)
+                  can be of any alignment (q.v.) save (true) neutral (see <rs type="#class_desc" ref="#druid">Druid</rs> hereafter)
                   alignment, depending upon that of the deity the cleric serves. All clerics have
                   certain holy symbols which aid them and give power to their spells. All are
                   likewise forbidden to use edged and/or pointed weapons which shed blood. All
@@ -375,7 +376,7 @@
                   demons or devils.</p>
                <p part="N">Only humans will normally have clericism as their sole class: thus they are the
                   only clerics with unlimited advancement in <rs type="#char_build" ref="#level">level</rs>.</p>
-               <p part="N">Clerics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fig">fighter</rs>s (the
+               <p part="N">Clerics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fighter">fighter</rs>s (the
                   best in such situations). They move upwards in <rs type="#combat_desc" ref="#combat">combat</rs> ability in steps consisting
                   of three ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make <emph rend="italic">
                      <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>
@@ -883,18 +884,19 @@
             </div>
             <div n="druid" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Druid</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#druid">Druid</rs>
+                  </emph>
                </label>
-               <p part="N">The druid is a sub-class of <rs type="#class_desc" ref="#cle">cleric</rs>s. They are the only absolute neutrals (see
+               <p part="N">The druid is a sub-class of <rs type="#class_desc" ref="#cleric">cleric</rs>s. They are the only absolute neutrals (see
                      <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as
                   balancing forces of nature which are necessary for the continuation of all things.
                   As priests of nature, they must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> of 12 and a <rs type="#char_stats" ref="#cha">charisma</rs> of 15.
                   Both of these major attributes must exceed 15 if a druid is to gain a 10% bonus to
                   earned experience.</p>
                <p part="N">It will be noted that the spells usable by druids are more attuned to nature and
-                  the outdoors than are the spells of other <rs type="#class_desc" ref="#cle">cleric</rs>s or magic-users.</p>
+                  the outdoors than are the spells of other <rs type="#class_desc" ref="#cleric">cleric</rs>s or magic-users.</p>
                <p part="N">Nonetheless, druids serve to <rs type="#char_stats" ref="#str">strength</rs>en, protect, and revitalize as the usual
-                  <rs type="#class_desc" ref="#cle">cleric</rs> does. The more powerful druidic spells, as well as their wider range of
+                  <rs type="#class_desc" ref="#cleric">cleric</rs> does. The more powerful druidic spells, as well as their wider range of
                   weaponry, make up for the fact that druids are unable to use any armor or shields
                   other than leather armor and wooden shields (metallic armor spoils their magical
                   powers). They must speak or read spells aloud. Due to their involvement with
@@ -950,12 +952,12 @@
                   (Initiate of the 1st Circle), and with each <rs type="#char_build" ref="#level">level</rs> increase thereafter, a druid
                   gains a language of his choice: centaur, dryad, elvish, faun, gnome, green dragon,
                   hill giant, lizardman, manticore, nixie, pixie, sprite, treantish.</p>
-               <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs>, druids fight as <rs type="#class_desc" ref="#cle">cleric</rs>s, but they do suffer somewhat from their
+               <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs>, druids fight as <rs type="#class_desc" ref="#cleric">cleric</rs>s, but they do suffer somewhat from their
                   inability to wear protective armor of metal. They likewise make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>
-                  (q.v.) as <rs type="#class_desc" ref="#cle">cleric</rs>s, but against fire and lightning (electrical) attacks they get a
+                  (q.v.) as <rs type="#class_desc" ref="#cleric">cleric</rs>s, but against fire and lightning (electrical) attacks they get a
                   bonus of +2 on their dice rolls.</p>
                <p part="N">Druids can use those magic items not otherwise proscribed which are for all
-                  classes and those for regular <rs type="#class_desc" ref="#cle">cleric</rs>s which are not written, i.e. books and
+                  classes and those for regular <rs type="#class_desc" ref="#cleric">cleric</rs>s which are not written, i.e. books and
                   scrolls.</p>
                <p part="N">At the upper <rs type="#char_build" ref="#level">level</rs>s there are only a limited number of characters. At 12th <rs type="#char_build" ref="#level">level</rs>
                   (Druid) there can be but nine of these nature priests. Each such 12th <rs type="#char_build" ref="#level">level</rs> druid
@@ -989,7 +991,7 @@
                   Archdruid becoming the Great Druid. Multiple attempts to move upwards are possible
                   as long as the character survives.</p>
                <p part="N">
-                  <emph rend="bold">DRUIDS (<rs type="#class_desc" ref="#cle">Cleric</rs>s) TABLE I.</emph>
+                  <emph rend="bold">DRUIDS (<rs type="#class_desc" ref="#cleric">Cleric</rs>s) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1116,7 +1118,7 @@
                   </f>
                </fs>
                <p part="N">
-                  <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRUIDS (<rs type="#class_desc" ref="#cle">CLERIC</rs>S)</emph>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRUIDS (<rs type="#class_desc" ref="#cleric">CLERIC</rs>S)</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1309,7 +1311,8 @@
             </div>
             <div n="fighter" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Fighter</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#fighter">Fighter</rs>
+                  </emph>
                </label>
                <p part="N">The principal attribute of a fighter is <rs type="#char_stats" ref="#str">strength</rs>. To become a fighter, a character
                   must have a minimum <rs type="#char_stats" ref="#str">strength</rs> of 9 and a <rs type="#char_stats" ref="#con">constitution</rs> of 7 or greater. A good
@@ -1318,7 +1321,7 @@
                   <rs type="#char_stats" ref="#str">strength</rs> gives the fighter a better chance to hit an opponent and causes an
                   increased amount of damage. </p>
                <p part="N">Fighters have a ten-sided die (d10) for determination of their hit points per
-                  <rs type="#char_build" ref="#level">level</rs>. No other class of character (save the <rs type="#class_desc" ref="#pal">paladin</rs> and <rs type="#class_desc" ref="#ran">ranger</rs> (qq.v.)
+                  <rs type="#char_build" ref="#level">level</rs>. No other class of character (save the <rs type="#class_desc" ref="#paladin">paladin</rs> and <rs type="#class_desc" ref="#ranger">ranger</rs> (qq.v.)
                   sub-classes of fighters) is so strong in this regard. Fighters ore the strongest
                   of characters in regards to sheer physical <rs type="#char_stats" ref="#str">strength</rs>, and they are the best at
                   hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs> Any sort of armor or weapon is usable by fighters. Fighters
@@ -1449,9 +1452,10 @@
             </div>
             <div n="paladin" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Paladin</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#paladin">Paladin</rs>
+                  </emph>
                </label>
-               <p part="N">A paladin character is a <rs type="#class_desc" ref="#fig">fighter</rs> sub-class, but unlike normal <rs type="#class_desc" ref="#fig">fighter</rs>s, all
+               <p part="N">A paladin character is a <rs type="#class_desc" ref="#fighter">fighter</rs> sub-class, but unlike normal <rs type="#class_desc" ref="#fighter">fighter</rs>s, all
                   paladins must begin as lawful good in alignment (q.v.) and always remain lawful
                   good or absolutely lose all of the special powers which are given to them. They
                   have both fighting abilities and limited spell powers (at high <rs type="#char_build" ref="#level">level</rs>). To become a
@@ -1462,11 +1466,11 @@
                   Dungeon Master. </p>
                <p part="N">Law and good deeds are the meat and drink of paladins. If they ever knowingly
                   perform an act which is chaotic in nature, they must seek a high <rs type="#char_build" ref="#level">level</rs> (7th or
-                  above) <rs type="#class_desc" ref="#cle">cleric</rs> of lawful good alignment, confess their sin, and do penance as
-                  prescribed by the <rs type="#class_desc" ref="#cle">cleric</rs>. If a paladin should ever knowingly and willingly perform
+                  above) <rs type="#class_desc" ref="#cleric">cleric</rs> of lawful good alignment, confess their sin, and do penance as
+                  prescribed by the <rs type="#class_desc" ref="#cleric">cleric</rs>. If a paladin should ever knowingly and willingly perform
                   on evil act, he or she loses the status of paladinhood immediately and irrevocably
                   All benefits are then lost, and no deed or magic can restore the character to
-                  paladinhood; he or she is everafter a <rs type="#class_desc" ref="#fig">fighter</rs>.</p>
+                  paladinhood; he or she is everafter a <rs type="#class_desc" ref="#fighter">fighter</rs>.</p>
                <p part="N">The benefits of a paladin are:</p>
                <list type="numeric" n="1">
                   <item> Detect evil at up to 60' distance, as often as desired, but only when
@@ -1491,12 +1495,12 @@
                <list type="numeric" n="7">
                   <item> At 3rd <rs type="#char_build" ref="#level">level</rs>, the paladin gains the power to affect undead and devils
                      and demons as if he or she were a 1st <rs type="#char_build" ref="#level">level</rs>
-                     <rs type="#class_desc" ref="#cle">cleric</rs>, and this power goes
+                     <rs type="#class_desc" ref="#cleric">cleric</rs>, and this power goes
                      upwards with each <rs type="#char_build" ref="#level">level</rs> of experience the paladin gains; so at 4th <rs type="#char_build" ref="#level">level</rs> the
                      effect is that of a 2nd <rs type="#char_build" ref="#level">level</rs>
-                     <rs type="#class_desc" ref="#cle">cleric</rs>, at 5th it is that of a 3rd <rs type="#char_build" ref="#level">level</rs>
-                     <rs type="#class_desc" ref="#cle">cleric</rs>,
-                     etc. (See The <rs type="#class_desc" ref="#cle">Cleric</rs> above.) </item>
+                     <rs type="#class_desc" ref="#cleric">cleric</rs>, at 5th it is that of a 3rd <rs type="#char_build" ref="#level">level</rs>
+                     <rs type="#class_desc" ref="#cleric">cleric</rs>,
+                     etc. (See The <rs type="#class_desc" ref="#cleric">Cleric</rs> above.) </item>
                   <item> At 4th <rs type="#char_build" ref="#level">level</rs> — or at any time thereafter — the paladin may call for his
                      warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice
                      (5d8 plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it
@@ -1510,8 +1514,8 @@
                         SPELLS</emph>, dispel magic) at the <rs type="#char_build" ref="#level">level</rs> of magic use equal to the
                      experience <rs type="#char_build" ref="#level">level</rs> of the paladin. </item>
                   <item> At 9th <rs type="#char_build" ref="#level">level</rs> (through 20th <rs type="#char_build" ref="#level">level</rs>) of experience, paladins gain the
-                     ability to employ <rs type="#class_desc" ref="#cle">cleric</rs> spells (q.v.). They may never use scrolls of spells,
-                     however, except those normally usable by <rs type="#class_desc" ref="#fig">fighter</rs>s. </item>
+                     ability to employ <rs type="#class_desc" ref="#cleric">cleric</rs> spells (q.v.). They may never use scrolls of spells,
+                     however, except those normally usable by <rs type="#class_desc" ref="#fighter">fighter</rs>s. </item>
                </list>
                <p part="N">The following strictures apply to paladins:</p>
                <list type="numeric" n="1">
@@ -1539,20 +1543,20 @@
                      below). </item>
                   <item> An immediate tithe (10%) of all income - be it treasure, wages, or
                      whatever - must be given to whatever charitable religious institution (not a
-                     <rs type="#class_desc" ref="#cle">cleric</rs>al player character) of lawful good alignment the paladin selects.</item>
+                     <rs type="#class_desc" ref="#cleric">cleric</rs>al player character) of lawful good alignment the paladin selects.</item>
                   <item> Paladins will have henchmen of lawful good alignment and none other;
                      they will associate only with characters and creatures of good alignment;
                      paladins can join a company of adventurers which contains non-evil neutrals
                      only on a single expedition basis, and only if some end which will further the
                      cause of lawful good is purposed. </item>
                   <item> If possible, paladins will take service or form an alliance with lawful
-                     good characters, whether players or not, who are <rs type="#class_desc" ref="#cle">cleric</rs>s or <rs type="#class_desc" ref="#fig">fighter</rs>s (of noble
+                     good characters, whether players or not, who are <rs type="#class_desc" ref="#cleric">cleric</rs>s or <rs type="#class_desc" ref="#fighter">fighter</rs>s (of noble
                      status). </item>
                </list>
                <p part="N">Paladins do not attract a body of men-at-arms to service as do regular
-                  <rs type="#class_desc" ref="#fig">fighter</rs>s.</p>
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>s.</p>
                <p part="N">
-                  <emph rend="bold">PALADINS (<rs type="#class_desc" ref="#fig">FIGHTER</rs>S) TABLE I.</emph>
+                  <emph rend="bold">PALADINS (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1658,7 +1662,7 @@
                <p part="N">Paladins gain 3 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
                <p part="N">
                   <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs> — PALADINS
-                  (<rs type="#class_desc" ref="#fig">FIGHTER</rs>S)</emph>
+                  (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S)</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1786,19 +1790,20 @@
             </div>
             <div n="ranger" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Ranger</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#ranger">Ranger</rs>
+                  </emph>
                </label>
-               <p part="N">Rangers are a sub-class of <rs type="#class_desc" ref="#fig">fighter</rs> who are adept at woodcraft, tracking,
+               <p part="N">Rangers are a sub-class of <rs type="#class_desc" ref="#fighter">fighter</rs> who are adept at woodcraft, tracking,
                   scouting, and infiltration and spying. All rangers must be of good alignment
                   (q.v.), although they can be lawful, chaotic, or neutral otherwise. A ranger must
                   have <rs type="#char_stats" ref="#str">strength</rs> of not less than 13, <rs type="#char_stats" ref="#int">intelligence</rs> of not less than 13, <rs type="#char_stats" ref="#wis">wisdom</rs> of not
                   less than 14, and a 14 or greater <rs type="#char_stats" ref="#con">constitution</rs>. If the ranger has ability scores
                   of greater than 15 in <rs type="#char_stats" ref="#str">strength</rs>, <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#wis">wisdom</rs>, he or she gains the
                   benefit of adding 10% to experience points awarded by the referee.</p>
-               <p part="N">Unlike other <rs type="#class_desc" ref="#fig">fighter</rs>-types, rangers have eight-sided hit dice (d8) but at first
+               <p part="N">Unlike other <rs type="#class_desc" ref="#fighter">fighter</rs>-types, rangers have eight-sided hit dice (d8) but at first
                   <rs type="#char_build" ref="#level">level</rs> they get two, rather than but one, hit dice. It should also be noted that
-                  rangers get 11 hit dice rather than the 9 of other <rs type="#class_desc" ref="#fig">fighter</rs>-types. In addition to
-                  considerable prowess as <rs type="#class_desc" ref="#fig">fighter</rs>s, rangers have <rs type="#class_desc" ref="#dru">druid</rs>ic and magical spell
+                  rangers get 11 hit dice rather than the 9 of other <rs type="#class_desc" ref="#fighter">fighter</rs>-types. In addition to
+                  considerable prowess as <rs type="#class_desc" ref="#fighter">fighter</rs>s, rangers have <rs type="#class_desc" ref="#druid">druid</rs>ic and magical spell
                   capabilities when they attain high <rs type="#char_build" ref="#level">level</rs>; thus, they are very formidable
                   opponents, for they have other abilities and benefits as well:</p>
                <list type="numeric" n="1">
@@ -1887,10 +1892,10 @@
                   </f>
                </fs>
                <list type="4" n="4">
-                  <item> At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability, and
+                  <item> At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited <rs type="#class_desc" ref="#druid">druid</rs>ic spell ability, and
                      additional spells are added through 17th <rs type="#char_build" ref="#level">level</rs>. </item>
                   <item> At 9th <rs type="#char_build" ref="#level">level</rs> rangers gain limited magic-user spell ability, as with
-                     <rs type="#class_desc" ref="#dru">druid</rs>ic spell ability. Rangers cannot read <rs type="#class_desc" ref="#dru">druid</rs> or magic-user spells from
+                     <rs type="#class_desc" ref="#druid">druid</rs>ic spell ability. Rangers cannot read <rs type="#class_desc" ref="#druid">druid</rs> or magic-user spells from
                      magic scrolls in any event. </item>
                   <item> At 10th <rs type="#char_build" ref="#level">level</rs> (Ranger Lord), rangers are able to employ all
                      non-written magic items which pertain to clairaudience, clairvoyance, ESP, and
@@ -1903,7 +1908,7 @@
                <p part="N">The following restrictions and strictures apply to rangers:</p>
                <list type="4" n="1">
                   <item> Any change to non-good alignment immediately strips the ranger of all
-                     benefits, and the character becomes a <rs type="#class_desc" ref="#fig">fighter</rs>, with eight-sided hit dice, ever
+                     benefits, and the character becomes a <rs type="#class_desc" ref="#fighter">fighter</rs>, with eight-sided hit dice, ever
                      after, and can never regain ranger status.</item>
                   <item> Rangers may not hire men-at-arms, servants, aides, or henchmen until
                      they attain 8th or higher <rs type="#char_build" ref="#level">level</rs>. </item>
@@ -1912,13 +1917,13 @@
                   <item> Rangers may own only those goods and treasure which they can carry on
                      their person and/or place upon their mount; all excess must be donated to a
                      worthy communal or institutional cause (but never to another player character).
-                     (cf. <rs type="#class_desc" ref="#pal">Paladin</rs> above.)</item>
+                     (cf. <rs type="#class_desc" ref="#paladin">Paladin</rs> above.)</item>
                </list>
                <p part="N">Although rangers do not attract a body of mercenaries to serve them when, and if,
-                  rangers construct strongholds, they conform to the <rs type="#class_desc" ref="#fig">fighter</rs> class in other
+                  rangers construct strongholds, they conform to the <rs type="#class_desc" ref="#fighter">fighter</rs> class in other
                   respects</p>
                <p part="N">
-                  <emph rend="bold">RANGERS (<rs type="#class_desc" ref="#fig">FIGHTER</rs>S) TABLE I.</emph>
+                  <emph rend="bold">RANGERS (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -2042,8 +2047,8 @@
                   details of the race in general the reader is referred to <emph rend="bold">ADVANCED 
                      DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both 
                   dwarves and their cousins the "mountain dwarves" can be considered.</p>
-               <p part="N">A character of the dwarven race can be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), 
-                  a thief, or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a dwarven character to opt to work simdltaneously in the <rs type="#class_desc" ref="#fig">fighter</rs> and thief 
+               <p part="N">A character of the dwarven race can be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), 
+                  a thief, or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a dwarven character to opt to work simdltaneously in the <rs type="#class_desc" ref="#fighter">fighter</rs> and thief 
                   classes; in the latter event the dwarf will be limited to the armor permitted 
                   a thief when performing any functions of that class. Experience will always 
                   be divided between the two classes also, even though the dwarf may no 
@@ -2142,10 +2147,10 @@
                   found in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> 
                   Elven player characters are always considered to be high elves, the most 
                   common sort of elf. </p>
-               <p part="N">A character of elven stock can opt to be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), 
+               <p part="N">A character of elven stock can opt to be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), 
                   o magic-user (maximum of 11th <rs type="#char_build" ref="#level">level</rs>), a thief, or on assassin (maximum 
                   of 10th <rs type="#char_build" ref="#level">level</rs>). An elven character can also be multi-classed, i.e. a 
-                  <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user, a <rs type="#class_desc" ref="#fig">fighter</rs>/thief, a magic-user/thief or a <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user/thief. If the character is multi-clossed, the following 
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user, a <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, a magic-user/thief or a <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user/thief. If the character is multi-clossed, the following 
                   restrictions and strictures apply: Although able to operate freely with the 
                   benefits of armor, weapons, and magical items available to the classes the 
                   character is operating in, any thieving is restricted to the armor and 
@@ -2188,10 +2193,10 @@
                   wooded and uninhabited by humans. Details of the race are found in 
                   <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph>
                </p>
-               <p part="N">A character of the gnome race can select to be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 6th 
+               <p part="N">A character of the gnome race can select to be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 6th 
                   <rs type="#char_build" ref="#level">level</rs>), an illusionist (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), a thief, or an assassin 
                   (maximum of 8th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a gnome character to be two 
-                  classes at the some time (a <rs type="#class_desc" ref="#fig">fighter</rs>/illusionist, o <rs type="#class_desc" ref="#fig">fighter</rs>/thief, or an 
+                  classes at the some time (a <rs type="#class_desc" ref="#fighter">fighter</rs>/illusionist, o <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, or an 
                   illusionist/thief, for example). In the latter case, the character is restricted 
                   to the wearing of leather armor, regardless of which class combination he 
                   or she has chosen, unless only fighting is performed by the character. As 
@@ -2261,14 +2266,14 @@
                   found amongst both elvenkind and men. For details of the typical half-elf 
                   see <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the 
                   heading Elf. </p>
-               <p part="N">A character of half-elven race can play as a <rs type="#class_desc" ref="#cle">cleric</rs> (maximum of 5th <rs type="#char_build" ref="#level">level</rs>), 
-                  <rs type="#class_desc" ref="#dru">druid</rs>, <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#ran">ranger</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), 
+               <p part="N">A character of half-elven race can play as a <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 5th <rs type="#char_build" ref="#level">level</rs>), 
+                  <rs type="#class_desc" ref="#druid">druid</rs>, <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#ranger">ranger</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), 
                   magic-user (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), thief, or assassin (maximum of 11th 
                   <rs type="#char_build" ref="#level">level</rs>). A character of half-elven race can also opt to become a multi- 
-                  classed individual, i.e. <rs type="#class_desc" ref="#cle">cleric</rs>l<rs type="#class_desc" ref="#fig">fighter</rs>, <rs type="#class_desc" ref="#cle">cleric</rs>/<rs type="#class_desc" ref="#ran">ranger</rs>, <rs type="#class_desc" ref="#cle">cleric</rs>/magic-user, 
-                  <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user, fighte/thief, magic-user/thief, <rs type="#class_desc" ref="#cle">cleric</rs>/<rs type="#class_desc" ref="#fig">fighter</rs>/magic- 
-                  user, or a <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user/thief. Half-elven characters who choose the 
-                  <rs type="#class_desc" ref="#cle">cleric</rs> as one of their multi-classes aren't limited by that class' proscriptions 
+                  classed individual, i.e. <rs type="#class_desc" ref="#cleric">cleric</rs>l<rs type="#class_desc" ref="#fighter">fighter</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#ranger">ranger</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/magic-user, 
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user, fighte/thief, magic-user/thief, <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#fighter">fighter</rs>/magic- 
+                  user, or a <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user/thief. Half-elven characters who choose the 
+                  <rs type="#class_desc" ref="#cleric">cleric</rs> as one of their multi-classes aren't limited by that class' proscriptions 
                   upon weapons usable, but they are quite restricted in <rs type="#char_build" ref="#level">level</rs>. Half-elven 
                   characters who choose the thief class as one of their multi-roles are limited 
                   to the weaponry and armor of that class when operating as a thief. All 
@@ -2307,14 +2312,14 @@
                   information on halflings is found in <emph rend="bold">ADVANCED DUNGEONS L 
                      DRAGONS, MONSTER MANUAL.</emph>
                </p>
-               <p part="N">A character of the halfling race can be a <rs type="#class_desc" ref="#fig">fighter</rs>, a thief, or a <rs type="#class_desc" ref="#fig">fighter</rs>/thief. 
-                  As halflings ore unable to work beyond 6th <rs type="#char_build" ref="#level">level</rs> as <rs type="#class_desc" ref="#fig">fighter</rs>s, it is most 
-                  probable that the character will be a thief or a multi-classed <rs type="#class_desc" ref="#fig">fighter</rs>/thief. 
+               <p part="N">A character of the halfling race can be a <rs type="#class_desc" ref="#fighter">fighter</rs>, a thief, or a <rs type="#class_desc" ref="#fighter">fighter</rs>/thief. 
+                  As halflings ore unable to work beyond 6th <rs type="#char_build" ref="#level">level</rs> as <rs type="#class_desc" ref="#fighter">fighter</rs>s, it is most 
+                  probable that the character will be a thief or a multi-classed <rs type="#class_desc" ref="#fighter">fighter</rs>/thief. 
                   In the latter case the character is limited to the armor and weaponry of a 
                   thief whenever any such functions are to be performed during the course 
                   of an adventure. Furthermore, earned experience is always divided 
                   evenly between the two classes, even though the character may no longer 
-                  be able to gain additional <rs type="#char_build" ref="#level">level</rs>s as a <rs type="#class_desc" ref="#fig">fighter</rs>. </p>
+                  be able to gain additional <rs type="#char_build" ref="#level">level</rs>s as a <rs type="#class_desc" ref="#fighter">fighter</rs>. </p>
                <p part="N">All halfling characters have a high resistance to magic spells, so for every 
                   3% points of <rs type="#char_stats" ref="#con">constitution</rs> ability the character possesses, he or she gains a +1 on <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> versus wands, staves, rods, and spells. This converts to the following bonuses for <rs type="#char_stats" ref="#con">constitution</rs>: 4-6 = + 1,7-10 = +2, 11-13 = 
                   +3,14-17 = +4,and 18 = +5. </p>
@@ -2359,11 +2364,11 @@
                   <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph>.</p>
                <p part="N">As it is assumed that player characters which are of half-orc race are 
                   within the superior lo%, they have certain advantages. A half-orc 
-                  character can become a <rs type="#class_desc" ref="#cle">cleric</rs> (maximum of 4th <rs type="#char_build" ref="#level">level</rs>), a <rs type="#class_desc" ref="#fig">fighter</rs> 
+                  character can become a <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 4th <rs type="#char_build" ref="#level">level</rs>), a <rs type="#class_desc" ref="#fighter">fighter</rs> 
                   (maximum of 10th <rs type="#char_build" ref="#level">level</rs>), a thief (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), or an assassin. It 
                   is also possible for a half-orc character to operate in two classes at the 
-                  same time: <rs type="#class_desc" ref="#cle">cleric</rs>/<rs type="#class_desc" ref="#fig">fighter</rs>, <rs type="#class_desc" ref="#cle">cleric</rs>/thief, <rs type="#class_desc" ref="#cle">cleric</rs>/assassin, <rs type="#class_desc" ref="#fig">fighter</rs>/thief, or 
-                  <rs type="#class_desc" ref="#fig">fighter</rs>/assassin. When playing a multi-classed character, the half-orc 
+                  same time: <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#fighter">fighter</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/thief, <rs type="#class_desc" ref="#cleric">cleric</rs>/assassin, <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, or 
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/assassin. When playing a multi-classed character, the half-orc 
                   must abide by the restrictions of the least favorable class with regard only 
                   to armor. All earned experience is always divided equally between the 
                   player's two classes, even though the character might no longer be able to 

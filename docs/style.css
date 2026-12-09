@@ -58,16 +58,22 @@ header {
     align-items: center;
     justify-content: center;
     font-family: MontenegrinGothicOne-Regular, "Times New Roman";
-    padding-bottom: 1em;
     border-radius: 5px;
     border: 3px solid;
     border-image: linear-gradient(to top left, #FAE4AF, #E7E8AC) 1;
+    width: 100%;
 }
 
-navbar {
-    text-align: center;
-    align-items: center;
-    justify-content: center;
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5em;
+}tt
+
+nav a {
+    font-size: 36px;
+    padding-left: 0.5em;
+    padding-righT: 0.5em;
 }
 
 pre {
@@ -82,12 +88,16 @@ pre {
 
 .text-frame {
     background-color: #2E2733;
-    padding-top: 10px;
     padding: 10px;
     border-radius: 5px;
     box-shadow: 0 10px 20px #2E2733;
     opacity: 1;
     margin-bottom: 25px;
+    width: 100%;
+}
+
+figure {
+    width: 90%;
 }
 
 body {
@@ -100,6 +110,11 @@ body {
     font-family: Spectral, Calibri, "Times New Roman";
     font-size: 20px;
     color: #FFFFEB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
 }
 
 span.char_stats {
@@ -161,6 +176,11 @@ span.tt-frame {
     visibility: hidden;
     transition: opacity 0.15s ease, visibility 0.15s ease;
     font-weight: normal;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 0;
+    letter-spacing: 0;
+    line-height: 24px;
 }
 
 .tooltip-trigger.is-open span.tt-frame {
@@ -287,4 +307,11 @@ iframe {
 
 .styled-table tr.active-row {
     background-color: #371f35;
+}
+
+.navbar {
+    top: 0;
+    position: sticky;
+    z-index: 99;
+    width: 50%;
 }
