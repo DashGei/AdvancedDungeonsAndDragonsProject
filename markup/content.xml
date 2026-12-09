@@ -2420,6 +2420,129 @@
                   always applies to humans, and racial changes are noted for differences as 
                   applicable for non-human or part-human stocks. </p>
             </div>
+            
+            <div n="racetable">
+               <label>
+                  <emph rend="bold">Racial Preferences</emph>
+               </label>
+               
+               <p>BASIC ACCEPTABILITY OF RACIAL TYPE</p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Race </f>
+                        <f name="col"> Dwarves </f>
+                        <f name="col"> Elves </f>
+                        <f name="col"> Gnomes </f>
+                        <f name="col"> Half-Elves </f>
+                        <f name="col"> Halflings </f>
+                        <f name="col"> Half-Orcs </f>
+                        <f name="col"> Humans </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> DWARVEN </f>
+                        <f name="col"> P </f>
+                        <f name="col"> A </f>
+                        <f name="col"> G </f>
+                        <f name="col"> N </f>
+                        <f name="col"> G' </f>
+                        <f name="col"> H </f>
+                        <f name="col"> N </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> ELVEN </f>
+                        <f name="col"> A </f>
+                        <f name="col"> P </f>
+                        <f name="col"> T </f>
+                        <f name="col"> G </f>
+                        <f name="col"> T </f>
+                        <f name="col"> A </f>
+                        <f name="col"> N </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> GNOME </f>
+                        <f name="col"> G </f>
+                        <f name="col"> T </f>
+                        <f name="col"> P </f>
+                        <f name="col"> T </f>
+                        <f name="col"> G </f>
+                        <f name="col"> H </f>
+                        <f name="col"> N </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> HALF-ELVEN </f>
+                        <f name="col"> N </f>
+                        <f name="col"> P </f>
+                        <f name="col"> T </f>
+                        <f name="col"> P </f>
+                        <f name="col"> N </f>
+                        <f name="col"> A </f>
+                        <f name="col"> T </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> HALFLING </f>
+                        <f name="col"> G" </f>
+                        <f name="col"> G"' </f>
+                        <f name="col"> T </f>
+                        <f name="col"> P </f>
+                        <f name="col"> N </f>
+                        <f name="col"> A </f>
+                        <f name="col"> T </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> HALF-ORC </f>
+                        <f name="col"> H </f>
+                        <f name="col"> A </f>
+                        <f name="col"> H </f>
+                        <f name="col"> A </f>
+                        <f name="col"> N </f>
+                        <f name="col"> P </f>
+                        <f name="col"> T </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> HUMAN </f>
+                        <f name="col"> N </f>
+                        <f name="col"> N </f>
+                        <f name="col"> N </f>
+                        <f name="col"> T </f>
+                        <f name="col"> N </f>
+                        <f name="col"> N </f>
+                        <f name="col"> P </f>
+                     </fs>
+                  </f>
+               </fs>
+               
+               <p><emph rend="italics">' - Only with regard to Tallfellows and Stouts, other halflings are regarded with tolerance (T).</emph></p>
+               <p><emph rend="italics">" - Only Stouts regard dwarves as acceptable, other halflings tolerate them (T).</emph></p>
+               <p><emph rend="italics">"' - Only Tallfellows regard elves as good company, other halflings are tolerant (T).</emph></p>
+               
+               <p><emph rend="bold">Notes on the Racial Preferences Table:</emph></p>
+               <list type="unordered">
+                  <item> <emph rend="bold">P:</emph> P indicates that the race is generally <emph rend="italics">preferred</emph>, and dealings with 
+                     the members of the race will be reflected accordingly.  </item>
+                  <item> <emph rend="bold">G:</emph> G  means that considerable <emph rend="italics">goodwill</emph> exists towards the race.</item>
+                  <item> <emph rend="bold">T:</emph> T indicates that the race is viewed with <emph rend="italics">tolerance</emph> and generolly 
+                     acceptable, if not loved. </item>
+                  <item> <emph rend="bold">N:</emph> N shows that the race is thought of <emph rend="italics">neutrally</emph>, although some 
+                     suspicion will be evidenced. </item>
+                  <item> <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. </item>
+                  <item> <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics">hatred</emph> for the race in question.  </item>
+               </list>
+            </div>
          </div>
       </body>
    </text>
