@@ -58,10 +58,14 @@
                             Handbook</h1>
                         <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
                             110 at PSU Behrend</h2>
+                    </header>
+                </div>
+                <div class="text-frame navbar">
+                    <header>
                         <nav>
                             <a href="index.html">home</a> | 
                             <a href="classes.html">classes</a> |
-                            <a href="races.html">races</a> 
+                            <a href="races.html">races</a>
                         </nav>
                     </header>
                 </div>
@@ -74,6 +78,9 @@
     <!--nrg: accessing the glossary-->
     <xsl:variable name="glossary" as="document-node()"
         select="doc('../markup/glossary.xml')"/>
+    
+    <!-- ebb: Find the gloss item elements -->
+    <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
     
     <!--nrg: these templates are unique to index.html-->
     <!--nrg: turns the index div in content.xml into a readable HTML page-->
@@ -240,6 +247,9 @@
     <xsl:template match="label" mode="classes races">
         <h1>
             <xsl:apply-templates/>
+            <a href="content/players-handbook.pdf#page={$glossItems[@id eq current()/@id]}">
+                Handbook
+            </a>
         </h1>
         <a href="index.html#{parent::div/@n}">Back to TOC</a>
     </xsl:template>
@@ -319,9 +329,6 @@
             <xsl:apply-templates/>
         </li>
     </xsl:template>
-    
-    <!-- ebb: Find the gloss item elements -->
-    <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
     
     <xsl:template match="rs" mode="#all">
         <!--nrg: This is the HTML structure of a tooltip-->
