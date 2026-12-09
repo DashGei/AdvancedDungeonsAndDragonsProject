@@ -1346,7 +1346,7 @@
                   radius of 20 to 50 miles around the stronghold, making it free from all sorts of
                   hostile creatures. Whenever such a freehold is established and cleared, the
                   fighter will:</p>
-               <list type="numeric">
+               <list type="numeric" n="1">
                   <item> Automatically attract a body of men-at-arms led by an above-average
                      fighter. These men will serve as mercenaries so long as the fighter maintains
                      his or her freehold and pays the men-at-arms; and </item>
@@ -2273,7 +2273,7 @@
                   small size and their combat skill against these much bigger creatures.</p>
             </div>
             
-            <div n="halfelves">
+            <div n="half-elves">
                <label>
                   <emph rend="bold">Half-Elves</emph>
                </label>

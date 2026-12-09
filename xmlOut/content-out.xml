@@ -1334,7 +1334,7 @@
                   radius of 20 to 50 miles around the stronghold, making it free from all sorts of
                   hostile creatures. Whenever such a freehold is established and cleared, the
                   fighter will:</p>
-               <list type="numeric">
+               <list type="numeric" n="1">
                   <item> Automatically attract a body of men-at-arms led by an above-average
                      fighter. These men will serve as mercenaries so long as the fighter maintains
                      his or her freehold and pays the men-at-arms; and </item>
@@ -2030,6 +2030,271 @@
                </fs>
                <p part="N">325,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> above the12th</p>
                <p part="N">Rangers gain 2 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 10th.</p>
+            </div>
+         </div>
+         <div n="races" part="N" org="uniform" sample="complete">
+            <div n="dwarves" part="N" org="uniform" sample="complete">
+               <label>
+                  <emph rend="bold">Dwarves</emph>
+               </label>
+               <p part="N">The race of dwarves typically dwells in hilly or mountainous regions. For 
+                  details of the race in general the reader is referred to <emph rend="bold">ADVANCED 
+                     DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both 
+                  dwarves and their cousins the "mountain dwarves" can be considered.</p>
+               <p part="N">A character of the dwarven race can be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), 
+                  a thief, or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a dwarven character to opt to work simdltaneously in the <rs type="#class_desc" ref="#fig">fighter</rs> and thief 
+                  classes; in the latter event the dwarf will be limited to the armor permitted 
+                  a thief when performing any functions of that class. Experience will always 
+                  be divided between the two classes also, even though the dwarf may no 
+                  longer advance upwards in fighting ability <rs type="#char_build" ref="#level">level</rs>. (Complete information 
+                  regarding this subject is given hereunder in the section dealing with 
+                  <emph rend="bold">CHARACTER CLASSES.</emph>
+               </p>
+               <p part="N">Because of their very nature, dwarves are non-magical and do not ever 
+                  use magical spells. However, this nature gives them a bonus with regard to 
+                  their <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> (see <emph rend="bold">
+                     <rs type="#combat_desc" ref="#combat">COMBAT</rs>, <rs type="#combat_desc" ref="#saving_throws">Saving Throws</rs>)</emph> against attacks by 
+                  magic wands, staves, rods and spells. This bonus is + 1 for every 3% points 
+                  of <rs type="#char_stats" ref="#con">constitution</rs> ability. Thus, if o dwarf had a <rs type="#char_stats" ref="#con">constitution</rs> of 7 he or she 
+                  would gain a +2 on dice rolls made as <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>, at 14 <rs type="#char_stats" ref="#con">constitution</rs> 
+                  the bonus would be +4, and at 18 <rs type="#char_stats" ref="#con">constitution</rs> the bonus would be the 
+                  maximum normally possible, +5.</p>
+               <p part="N">Similarly, dwarves have exceptional <rs type="#char_stats" ref="#con">constitution</rs>al <rs type="#char_stats" ref="#str">strength</rs> with regard to 
+                  toxic substances, ingested or injected Therefore, a11 dwarven characters 
+                  make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> against poison in the same manner and with the same 
+                  bonuses as they do against magical attacks from wands, staves, rods, and 
+                  spells.</p>
+               <p part="N">All dwarves are able to speak the following languages (q...): 
+                  dwarven, 
+                  gnome, goblin, kobold, and orcish; in addition, dwarven characters are 
+                  able to speak the "common tongue" of all humankind. However, except 
+                  for their alignment language (see <emph rend="bold">ALIGNMENT</emph>), they are unable to learn 
+                  more than two additional languages regardless of their <rs type="#char_stats" ref="#int">intelligence</rs> 
+                  ability. </p>
+               <p part="N">Dwarves are able to see radiation in the infra-red spectrum, so they can 
+                  see up to 60' in the dark noting varying degrees of heat radiation. This 
+                  ability is known as "infravision".</p>
+               <p part="N">Dwarves are miners of great skill. They are able to detect the following 
+                  facts when within 10' or less of the particular phenomenon (except determination of approximate depth, which can be done at any distance):</p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect grade or slope in passage, upwards or downwards</f>
+                        <f name="col"> 75% probability (d4, score 1-3)</f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect new construction or passage/tunnel </f>
+                        <f name="col"> 75% probability  </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect sliding or shifting walls or rooms </f>
+                        <f name="col"> 66 2/3% probability (d6, score 1-4) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect traps involving pits, falling blocks and other stonework </f>
+                        <f name="col"> 50% probability (d4, score 1-2 or d6, score 1-3) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Determine approximote depth underground</f>
+                        <f name="col"> 50% probability </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p part="N">Note that the dwarven character must be actively seeking to determine the 
+                  phenomenon in question in order to be able to determine the answer; the 
+                  information does not simply spring to mind unbidden. </p>
+               <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs> (see <emph rend="bold">
+                     <rs type="#combat_desc" ref="#combat">COMBAT</rs>),</emph> dwarves add 1 to their dice rolls to hit 
+                  opponents who are half-orcs, goblins, hobgoblins, or orcs. When being 
+                  attacked by ogres, trolls, ogre magi, giants, and/or titans, dwarves subtract 
+                  4 from their opponents' "to hit" dice rolls because of the dwarves' small 
+                  size and <rs type="#combat_desc" ref="#combat">combat</rs> ability against these much bigger creatures.</p>
+               <p part="N">As has already been noted, dwarven characters get a bonus of 1 added to 
+                  their initial <rs type="#char_stats" ref="#con">constitution</rs> ability, and a penalty of 1 on their <rs type="#char_stats" ref="#cha">charisma</rs> score 
+                  due to racial characteristics. It is very important to note the actual <rs type="#char_stats" ref="#cha">charisma</rs> 
+                  score prior to racial adjustment, however, for dwarven characters do not 
+                  suffer <rs type="#char_stats" ref="#cha">charisma</rs> penalties, nor are they limited to a 16 <rs type="#char_stats" ref="#cha">charisma</rs> maximum 
+                  with regard to their own race. For example, let us suppose a player who 
+                  has rolled a <rs type="#char_stats" ref="#cha">charisma</rs> score of 18 decides to have a dwarven character, 
+                  thus reducing <rs type="#char_stats" ref="#cha">charisma</rs> score by 1 due to racial characteristics. However, 
+                  the highest score possible for a dwarf is 16 (see <emph rend="bold">CHARACTER ABILITIES, 
+                     <rs type="#char_stats" ref="#cha">CHARISMA</rs> TABLE)</emph>, so the character's <rs type="#char_stats" ref="#cha">charisma</rs> score is recorded as 16 
+                  (le), the parenthetical number being the actual score rolled. With regard 
+                  to non-dwarven henchmen, the character is limited to a maximum of 8, 
+                  but with regard to dwarves the character has a score of 18 <rs type="#char_stats" ref="#cha">charisma</rs>,'so up 
+                  to 15 henchmen would serve the character if the additional servitors'(0ver 
+                  and above 8) were themselves dwarves. </p>
+            </div>
+            <div n="elves" part="N" org="uniform" sample="complete">
+               <label>
+                  <emph rend="bold">Elves</emph>
+               </label>
+               <p part="N">There are many sorts of elves, and descriptions of the differing types are 
+                  found in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> 
+                  Elven player characters are always considered to be high elves, the most 
+                  common sort of elf. </p>
+               <p part="N">A character of elven stock can opt to be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), 
+                  o magic-user (maximum of 11th <rs type="#char_build" ref="#level">level</rs>), a thief, or on assassin (maximum 
+                  of 10th <rs type="#char_build" ref="#level">level</rs>). An elven character can also be multi-classed, i.e. a 
+                  <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user, a <rs type="#class_desc" ref="#fig">fighter</rs>/thief, a magic-user/thief or a <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user/thief. If the character is multi-clossed, the following 
+                  restrictions and strictures apply: Although able to operate freely with the 
+                  benefits of armor, weapons, and magical items available to the classes the 
+                  character is operating in, any thieving is restricted to the armor and 
+                  weaponry usable by the thief class. All earned experience is always 
+                  divided equally among the classes of the character, even though the 
+                  charocter is no longer able to gain <rs type="#char_build" ref="#level">level</rs>s in one or more of the classes. (More detailed information is given in the <emph rend="bold">CHARACTER CLASSES</emph> section 
+                  hereafter.) </p>
+               <p part="N">Elven characters have a 90% resistonce to sleep and charm spells (if these 
+                  spells are cost upon them a percentile dice roll of 91% or better is required 
+                  to allow the magic any chance of having an effect, and even then the 
+                  saving throw against spells is allowed versus the charm spell). </p>
+               <p part="N">When employing either a bow of any sort other than a crossbow, or a short or long sword, elven characters gain a bonus of +1 on their die rolls "to hit"</p>
+               <p part="N">All elven characters are able to speak the following languoges in addition 
+                  to that of their chosen alignment: elvish, gnome, holfling, goblin, 
+                  hobgoblin, orcish, gnoll, and the "common tongue" of mankind. Elven characters of above 15 <rs type="#char_stats" ref="#int">intelligence</rs> are able to learn one additional 
+                  language for every point of <rs type="#char_stats" ref="#int">intelligence</rs> over 15, i.e. a character with an 18 
+                  <rs type="#char_stats" ref="#int">intelligence</rs> score could learn three additional languages (q.v.).</p>
+               <p part="N">Elves have the ability to see into the infro-red spectrum, so they are able to 
+                  see up to 60' in darkness, noting varying degrees of heat radiation. </p>
+               <p part="N">Secret or concealed doors are difficult to hide from elves. Merely passing 
+                  within 10' of the latter makes an elven character 16 213% (1 in 6) likely to 
+                  notice it. If actively searching for such doors, elven characters are 33 1/3% 
+                  (2 in 6) likely to find o secret door and 50% likely (3 in 6) to discover a 
+                  concealed portal. </p>
+               <p part="N">As has been shown previously, elven choracters add a bonus of + 1 to their 
+                  initial <rs type="#char_stats" ref="#dex">dexterity</rs> score. Likewise, os elves are not as sturdy as humans, they 
+                  deduct 1 from their initial <rs type="#char_stats" ref="#con">constitution</rs> score. </p>
+               <p part="N">If alone and not in metal armor (or if well in advance- 90' or more - of 
+                  a party which does not consist entirely of elves and/or halflings) an elven 
+                  character moves so silently that he or she will surprise (q.v.) monsters 66 
+                  213% (d6, 1 through 4) of the time unless some portal must be opened in 
+                  order to confront the monster. In the latter case the chance for surprise 
+                  drops to 33 113% (d6, 1-2).</p>
+            </div>
+            <div n="gnomes" part="N" org="uniform" sample="complete">
+               <label>
+                  <emph rend="bold">Gnomes</emph>
+               </label>
+               <p part="N">A gnome's preferred habitation is an area of rolling, rocky hills, well- 
+                  wooded and uninhabited by humans. Details of the race are found in 
+                  <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph>
+               </p>
+               <p part="N">A character of the gnome race can select to be a <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 6th 
+                  <rs type="#char_build" ref="#level">level</rs>), an illusionist (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), a thief, or an assassin 
+                  (maximum of 8th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a gnome character to be two 
+                  classes at the some time (a <rs type="#class_desc" ref="#fig">fighter</rs>/illusionist, o <rs type="#class_desc" ref="#fig">fighter</rs>/thief, or an 
+                  illusionist/thief, for example). In the latter case, the character is restricted 
+                  to the wearing of leather armor, regardless of which class combination he 
+                  or she has chosen, unless only fighting is performed by the character. As 
+                  with ony such multi-class character, gnomes with two charocter classes 
+                  must always divide earned experience equally between <rs type="#char_build" ref="#level">level</rs>s, even 
+                  though it might no longer be possible to advance upwards in <rs type="#char_build" ref="#level">level</rs> in one 
+                  of the classes. (See <emph rend="bold">CHARACTER CLASSES</emph> for more information regarding 
+                  this subject </p>
+               <p part="N">Similar to their cousins, the dwarves, gnomes are highly magic resistant. A 
+                  gnome player character gains a bonus of +1 for every 3% points of 
+                  <rs type="#char_stats" ref="#con">constitution</rs> ability score, just as dwarven Characters do. A <rs type="#char_stats" ref="#con">constitution</rs> of 4 
+                  gains a +1, 7 gains a +2, 11 gains a +3, 14 gains a $4. and 18 gains a 
+                  +5 bonus to <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> versus magic wands, stoves, rods, and spells.</p>
+               <p part="N">Gnome characters are able to speak the following languages in addition 
+                  to their alignment language (q.v.) and the "common tongue" of 
+                  humanity: dwarvish, gnome, halfling, goblin, kobold, and they can also 
+                  communicate with any burrowing mammal (such as moles, bodgers, 
+                  ground squirrels, etc.). Gnomes are unable to learn more than two 
+                  languages in addition to those noted above, regardless of how high their 
+                  <rs type="#char_stats" ref="#int">intelligence</rs> score is. </p>
+               <p part="N">Gnomes have infravision, the ability to see into the infra-red spectrum, so 
+                  a gnome character is able to see up io 60' in the dark, noting varying heat 
+                  radiation.</p>
+               <p part="N">Being miners of exceptional merit, gnomes are able to detect the 
+                  following facts when within 10' of the area to be examined, or at any time 
+                  with respect to determination of their approximate depth underground:</p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect grade or slope in passage, upwards or downwards</f>
+                        <f name="col"> 80% probability (d10, score 1-8)</f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Detect unsafe walls, ceilings, or floors </f>
+                        <f name="col"> 70% probability (d10, score 1-7)   </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Determine approximate depth underground </f>
+                        <f name="col"> 60% probability (d 10, score 1-6)  </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Determine direction of travel underground </f>
+                        <f name="col"> 50% probobility (dANY, score any half) </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p part="N">it is important to note that the gnome must be actively seeking to determine the matter in question. The phenomenon does not otherwise 
+                  become apparent to the character, for he or she must concentrate on the 
+                  subiect to get some form of answer.</p>
+               <p part="N">In melee <rs type="#combat_desc" ref="#combat">combat</rs>, gnome characters add 1 to their dice rolls to hit 
+                  opponents who are kobolds or goblins. When being attacked by gnolls, 
+                  bugbears, ogres, trolls, ogre magi, giants, and/or titans, gnome characters 
+                  subtract 4 from their opponents' "to hit" dice rolls because of the gnomes' 
+                  small size and their <rs type="#combat_desc" ref="#combat">combat</rs> skill against these much bigger creatures.</p>
+            </div>
+            <div n="half-elves" part="N" org="uniform" sample="complete">
+               <label>
+                  <emph rend="bold">Half-Elves</emph>
+               </label>
+               <p part="N">Half-elves do not form a race unto themselves, but rather they can be 
+                  found amongst both elvenkind and men. For details of the typical half-elf 
+                  see <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the 
+                  heading Elf. </p>
+               <p part="N">A character of half-elven race can play as a <rs type="#class_desc" ref="#cle">cleric</rs> (maximum of 5th <rs type="#char_build" ref="#level">level</rs>), 
+                  <rs type="#class_desc" ref="#dru">druid</rs>, <rs type="#class_desc" ref="#fig">fighter</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#ran">ranger</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), 
+                  magic-user (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), thief, or assassin (maximum of 11th 
+                  <rs type="#char_build" ref="#level">level</rs>). A character of half-elven race can also opt to become a multi- 
+                  classed individual, i.e. <rs type="#class_desc" ref="#cle">cleric</rs>l<rs type="#class_desc" ref="#fig">fighter</rs>, <rs type="#class_desc" ref="#cle">cleric</rs>/<rs type="#class_desc" ref="#ran">ranger</rs>, <rs type="#class_desc" ref="#cle">cleric</rs>/magic-user, 
+                  <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user, fighte/thief, magic-user/thief, <rs type="#class_desc" ref="#cle">cleric</rs>/<rs type="#class_desc" ref="#fig">fighter</rs>/magic- 
+                  user, or a <rs type="#class_desc" ref="#fig">fighter</rs>/magic-user/thief. Half-elven characters who choose the 
+                  <rs type="#class_desc" ref="#cle">cleric</rs> as one of their multi-classes aren't limited by that class' proscriptions 
+                  upon weapons usable, but they are quite restricted in <rs type="#char_build" ref="#level">level</rs>. Half-elven 
+                  characters who choose the thief class as one of their multi-roles are limited 
+                  to the weaponry and armor of that class when operating as a thief. All 
+                  earned experience is always divided evenly between the classes of the 
+                  multi-classed character, even though the character is no longer able to 
+                  gain <rs type="#char_build" ref="#level">level</rs>s in one or more of the classes. (See <emph rend="bold">CHARACTER CLASSES</emph>, and 
+                  consult the various classes for more detailed information pertaining to 
+                  half-elven characters operating within the stated classes.) </p>
+               <p part="N">Half-elven characters have a 30% resistance to sleep and charm spells (if 
+                  the spells are cast upon them, a percentile dice roll of 31% or better is 
+                  required to allow the magic any chance of having an effect, and even then 
+                  the saving throw against spells is allowed versus the charm spell).</p>
+               <p part="N">All half-elven characters are able to speak the "common tongue" of men, 
+                  their alignment language (q.v.), and the following: elvish, gnome, 
+                  halfling, goblin, hobgoblin, orcish, and gnoll. Half-elven characters of 
+                  above 16 <rs type="#char_stats" ref="#int">intelligence</rs> are able to learn one additional language for every 
+                  point of <rs type="#char_stats" ref="#int">intelligence</rs> above 16, so that a 17 <rs type="#char_stats" ref="#int">intelligence</rs> indicates the 
+                  character can learn one additional language, and an 18 <rs type="#char_stats" ref="#int">intelligence</rs> 
+                  indicates two languages can be learned in addition to those listed above.</p>
+               <p part="N">Half-elves have the ability to see into the infra-red spectrum, so they are 
+                  able to see up to 60' in darkness, noting varying degrees of heat radiation.</p>
+               <p part="N">Secret or concealed doors are difficult to hide from half-elves, just as they 
+                  are noticeable by elves. Merely passing within 10' of a concealed door 
+                  gives the half-elven character a 1 in 6 chance (16 213%) chance of spotting 
+                  it. If the character is actively seeking to discover such doors, he or she has 
+                  a 2 in 6 chance (33 1/3%) of spotting a secret door and o 3 in 6 chance 
+                  (So%) of locating a concealed door.</p>
             </div>
          </div>
       </body>
