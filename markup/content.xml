@@ -38,38 +38,90 @@
          <div n="index">
             <div n="intro" resp="#nrg">
                <label>About The Project</label>
-               <p>All of the pages on this site are contained within one TEI-compliant XML file, 'content.xml', with the tool-tips being referenced from another TEI file, 'glossary.xml'. The transformation from PDF -> TEI -> HTML is as follows:</p>
+               <p>All of the pages on this site are contained within one TEI-compliant XML file,
+                  'content.xml', with the tool-tips being referenced from another TEI file,
+                  'glossary.xml'. The transformation from PDF -> TEI -> HTML is as follows:</p>
                <list type="unordered">
-                  <item>Handcode a simple, human-readable <emph rend="bold">XML</emph> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</item>
-                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching the tooltip in our glossary. This also allows us to easily scan for the number of tooltips in a section and record it in the Table of Contents without sacrificing readability on our hand-coded document.</item>
-                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages such as this one.</item>
+                  <item>Handcode a simple, human-readable <emph rend="bold">XML</emph> file
+                     transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for
+                     tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
+                     titles</item>
+                  <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial
+                        <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each
+                     tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
+                     This also allows us to easily scan for the number of tooltips in a section and
+                     record it in the Table of Contents without sacrificing readability on our
+                     hand-coded document.</item>
+                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph
+                        rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph
+                        rend="bold">XML</emph> into fully functional pages such as this one.</item>
                </list>
                <figure type="graphic">
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
             <div n="coders" resp="#nrg">
-               <label>About The Encoders</label>
                <figure type="graphic">
                   <graphic url="content/encoders.png"/>
                </figure>
+               <label>About The Encoders</label>
                <p><emph rend="bold">Dash Geiser</emph></p>
                <p><emph rend="bold">Rayne Robertson</emph></p>
                <p><emph rend="bold">Nick Grundman</emph></p>
+               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.</p>
+            </div>
+            <div n="history" resp="#nrg">
+               <label>About AD&amp;D</label>
+               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
+                  unresolved the game used to be versus now. Dash should write this
+                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
+                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               <figure type="graphic">
+                  <graphic url="content/essay.png"/>
+               </figure>
+            </div>
+            <div n="analysis" resp="#nrg">
+               <figure type="graphic">
+                  <graphic url="content/analysis.png"/>
+               </figure>
+               <label>Analysis of the Text</label>
+               <p>Using XSLT, we were able to count the number of tooltips in each section of both
+                  races and classes and organize them in the Table of Contents below. Some
+                  interesting things we found in doing this was how the count blah blah blah Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.</p>
             </div>
             <div n="toc" resp="#nrg">
                <label>Table of Contents</label>
-               <p>
-                  This label is created through an XSLT transformation that finds every section in 'content.xml', counts how many of each unique tooltip there are, and creates this table here. Clicking on a title will send you to the full, marked-up description of the listed class or race.
-               </p>
-               <figure type="toc"/> <!--nrg: location of the table of contents-->
+               <p> This label is created through an XSLT transformation that finds every section in
+                  'content.xml', counts how many of each unique tooltip there are, and creates this
+                  table here. Clicking on a title will send you to the full, marked-up description
+                  of the listed class or race. </p>
+               <figure type="toc"/>
+               <!--nrg: location of the table of contents-->
             </div>
             <div n="handbook" resp="#nrg">
                <label>AD&amp;D 1e Player's Handbook</label>
-               <p>
-                  Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's handbook for you to read through and experience the challenges we underwent marking up, analyzing, and HTMLifying this document. It is also accessible directly <ref source="content/players-handbook.pdf">here</ref>, or by clicking on any tooltip if you want a fullscreen version.
-               </p>
-               <figure type="handbook"/> <!--nrg: location of the player's handbook-->
+               <p> Here, we have provided the whole PDF of the original, scanned first edition
+                  AD&amp;D player's handbook for you to read through and experience the challenges
+                  we underwent marking up, analyzing, and HTMLifying this document. It is also
+                  accessible directly <ref source="content/players-handbook.pdf">here</ref>, or by
+                  clicking on any tooltip if you want a fullscreen version. </p>
+               <figure type="handbook"/>
+               <!--nrg: location of the player's handbook-->
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="classes" in the htmlifier-->
@@ -319,7 +371,8 @@
                   cleric has the ability to wear armor, carry effective weaponry, and engage in
                   hand-to-hand (melee) combat with a reasonable chance of success. Another important
                   attribute of the cleric is the ability to turn away (or actually command into
-                  service) the <emph rend="italic">undead</emph> and less powerful <emph rend="italic">demons</emph> and <emph rend="italic">devils</emph>.</p>
+                  service) the <emph rend="italic">undead</emph> and less powerful <emph
+                     rend="italic">demons</emph> and <emph rend="italic">devils</emph>.</p>
 
                <p>The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
@@ -335,8 +388,8 @@
 
                <p>Clerics have nearly as good a prospect of success in melee combat as fighters (the
                   best in such situations). They move upwards in combat ability in steps consisting
-                  of three ability levels. Similarly, they make <emph rend="italic">saving throws</emph> (q.v.) against
-                  magical and poison attacks in like steps.</p>
+                  of three ability levels. Similarly, they make <emph rend="italic">saving
+                     throws</emph> (q.v.) against magical and poison attacks in like steps.</p>
 
                <p>Clerics can employ a fair number of magic items including most potions; clerical
                   and "protection" scrolls; most rings; some wands, rods, and staves; many other
@@ -349,8 +402,8 @@
                   not less than 2,000 square feet in floor area and serve without pay so long as the
                   cleric does not change deities and/or alignment. These followers number between 20
                   and 200 (2d10, totaled, and multiplied by 10). In addition, there will be
-                  followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee will relay the types and
-                  numbers at the appropriate time.</p>
+                  followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee
+                  will relay the types and numbers at the appropriate time.</p>
 
                <p>Upon reaching 9th level (High Priest or High Priestess), the cleric has the option
                   of constructing a religious stronghold. This fortified place must contain a large
@@ -903,28 +956,28 @@
 
                   <item> Identification of pure water </item>
 
-                  <item> Power to pass through overgrown areas (undergrowth of tangled thorns,
-                     briar patches, etc.) without leaving a discernible trail and at normal movement
-                     rate (q.v.) </item>
+                  <item> Power to pass through overgrown areas (undergrowth of tangled thorns, briar
+                     patches, etc.) without leaving a discernible trail and at normal movement rate
+                     (q.v.) </item>
                </list>
 
                <p>At 7th level (Initiate of the 5th Circle), the following additional powers are
                   gained:</p>
 
                <list type="numeric" n="1">
-                  <item> Immunity from charm spells cast by any creature basically associated
-                     with the woodlands, i.e. dryads, nixies, sylphs, etc. </item>
-                  <item> Ability to change form up to three times per day, actually becoming, in
-                     all respects save the mind, a reptile, bird or mammal. </item>
+                  <item> Immunity from charm spells cast by any creature basically associated with
+                     the woodlands, i.e. dryads, nixies, sylphs, etc. </item>
+                  <item> Ability to change form up to three times per day, actually becoming, in all
+                     respects save the mind, a reptile, bird or mammal. </item>
                   <item>
                      <list type="alpha" n="1">
                         <item> Each type of creature form can be assumed but once per day. </item>
-                        <item> The size of creature form assumed can vary from as small as a bullfrog,
-                           bluejay or bat to as large as a large snake, an eagle, or a black bear (about
-                           double the weight of the druid). </item>
-                        <item> Each assumption of a new form removes from 10% to 60% (d6, multiply by
-                           10) of the hit points of damage, if any, the druid has sustained prior to
-                           changing form. </item>
+                        <item> The size of creature form assumed can vary from as small as a
+                           bullfrog, bluejay or bat to as large as a large snake, an eagle, or a
+                           black bear (about double the weight of the druid). </item>
+                        <item> Each assumption of a new form removes from 10% to 60% (d6, multiply
+                           by 10) of the hit points of damage, if any, the druid has sustained prior
+                           to changing form. </item>
                      </list>
                   </item>
                </list>
@@ -965,12 +1018,11 @@
                   are gained only:</p>
 
                <list type="numeric" n="1">
-                  <item> If there are currently fewer than nine other characters of Druid level,
-                     or </item>
-                  <item> The player character bests one of the nine Druid level characters in
-                     spell or hand-to-hand combat. If the combat is not mortal, the losing combatant
-                     drops the exact number of experience points necessary to place him or her in
-                     the beginning of the next lower level. </item>
+                  <item> If there are currently fewer than nine other characters of Druid level, or </item>
+                  <item> The player character bests one of the nine Druid level characters in spell
+                     or hand-to-hand combat. If the combat is not mortal, the losing combatant drops
+                     the exact number of experience points necessary to place him or her in the
+                     beginning of the next lower level. </item>
                </list>
 
                <p>If the player character succeeds, he or she becomes a Druid, with full powers, and
@@ -1350,8 +1402,8 @@
                   <item> Automatically attract a body of men-at-arms led by an above-average
                      fighter. These men will serve as mercenaries so long as the fighter maintains
                      his or her freehold and pays the men-at-arms; and </item>
-                  <item> Collect a monthly revenue of 7 silver pieces for each and every
-                     inhabitant of the freehold due to trade, tariffs, and taxes. </item>
+                  <item> Collect a monthly revenue of 7 silver pieces for each and every inhabitant
+                     of the freehold due to trade, tariffs, and taxes. </item>
                </list>
 
                <p>
@@ -1454,7 +1506,7 @@
                         <f name="col">Lord (11th level)</f>
                      </fs>
                   </f>
-                  
+
                </fs>
                <p>250,000 experience points per level for each additional level beyond the 11th. </p>
 
@@ -1487,8 +1539,8 @@
                <p>The benefits of a paladin are:</p>
 
                <list type="numeric" n="1">
-                  <item> Detect evil at up to 60' distance, as often as desired, but only when
-                     the paladin is concentrating on determining the presence of evil and seeking to
+                  <item> Detect evil at up to 60' distance, as often as desired, but only when the
+                     paladin is concentrating on determining the presence of evil and seeking to
                      detect it in the right general direction. </item>
                   <item> Make all <emph rend="italic">saving throws</emph> (q.v.) at +2 on the dice. </item>
                   <item> Immunity to all forms of disease </item>
@@ -1496,42 +1548,41 @@
                      person, to cure wounds; this heals 2 hit points of damage per level of
                      experience the paladin has attained, but laying on hands can be performed but
                      once per day. </item>
-                  <item> The ability to cure disease of any sort; this can be done once per week
-                     for each five levels of experience the paladin has attained, i.e. at levels 1
+                  <item> The ability to cure disease of any sort; this can be done once per week for
+                     each five levels of experience the paladin has attained, i.e. at levels 1
                      through 5 one disease per week, at levels 6 through 10 two diseases, at levels
                      11 through 15 three diseases, ect. </item>
-                  <item> The continuing emanation of a protection from evil (see <emph
-                        rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the paladin.
-                  </item>
+                  <item> The continuing emanation of a protection from evil (see <emph rend="bold"
+                        >CHARACTER SPELLS</emph>) in a 1" radius round the paladin. </item>
                </list>
 
                <p>Furthermore:</p>
 
-               <list type="numeric" n="7" >
-                  <item> At 3rd level, the paladin gains the power to affect undead and devils
-                     and demons as if he or she were a 1st level cleric, and this power goes
-                     upwards with each level of experience the paladin gains; so at 4th level the
-                     effect is that of a 2nd level cleric, at 5th it is that of a 3rd level cleric,
-                     etc. (See The Cleric above.) </item>
+               <list type="numeric" n="7">
+                  <item> At 3rd level, the paladin gains the power to affect undead and devils and
+                     demons as if he or she were a 1st level cleric, and this power goes upwards
+                     with each level of experience the paladin gains; so at 4th level the effect is
+                     that of a 2nd level cleric, at 5th it is that of a 3rd level cleric, etc. (See
+                     The Cleric above.) </item>
                   <item> At 4th level — or at any time thereafter — the paladin may call for his
                      warhorse; this creature is an intelligent heavy warhorse, with 5 +5 hit dice
                      (5d8 plus 5 hit points), AC 5, and the speed of a medium warhorse (18"); it
                      will magically appear, but only one such animal is available every ten years,
                      so that if the first is lost the paladin must wait until the end of the period
                      for another. </item>
-                  <item> If a paladin has a "Holy Sword" (a special Magic Sword which your
-                     referee is aware of and will explain to you if the need arises), he or she
-                     projects a circle of power 1" in diameter when the Holy Sword is unsheathed and
-                     held; and this power dispels magic (see <emph rend="bold">CHARACTER
-                        SPELLS</emph>, dispel magic) at the level of magic use equal to the
-                     experience level of the paladin. </item>
-                  <item> At 9th level (through 20th level) of experience, paladins gain the
-                     ability to employ cleric spells (q.v.). They may never use scrolls of spells,
-                     however, except those normally usable by fighters. </item>
+                  <item> If a paladin has a "Holy Sword" (a special Magic Sword which your referee
+                     is aware of and will explain to you if the need arises), he or she projects a
+                     circle of power 1" in diameter when the Holy Sword is unsheathed and held; and
+                     this power dispels magic (see <emph rend="bold">CHARACTER SPELLS</emph>, dispel
+                     magic) at the level of magic use equal to the experience level of the paladin. </item>
+                  <item> At 9th level (through 20th level) of experience, paladins gain the ability
+                     to employ cleric spells (q.v.). They may never use scrolls of spells, however,
+                     except those normally usable by fighters. </item>
                </list>
                <p>The following strictures apply to paladins:</p>
                <list type="numeric" n="1">
-                  <item> They may never retain more than ten magic items; these may never exceed: </item>
+                  <item> They may never retain more than ten magic items; these may never exceed:
+                  </item>
                </list>
                <list type="unordered">
                   <item> armor, 1 (suit) </item>
@@ -1539,24 +1590,23 @@
                   <item> weapons*, 4 </item>
                   <item> any other magic items, 4 </item>
                </list>
-               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic bows and magic
-                  arrows are considered as but 1 weapon</emph></p>
-               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic bows and magic
-                  arrows are considered as but 1 weapon</emph></p>
+               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic
+                     bows and magic arrows are considered as but 1 weapon</emph></p>
+               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic
+                     bows and magic arrows are considered as but 1 weapon</emph></p>
                <list type="numeric" n="2">
-                  <item> They will never retain wealth, keeping only sufficient treasures to
-                     support themselves in a modest manner, pay henchmen, men-at-arms, and
-                     servitors, and to construct or maintain a small castle. (Your DM will give
-                     details of this as necessary.) Excess is given away, as is the tithe (see 3.
-                     below). </item>
-                  <item> An immediate tithe (10%) of all income - be it treasure, wages, or
-                     whatever - must be given to whatever charitable religious institution (not a
-                     clerical player character) of lawful good alignment the paladin selects.</item>
-                  <item> Paladins will have henchmen of lawful good alignment and none other;
-                     they will associate only with characters and creatures of good alignment;
-                     paladins can join a company of adventurers which contains non-evil neutrals
-                     only on a single expedition basis, and only if some end which will further the
-                     cause of lawful good is purposed. </item>
+                  <item> They will never retain wealth, keeping only sufficient treasures to support
+                     themselves in a modest manner, pay henchmen, men-at-arms, and servitors, and to
+                     construct or maintain a small castle. (Your DM will give details of this as
+                     necessary.) Excess is given away, as is the tithe (see 3. below). </item>
+                  <item> An immediate tithe (10%) of all income - be it treasure, wages, or whatever
+                     - must be given to whatever charitable religious institution (not a clerical
+                     player character) of lawful good alignment the paladin selects.</item>
+                  <item> Paladins will have henchmen of lawful good alignment and none other; they
+                     will associate only with characters and creatures of good alignment; paladins
+                     can join a company of adventurers which contains non-evil neutrals only on a
+                     single expedition basis, and only if some end which will further the cause of
+                     lawful good is purposed. </item>
                   <item> If possible, paladins will take service or form an alliance with lawful
                      good characters, whether players or not, who are clerics or fighters (of noble
                      status). </item>
@@ -1794,13 +1844,13 @@
             </div>
             <div n="ranger">
                <label><emph rend="bold">The Ranger</emph></label>
-               <p>Rangers are a sub-class of fighter who are adept at woodcraft, tracking,
-                  scouting, and infiltration and spying. All rangers must be of good alignment
-                  (q.v.), although they can be lawful, chaotic, or neutral otherwise. A ranger must
-                  have strength of not less than 13, intelligence of not less than 13, wisdom of not
-                  less than 14, and a 14 or greater constitution. If the ranger has ability scores
-                  of greater than 15 in strength, intelligence and wisdom, he or she gains the
-                  benefit of adding 10% to experience points awarded by the referee.</p>
+               <p>Rangers are a sub-class of fighter who are adept at woodcraft, tracking, scouting,
+                  and infiltration and spying. All rangers must be of good alignment (q.v.),
+                  although they can be lawful, chaotic, or neutral otherwise. A ranger must have
+                  strength of not less than 13, intelligence of not less than 13, wisdom of not less
+                  than 14, and a 14 or greater constitution. If the ranger has ability scores of
+                  greater than 15 in strength, intelligence and wisdom, he or she gains the benefit
+                  of adding 10% to experience points awarded by the referee.</p>
                <p>Unlike other fighter-types, rangers have eight-sided hit dice (d8) but at first
                   level they get two, rather than but one, hit dice. It should also be noted that
                   rangers get 11 hit dice rather than the 9 of other fighter-types. In addition to
@@ -1812,20 +1862,21 @@
                      hereafter, rangers add 1 hit point for each level of experience they have
                      attained to the points of damage scored when they hit in melee combat. Giant
                      class creatures are: bugbears, ettins, giants, gnolls, goblins, hobgoblins,
-                     kobolds, ogres, ogre magi, orcs, and trolls. Example: a 5th level ranger hits
-                     a bugbear in melee combat, and the damage done to the opponent will be
-                     according to the ranger's weapon type, modified by strength, and +5 (for his
-                     or her experience level) because the opponent is a bugbear — a "giant class"
+                     kobolds, ogres, ogre magi, orcs, and trolls. Example: a 5th level ranger hits a
+                     bugbear in melee combat, and the damage done to the opponent will be according
+                     to the ranger's weapon type, modified by strength, and +5 (for his or her
+                     experience level) because the opponent is a bugbear — a "giant class"
                      humanoid.</item>
-                  <item>Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through
-                     3) and are themselves surprised only 16⅔% of time (d6, score 1).</item>
+                  <item>Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through 3)
+                     and are themselves surprised only 16⅔% of time (d6, score 1).</item>
                   <item>Tracking is possible both outdoors and underground in dungeons and like
                      settings:</item>
                   <item>
                      <list type="alpha" n="1">
                         <item>Underground the ranger must have observed the creature to be tracked
-                           within 3 turns (30 minutes) of the commencement of tracking, and the ranger
-                           must begin tracking at a place where the creature was observed:</item>
+                           within 3 turns (30 minutes) of the commencement of tracking, and the
+                           ranger must begin tracking at a place where the creature was
+                           observed:</item>
                      </list>
                   </item>
                </list>
@@ -1901,14 +1952,13 @@
                   </f>
                </fs>
                <list type="4" n="4">
-                  <item> At 8th level, rangers gain limited druidic spell ability, and
-                     additional spells are added through 17th level. </item>
-                  <item> At 9th level rangers gain limited magic-user spell ability, as with
-                     druidic spell ability. Rangers cannot read druid or magic-user spells from
-                     magic scrolls in any event. </item>
-                  <item> At 10th level (Ranger Lord), rangers are able to employ all
-                     non-written magic items which pertain to clairaudience, clairvoyance, ESP, and
-                     telepathy. </item>
+                  <item> At 8th level, rangers gain limited druidic spell ability, and additional
+                     spells are added through 17th level. </item>
+                  <item> At 9th level rangers gain limited magic-user spell ability, as with druidic
+                     spell ability. Rangers cannot read druid or magic-user spells from magic
+                     scrolls in any event. </item>
+                  <item> At 10th level (Ranger Lord), rangers are able to employ all non-written
+                     magic items which pertain to clairaudience, clairvoyance, ESP, and telepathy. </item>
                   <item> Also at 10th level, each ranger attracts a body of 2-24 followers. Note
                      that these henchmen once lost, can never be replaced, although mercenaries can
                      be hired, of course. These followers are determined by the DM who then informs
@@ -1920,14 +1970,13 @@
                      benefits, and the character becomes a fighter, with eight-sided hit dice, ever
                      after, and can never regain ranger status.</item>
 
-                  <item> Rangers may not hire men-at-arms, servants, aides, or henchmen until
-                     they attain 8th or higher level. </item>
-                  <item> No more than three rangers may ever operate together at any
-                     time.</item>
-                  <item> Rangers may own only those goods and treasure which they can carry on
-                     their person and/or place upon their mount; all excess must be donated to a
-                     worthy communal or institutional cause (but never to another player character).
-                     (cf. Paladin above.)</item>
+                  <item> Rangers may not hire men-at-arms, servants, aides, or henchmen until they
+                     attain 8th or higher level. </item>
+                  <item> No more than three rangers may ever operate together at any time.</item>
+                  <item> Rangers may own only those goods and treasure which they can carry on their
+                     person and/or place upon their mount; all excess must be donated to a worthy
+                     communal or institutional cause (but never to another player character). (cf.
+                     Paladin above.)</item>
                </list>
                <p>Although rangers do not attract a body of mercenaries to serve them when, and if,
                   rangers construct strongholds, they conform to the fighter class in other
@@ -2043,7 +2092,7 @@
                </fs>
                <p>325,000 experience points per level for each additional level above the12th</p>
                <p>Rangers gain 2 h.p. per level after the 10th.</p>
-               
+
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
@@ -2052,45 +2101,43 @@
                <label>
                   <emph rend="bold">Dwarves</emph>
                </label>
-               
-               <p>The race of dwarves typically dwells in hilly or mountainous regions. For 
-                  details of the race in general the reader is referred to <emph rend="bold">ADVANCED 
-                     DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both 
-                  dwarves and their cousins the "mountain dwarves" can be considered.</p>
-               <p>A character of the dwarven race can be a fighter (maximum of 9th level), 
-                  a thief, or an assassin (maximum of 9th level). It is also possible for a dwarven character to opt to work simdltaneously in the fighter and thief 
-                  classes; in the latter event the dwarf will be limited to the armor permitted 
-                  a thief when performing any functions of that class. Experience will always 
-                  be divided between the two classes also, even though the dwarf may no 
-                  longer advance upwards in fighting ability level. (Complete information 
-                  regarding this subject is given hereunder in the section dealing with 
-                  <emph rend="bold">CHARACTER CLASSES.</emph></p>
-               <p>Because of their very nature, dwarves are non-magical and do not ever 
-                  use magical spells. However, this nature gives them a bonus with regard to 
-                  their saving throws (see <emph rend="bold">COMBAT, Saving Throws)</emph> against attacks by 
-                  magic wands, staves, rods and spells. This bonus is + 1 for every 3% points 
-                  of constitution ability. Thus, if o dwarf had a constitution of 7 he or she 
-                  would gain a +2 on dice rolls made as saving throws, at 14 constitution 
-                  the bonus would be +4, and at 18 constitution the bonus would be the 
-                  maximum normally possible, +5.</p>
-               <p>Similarly, dwarves have exceptional constitutional strength with regard to 
-                  toxic substances, ingested or injected Therefore, a11 dwarven characters 
-                  make saving throws against poison in the same manner and with the same 
-                  bonuses as they do against magical attacks from wands, staves, rods, and 
-                  spells.</p>
-               <p>All dwarves are able to speak the following languages (q...): 
-                  dwarven, 
-                  gnome, goblin, kobold, and orcish; in addition, dwarven characters are 
-                  able to speak the "common tongue" of all humankind. However, except 
-                  for their alignment language (see <emph rend="bold">ALIGNMENT</emph>), they are unable to learn 
-                  more than two additional languages regardless of their intelligence 
-                  ability. </p>
-               <p>Dwarves are able to see radiation in the infra-red spectrum, so they can 
-                  see up to 60' in the dark noting varying degrees of heat radiation. This 
-                  ability is known as "infravision".</p>
-               <p>Dwarves are miners of great skill. They are able to detect the following 
-                  facts when within 10' or less of the particular phenomenon (except determination of approximate depth, which can be done at any distance):</p>
-               
+
+               <p>The race of dwarves typically dwells in hilly or mountainous regions. For details
+                  of the race in general the reader is referred to <emph rend="bold">ADVANCED
+                     DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
+                  and their cousins the "mountain dwarves" can be considered.</p>
+               <p>A character of the dwarven race can be a fighter (maximum of 9th level), a thief,
+                  or an assassin (maximum of 9th level). It is also possible for a dwarven character
+                  to opt to work simdltaneously in the fighter and thief classes; in the latter
+                  event the dwarf will be limited to the armor permitted a thief when performing any
+                  functions of that class. Experience will always be divided between the two classes
+                  also, even though the dwarf may no longer advance upwards in fighting ability
+                  level. (Complete information regarding this subject is given hereunder in the
+                  section dealing with <emph rend="bold">CHARACTER CLASSES.</emph></p>
+               <p>Because of their very nature, dwarves are non-magical and do not ever use magical
+                  spells. However, this nature gives them a bonus with regard to their saving throws
+                  (see <emph rend="bold">COMBAT, Saving Throws)</emph> against attacks by magic
+                  wands, staves, rods and spells. This bonus is + 1 for every 3% points of
+                  constitution ability. Thus, if o dwarf had a constitution of 7 he or she would
+                  gain a +2 on dice rolls made as saving throws, at 14 constitution the bonus would
+                  be +4, and at 18 constitution the bonus would be the maximum normally possible,
+                  +5.</p>
+               <p>Similarly, dwarves have exceptional constitutional strength with regard to toxic
+                  substances, ingested or injected Therefore, a11 dwarven characters make saving
+                  throws against poison in the same manner and with the same bonuses as they do
+                  against magical attacks from wands, staves, rods, and spells.</p>
+               <p>All dwarves are able to speak the following languages (q...): dwarven, gnome,
+                  goblin, kobold, and orcish; in addition, dwarven characters are able to speak the
+                  "common tongue" of all humankind. However, except for their alignment language
+                  (see <emph rend="bold">ALIGNMENT</emph>), they are unable to learn more than two
+                  additional languages regardless of their intelligence ability. </p>
+               <p>Dwarves are able to see radiation in the infra-red spectrum, so they can see up to
+                  60' in the dark noting varying degrees of heat radiation. This ability is known as
+                  "infravision".</p>
+               <p>Dwarves are miners of great skill. They are able to detect the following facts
+                  when within 10' or less of the particular phenomenon (except determination of
+                  approximate depth, which can be done at any distance):</p>
+
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -2101,7 +2148,7 @@
                   <f name="row">
                      <fs>
                         <f name="col"> Detect new construction or passage/tunnel </f>
-                        <f name="col"> 75% probability  </f>
+                        <f name="col"> 75% probability </f>
                      </fs>
                   </f>
                   <f name="row">
@@ -2112,7 +2159,8 @@
                   </f>
                   <f name="row">
                      <fs>
-                        <f name="col"> Detect traps involving pits, falling blocks and other stonework </f>
+                        <f name="col"> Detect traps involving pits, falling blocks and other
+                           stonework </f>
                         <f name="col"> 50% probability (d4, score 1-2 or d6, score 1-3) </f>
                      </fs>
                   </f>
@@ -2123,119 +2171,119 @@
                      </fs>
                   </f>
                </fs>
-               
-               <p>Note that the dwarven character must be actively seeking to determine the 
-                  phenomenon in question in order to be able to determine the answer; the 
+
+               <p>Note that the dwarven character must be actively seeking to determine the
+                  phenomenon in question in order to be able to determine the answer; the
                   information does not simply spring to mind unbidden. </p>
-               <p>In melee combat (see <emph rend="bold">COMBAT),</emph> dwarves add 1 to their dice rolls to hit 
-                  opponents who are half-orcs, goblins, hobgoblins, or orcs. When being 
-                  attacked by ogres, trolls, ogre magi, giants, and/or titans, dwarves subtract 
-                  4 from their opponents' "to hit" dice rolls because of the dwarves' small 
-                  size and combat ability against these much bigger creatures.</p>
-               <p>As has already been noted, dwarven characters get a bonus of 1 added to 
-                  their initial constitution ability, and a penalty of 1 on their charisma score 
-                  due to racial characteristics. It is very important to note the actual charisma 
-                  score prior to racial adjustment, however, for dwarven characters do not 
-                  suffer charisma penalties, nor are they limited to a 16 charisma maximum 
-                  with regard to their own race. For example, let us suppose a player who 
-                  has rolled a charisma score of 18 decides to have a dwarven character, 
-                  thus reducing charisma score by 1 due to racial characteristics. However, 
-                  the highest score possible for a dwarf is 16 (see <emph rend="bold">CHARACTER ABILITIES, 
-                     CHARISMA TABLE)</emph>, so the character's charisma score is recorded as 16 
-                  (le), the parenthetical number being the actual score rolled. With regard 
-                  to non-dwarven henchmen, the character is limited to a maximum of 8, 
-                  but with regard to dwarves the character has a score of 18 charisma,'so up 
-                  to 15 henchmen would serve the character if the additional servitors'(0ver 
-                  and above 8) were themselves dwarves. </p>
+               <p>In melee combat (see <emph rend="bold">COMBAT),</emph> dwarves add 1 to their dice
+                  rolls to hit opponents who are half-orcs, goblins, hobgoblins, or orcs. When being
+                  attacked by ogres, trolls, ogre magi, giants, and/or titans, dwarves subtract 4
+                  from their opponents' "to hit" dice rolls because of the dwarves' small size and
+                  combat ability against these much bigger creatures.</p>
+               <p>As has already been noted, dwarven characters get a bonus of 1 added to their
+                  initial constitution ability, and a penalty of 1 on their charisma score due to
+                  racial characteristics. It is very important to note the actual charisma score
+                  prior to racial adjustment, however, for dwarven characters do not suffer charisma
+                  penalties, nor are they limited to a 16 charisma maximum with regard to their own
+                  race. For example, let us suppose a player who has rolled a charisma score of 18
+                  decides to have a dwarven character, thus reducing charisma score by 1 due to
+                  racial characteristics. However, the highest score possible for a dwarf is 16 (see
+                     <emph rend="bold">CHARACTER ABILITIES, CHARISMA TABLE)</emph>, so the
+                  character's charisma score is recorded as 16 (le), the parenthetical number being
+                  the actual score rolled. With regard to non-dwarven henchmen, the character is
+                  limited to a maximum of 8, but with regard to dwarves the character has a score of
+                  18 charisma,'so up to 15 henchmen would serve the character if the additional
+                  servitors'(0ver and above 8) were themselves dwarves. </p>
             </div>
-            
+
             <div n="elves">
                <label>
                   <emph rend="bold">Elves</emph>
                </label>
-               
-               <p>There are many sorts of elves, and descriptions of the differing types are 
-                  found in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> 
-                  Elven player characters are always considered to be high elves, the most 
-                  common sort of elf. </p>
-               <p>A character of elven stock can opt to be a fighter (maximum of 7th level), 
-                  o magic-user (maximum of 11th level), a thief, or on assassin (maximum 
-                  of 10th level). An elven character can also be multi-classed, i.e. a 
-                  fighter/magic-user, a fighter/thief, a magic-user/thief or a fighter/magic-user/thief. If the character is multi-clossed, the following 
-                  restrictions and strictures apply: Although able to operate freely with the 
-                  benefits of armor, weapons, and magical items available to the classes the 
-                  character is operating in, any thieving is restricted to the armor and 
-                  weaponry usable by the thief class. All earned experience is always 
-                  divided equally among the classes of the character, even though the 
-                  charocter is no longer able to gain levels in one or more of the classes. (More detailed information is given in the <emph rend="bold">CHARACTER CLASSES</emph> section 
+
+               <p>There are many sorts of elves, and descriptions of the differing types are found
+                  in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> Elven
+                  player characters are always considered to be high elves, the most common sort of
+                  elf. </p>
+               <p>A character of elven stock can opt to be a fighter (maximum of 7th level), o
+                  magic-user (maximum of 11th level), a thief, or on assassin (maximum of 10th
+                  level). An elven character can also be multi-classed, i.e. a fighter/magic-user, a
+                  fighter/thief, a magic-user/thief or a fighter/magic-user/thief. If the character
+                  is multi-clossed, the following restrictions and strictures apply: Although able
+                  to operate freely with the benefits of armor, weapons, and magical items available
+                  to the classes the character is operating in, any thieving is restricted to the
+                  armor and weaponry usable by the thief class. All earned experience is always
+                  divided equally among the classes of the character, even though the charocter is
+                  no longer able to gain levels in one or more of the classes. (More detailed
+                  information is given in the <emph rend="bold">CHARACTER CLASSES</emph> section
                   hereafter.) </p>
-               <p>Elven characters have a 90% resistonce to sleep and charm spells (if these 
-                  spells are cost upon them a percentile dice roll of 91% or better is required 
-                  to allow the magic any chance of having an effect, and even then the 
-                  saving throw against spells is allowed versus the charm spell). </p>
-               <p>When employing either a bow of any sort other than a crossbow, or a short or long sword, elven characters gain a bonus of +1 on their die rolls "to hit"</p>
-               <p>All elven characters are able to speak the following languoges in addition 
-                  to that of their chosen alignment: elvish, gnome, holfling, goblin, 
-                  hobgoblin, orcish, gnoll, and the "common tongue" of mankind. Elven characters of above 15 intelligence are able to learn one additional 
-                  language for every point of intelligence over 15, i.e. a character with an 18 
-                  intelligence score could learn three additional languages (q.v.).</p>
-               <p>Elves have the ability to see into the infro-red spectrum, so they are able to 
-                  see up to 60' in darkness, noting varying degrees of heat radiation. </p>
-               <p>Secret or concealed doors are difficult to hide from elves. Merely passing 
-                  within 10' of the latter makes an elven character 16 213% (1 in 6) likely to 
-                  notice it. If actively searching for such doors, elven characters are 33 1/3% 
-                  (2 in 6) likely to find o secret door and 50% likely (3 in 6) to discover a 
-                  concealed portal. </p>
-               <p>As has been shown previously, elven choracters add a bonus of + 1 to their 
-                  initial dexterity score. Likewise, os elves are not as sturdy as humans, they 
-                  deduct 1 from their initial constitution score. </p>
-               <p>If alone and not in metal armor (or if well in advance- 90' or more - of 
-                  a party which does not consist entirely of elves and/or halflings) an elven 
-                  character moves so silently that he or she will surprise (q.v.) monsters 66 
-                  213% (d6, 1 through 4) of the time unless some portal must be opened in 
-                  order to confront the monster. In the latter case the chance for surprise 
-                  drops to 33 113% (d6, 1-2).</p>
+               <p>Elven characters have a 90% resistonce to sleep and charm spells (if these spells
+                  are cost upon them a percentile dice roll of 91% or better is required to allow
+                  the magic any chance of having an effect, and even then the saving throw against
+                  spells is allowed versus the charm spell). </p>
+               <p>When employing either a bow of any sort other than a crossbow, or a short or long
+                  sword, elven characters gain a bonus of +1 on their die rolls "to hit"</p>
+               <p>All elven characters are able to speak the following languoges in addition to that
+                  of their chosen alignment: elvish, gnome, holfling, goblin, hobgoblin, orcish,
+                  gnoll, and the "common tongue" of mankind. Elven characters of above 15
+                  intelligence are able to learn one additional language for every point of
+                  intelligence over 15, i.e. a character with an 18 intelligence score could learn
+                  three additional languages (q.v.).</p>
+               <p>Elves have the ability to see into the infro-red spectrum, so they are able to see
+                  up to 60' in darkness, noting varying degrees of heat radiation. </p>
+               <p>Secret or concealed doors are difficult to hide from elves. Merely passing within
+                  10' of the latter makes an elven character 16 213% (1 in 6) likely to notice it.
+                  If actively searching for such doors, elven characters are 33 1/3% (2 in 6) likely
+                  to find o secret door and 50% likely (3 in 6) to discover a concealed portal. </p>
+               <p>As has been shown previously, elven choracters add a bonus of + 1 to their initial
+                  dexterity score. Likewise, os elves are not as sturdy as humans, they deduct 1
+                  from their initial constitution score. </p>
+               <p>If alone and not in metal armor (or if well in advance- 90' or more - of a party
+                  which does not consist entirely of elves and/or halflings) an elven character
+                  moves so silently that he or she will surprise (q.v.) monsters 66 213% (d6, 1
+                  through 4) of the time unless some portal must be opened in order to confront the
+                  monster. In the latter case the chance for surprise drops to 33 113% (d6,
+                  1-2).</p>
             </div>
-            
+
             <div n="gnomes">
                <label>
                   <emph rend="bold">Gnomes</emph>
                </label>
-               
-               <p>A gnome's preferred habitation is an area of rolling, rocky hills, well- 
-                  wooded and uninhabited by humans. Details of the race are found in 
-                  <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> </p>
-               <p>A character of the gnome race can select to be a fighter (maximum of 6th 
-                  level), an illusionist (maximum of 7th level), a thief, or an assassin 
-                  (maximum of 8th level). It is also possible for a gnome character to be two 
-                  classes at the some time (a fighter/illusionist, o fighter/thief, or an 
-                  illusionist/thief, for example). In the latter case, the character is restricted 
-                  to the wearing of leather armor, regardless of which class combination he 
-                  or she has chosen, unless only fighting is performed by the character. As 
-                  with ony such multi-class character, gnomes with two charocter classes 
-                  must always divide earned experience equally between levels, even 
-                  though it might no longer be possible to advance upwards in level in one 
-                  of the classes. (See <emph rend="bold">CHARACTER CLASSES</emph> for more information regarding 
-                  this subject </p>
-               <p>Similar to their cousins, the dwarves, gnomes are highly magic resistant. A 
-                  gnome player character gains a bonus of +1 for every 3% points of 
-                  constitution ability score, just as dwarven Characters do. A constitution of 4 
-                  gains a +1, 7 gains a +2, 11 gains a +3, 14 gains a $4. and 18 gains a 
-                  +5 bonus to saving throws versus magic wands, stoves, rods, and spells.</p>
-               <p>Gnome characters are able to speak the following languages in addition 
-                  to their alignment language (q.v.) and the "common tongue" of 
-                  humanity: dwarvish, gnome, halfling, goblin, kobold, and they can also 
-                  communicate with any burrowing mammal (such as moles, bodgers, 
-                  ground squirrels, etc.). Gnomes are unable to learn more than two 
-                  languages in addition to those noted above, regardless of how high their 
+
+               <p>A gnome's preferred habitation is an area of rolling, rocky hills, well- wooded
+                  and uninhabited by humans. Details of the race are found in <emph rend="bold"
+                     >ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph>
+               </p>
+               <p>A character of the gnome race can select to be a fighter (maximum of 6th level),
+                  an illusionist (maximum of 7th level), a thief, or an assassin (maximum of 8th
+                  level). It is also possible for a gnome character to be two classes at the some
+                  time (a fighter/illusionist, o fighter/thief, or an illusionist/thief, for
+                  example). In the latter case, the character is restricted to the wearing of
+                  leather armor, regardless of which class combination he or she has chosen, unless
+                  only fighting is performed by the character. As with ony such multi-class
+                  character, gnomes with two charocter classes must always divide earned experience
+                  equally between levels, even though it might no longer be possible to advance
+                  upwards in level in one of the classes. (See <emph rend="bold">CHARACTER
+                     CLASSES</emph> for more information regarding this subject </p>
+               <p>Similar to their cousins, the dwarves, gnomes are highly magic resistant. A gnome
+                  player character gains a bonus of +1 for every 3% points of constitution ability
+                  score, just as dwarven Characters do. A constitution of 4 gains a +1, 7 gains a
+                  +2, 11 gains a +3, 14 gains a $4. and 18 gains a +5 bonus to saving throws versus
+                  magic wands, stoves, rods, and spells.</p>
+               <p>Gnome characters are able to speak the following languages in addition to their
+                  alignment language (q.v.) and the "common tongue" of humanity: dwarvish, gnome,
+                  halfling, goblin, kobold, and they can also communicate with any burrowing mammal
+                  (such as moles, bodgers, ground squirrels, etc.). Gnomes are unable to learn more
+                  than two languages in addition to those noted above, regardless of how high their
                   intelligence score is. </p>
-               <p>Gnomes have infravision, the ability to see into the infra-red spectrum, so 
-                  a gnome character is able to see up io 60' in the dark, noting varying heat 
+               <p>Gnomes have infravision, the ability to see into the infra-red spectrum, so a
+                  gnome character is able to see up io 60' in the dark, noting varying heat
                   radiation.</p>
-               <p>Being miners of exceptional merit, gnomes are able to detect the 
-                  following facts when within 10' of the area to be examined, or at any time 
-                  with respect to determination of their approximate depth underground:</p>
-               
+               <p>Being miners of exceptional merit, gnomes are able to detect the following facts
+                  when within 10' of the area to be examined, or at any time with respect to
+                  determination of their approximate depth underground:</p>
+
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -2246,13 +2294,13 @@
                   <f name="row">
                      <fs>
                         <f name="col"> Detect unsafe walls, ceilings, or floors </f>
-                        <f name="col"> 70% probability (d10, score 1-7)   </f>
+                        <f name="col"> 70% probability (d10, score 1-7) </f>
                      </fs>
                   </f>
                   <f name="row">
                      <fs>
                         <f name="col"> Determine approximate depth underground </f>
-                        <f name="col"> 60% probability (d 10, score 1-6)  </f>
+                        <f name="col"> 60% probability (d 10, score 1-6) </f>
                      </fs>
                   </f>
                   <f name="row">
@@ -2262,170 +2310,169 @@
                      </fs>
                   </f>
                </fs>
-               
-               <p>it is important to note that the gnome must be actively seeking to determine the matter in question. The phenomenon does not otherwise 
-                  become apparent to the character, for he or she must concentrate on the 
-                  subiect to get some form of answer.</p>
-               <p>In melee combat, gnome characters add 1 to their dice rolls to hit 
-                  opponents who are kobolds or goblins. When being attacked by gnolls, 
-                  bugbears, ogres, trolls, ogre magi, giants, and/or titans, gnome characters 
-                  subtract 4 from their opponents' "to hit" dice rolls because of the gnomes' 
-                  small size and their combat skill against these much bigger creatures.</p>
+
+               <p>it is important to note that the gnome must be actively seeking to determine the
+                  matter in question. The phenomenon does not otherwise become apparent to the
+                  character, for he or she must concentrate on the subiect to get some form of
+                  answer.</p>
+               <p>In melee combat, gnome characters add 1 to their dice rolls to hit opponents who
+                  are kobolds or goblins. When being attacked by gnolls, bugbears, ogres, trolls,
+                  ogre magi, giants, and/or titans, gnome characters subtract 4 from their
+                  opponents' "to hit" dice rolls because of the gnomes' small size and their combat
+                  skill against these much bigger creatures.</p>
             </div>
-            
+
             <div n="half-elves">
                <label>
                   <emph rend="bold">Half-Elves</emph>
                </label>
-               
-               <p>Half-elves do not form a race unto themselves, but rather they can be 
-                  found amongst both elvenkind and men. For details of the typical half-elf 
-                  see <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the 
+
+               <p>Half-elves do not form a race unto themselves, but rather they can be found
+                  amongst both elvenkind and men. For details of the typical half-elf see <emph
+                     rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the
                   heading Elf. </p>
-               <p>A character of half-elven race can play as a cleric (maximum of 5th level), 
-                  druid, fighter (maximum of 8th level), ranger (maximum of 8th level), 
-                  magic-user (maximum of 8th level), thief, or assassin (maximum of 11th 
-                  level). A character of half-elven race can also opt to become a multi- 
-                  classed individual, i.e. clericlfighter, cleric/ranger, cleric/magic-user, 
-                  fighter/magic-user, fighte/thief, magic-user/thief, cleric/fighter/magic- 
-                  user, or a fighter/magic-user/thief. Half-elven characters who choose the 
-                  cleric as one of their multi-classes aren't limited by that class' proscriptions 
-                  upon weapons usable, but they are quite restricted in level. Half-elven 
-                  characters who choose the thief class as one of their multi-roles are limited 
-                  to the weaponry and armor of that class when operating as a thief. All 
-                  earned experience is always divided evenly between the classes of the 
-                  multi-classed character, even though the character is no longer able to 
-                  gain levels in one or more of the classes. (See <emph rend="bold">CHARACTER CLASSES</emph>, and 
-                  consult the various classes for more detailed information pertaining to 
-                  half-elven characters operating within the stated classes.) </p>
-               <p>Half-elven characters have a 30% resistance to sleep and charm spells (if 
-                  the spells are cast upon them, a percentile dice roll of 31% or better is 
-                  required to allow the magic any chance of having an effect, and even then 
-                  the saving throw against spells is allowed versus the charm spell).</p>
-               <p>All half-elven characters are able to speak the "common tongue" of men, 
-                  their alignment language (q.v.), and the following: elvish, gnome, 
-                  halfling, goblin, hobgoblin, orcish, and gnoll. Half-elven characters of 
-                  above 16 intelligence are able to learn one additional language for every 
-                  point of intelligence above 16, so that a 17 intelligence indicates the 
-                  character can learn one additional language, and an 18 intelligence 
-                  indicates two languages can be learned in addition to those listed above.</p>
-               <p>Half-elves have the ability to see into the infra-red spectrum, so they are 
-                  able to see up to 60' in darkness, noting varying degrees of heat radiation.</p>
-               <p>Secret or concealed doors are difficult to hide from half-elves, just as they 
-                  are noticeable by elves. Merely passing within 10' of a concealed door 
-                  gives the half-elven character a 1 in 6 chance (16 213%) chance of spotting 
-                  it. If the character is actively seeking to discover such doors, he or she has 
-                  a 2 in 6 chance (33 1/3%) of spotting a secret door and o 3 in 6 chance 
-                  (So%) of locating a concealed door.</p>
+               <p>A character of half-elven race can play as a cleric (maximum of 5th level), druid,
+                  fighter (maximum of 8th level), ranger (maximum of 8th level), magic-user (maximum
+                  of 8th level), thief, or assassin (maximum of 11th level). A character of
+                  half-elven race can also opt to become a multi- classed individual, i.e.
+                  clericlfighter, cleric/ranger, cleric/magic-user, fighter/magic-user,
+                  fighte/thief, magic-user/thief, cleric/fighter/magic- user, or a
+                  fighter/magic-user/thief. Half-elven characters who choose the cleric as one of
+                  their multi-classes aren't limited by that class' proscriptions upon weapons
+                  usable, but they are quite restricted in level. Half-elven characters who choose
+                  the thief class as one of their multi-roles are limited to the weaponry and armor
+                  of that class when operating as a thief. All earned experience is always divided
+                  evenly between the classes of the multi-classed character, even though the
+                  character is no longer able to gain levels in one or more of the classes. (See
+                     <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
+                  more detailed information pertaining to half-elven characters operating within the
+                  stated classes.) </p>
+               <p>Half-elven characters have a 30% resistance to sleep and charm spells (if the
+                  spells are cast upon them, a percentile dice roll of 31% or better is required to
+                  allow the magic any chance of having an effect, and even then the saving throw
+                  against spells is allowed versus the charm spell).</p>
+               <p>All half-elven characters are able to speak the "common tongue" of men, their
+                  alignment language (q.v.), and the following: elvish, gnome, halfling, goblin,
+                  hobgoblin, orcish, and gnoll. Half-elven characters of above 16 intelligence are
+                  able to learn one additional language for every point of intelligence above 16, so
+                  that a 17 intelligence indicates the character can learn one additional language,
+                  and an 18 intelligence indicates two languages can be learned in addition to those
+                  listed above.</p>
+               <p>Half-elves have the ability to see into the infra-red spectrum, so they are able
+                  to see up to 60' in darkness, noting varying degrees of heat radiation.</p>
+               <p>Secret or concealed doors are difficult to hide from half-elves, just as they are
+                  noticeable by elves. Merely passing within 10' of a concealed door gives the
+                  half-elven character a 1 in 6 chance (16 213%) chance of spotting it. If the
+                  character is actively seeking to discover such doors, he or she has a 2 in 6
+                  chance (33 1/3%) of spotting a secret door and o 3 in 6 chance (So%) of locating a
+                  concealed door.</p>
             </div>
-            
+
             <div n="halflings">
                <label>
                   <emph rend="bold">Halflings</emph>
                </label>
-               
-               <p>Halflings are very much like small humans, thus their name. As player 
-                  characters, it is assumed that any of the sub-races of the race of halflings 
-                  can be considered as that of the halfling character in question. Complete 
-                  information on halflings is found in <emph rend="bold">ADVANCED DUNGEONS L 
-                     DRAGONS, MONSTER MANUAL.</emph> </p>
-               <p>A character of the halfling race can be a fighter, a thief, or a fighter/thief. 
-                  As halflings ore unable to work beyond 6th level as fighters, it is most 
-                  probable that the character will be a thief or a multi-classed fighter/thief. 
-                  In the latter case the character is limited to the armor and weaponry of a 
-                  thief whenever any such functions are to be performed during the course 
-                  of an adventure. Furthermore, earned experience is always divided 
-                  evenly between the two classes, even though the character may no longer 
-                  be able to gain additional levels as a fighter. </p>
-               <p>All halfling characters have a high resistance to magic spells, so for every 
-                  3% points of constitution ability the character possesses, he or she gains a +1 on saving throws versus wands, staves, rods, and spells. This converts to the following bonuses for constitution: 4-6 = + 1,7-10 = +2, 11-13 = 
-                  +3,14-17 = +4,and 18 = +5. </p>
-               <p>As halflings also have a similar resistance to poisons of all sorts, they gain 
-                  a constitution bonus identical to that for saving throws versus magical 
-                  attacks when they make saving throws versus poison, i.e. +1 to +5 
-                  depending on constitution score.</p>
-               <p>All halfling characters are able to speak the following languages in 
-                  addition to mankind's "common tongue" and the alignment language: 
-                  dwarven, elven, gnome, goblin, halfling, and orcish. Halflings with intelli- 
-                  gence above 16 can learn one additional language for every point of intei-, 
-                  ligence they possess above the 16 minimum, so at 17 intelligence the 
-                  character can learn one additional language, and at 18 intelligence two 
-                  can be learned. </p>
-               <p>Certain halfling characters have infravision. Those with mixed blood are 
-                  assumed to have infravision which functions up to 30' distant, while those 
-                  of pure Stoutish blood are able to see heat radiation variation at up to 60' 
-                  (normal infravision). </p>
-               <p>Similarly, halflings of mixed type and those of pure Stoutish blood are able 
-                  to note if a passage is an up or down grade 75% (d4, 1-3) of the time, and 
-                  they can determine direction 50% of the time. Note that these abilities 
-                  function only when the character is concentrating on the desired 
-                  information to the exclusion of all other thought and activity. </p>
-               <p>If alone (or well in advance - 90' or more - of a party which does not 
-                  consist entirely of halflings or elves not in metal armor) and not in metal 
-                  armor, halfling characters are able to move very silently; thus, if they do 
-                  not have to open some form of door or other screen, they will surprise 
-                  (q.v.) a monster 66 2/3% (d6, 1-4) of the time. If a door must be opened, 
-                  chance for surprise drops to 33 1 /3% (d6,l-2). </p>
-               <p>Halfling characters must accept a penalty of -1 from their initially 
-                  generated strength ability score, and they gain a bonus of 
-                  + 1 on dexterity.</p>
+
+               <p>Halflings are very much like small humans, thus their name. As player characters,
+                  it is assumed that any of the sub-races of the race of halflings can be considered
+                  as that of the halfling character in question. Complete information on halflings
+                  is found in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL.</emph>
+               </p>
+               <p>A character of the halfling race can be a fighter, a thief, or a fighter/thief. As
+                  halflings ore unable to work beyond 6th level as fighters, it is most probable
+                  that the character will be a thief or a multi-classed fighter/thief. In the latter
+                  case the character is limited to the armor and weaponry of a thief whenever any
+                  such functions are to be performed during the course of an adventure. Furthermore,
+                  earned experience is always divided evenly between the two classes, even though
+                  the character may no longer be able to gain additional levels as a fighter. </p>
+               <p>All halfling characters have a high resistance to magic spells, so for every 3%
+                  points of constitution ability the character possesses, he or she gains a +1 on
+                  saving throws versus wands, staves, rods, and spells. This converts to the
+                  following bonuses for constitution: 4-6 = + 1,7-10 = +2, 11-13 = +3,14-17 = +4,and
+                  18 = +5. </p>
+               <p>As halflings also have a similar resistance to poisons of all sorts, they gain a
+                  constitution bonus identical to that for saving throws versus magical attacks when
+                  they make saving throws versus poison, i.e. +1 to +5 depending on constitution
+                  score.</p>
+               <p>All halfling characters are able to speak the following languages in addition to
+                  mankind's "common tongue" and the alignment language: dwarven, elven, gnome,
+                  goblin, halfling, and orcish. Halflings with intelli- gence above 16 can learn one
+                  additional language for every point of intei-, ligence they possess above the 16
+                  minimum, so at 17 intelligence the character can learn one additional language,
+                  and at 18 intelligence two can be learned. </p>
+               <p>Certain halfling characters have infravision. Those with mixed blood are assumed
+                  to have infravision which functions up to 30' distant, while those of pure
+                  Stoutish blood are able to see heat radiation variation at up to 60' (normal
+                  infravision). </p>
+               <p>Similarly, halflings of mixed type and those of pure Stoutish blood are able to
+                  note if a passage is an up or down grade 75% (d4, 1-3) of the time, and they can
+                  determine direction 50% of the time. Note that these abilities function only when
+                  the character is concentrating on the desired information to the exclusion of all
+                  other thought and activity. </p>
+               <p>If alone (or well in advance - 90' or more - of a party which does not consist
+                  entirely of halflings or elves not in metal armor) and not in metal armor,
+                  halfling characters are able to move very silently; thus, if they do not have to
+                  open some form of door or other screen, they will surprise (q.v.) a monster 66
+                  2/3% (d6, 1-4) of the time. If a door must be opened, chance for surprise drops to
+                  33 1 /3% (d6,l-2). </p>
+               <p>Halfling characters must accept a penalty of -1 from their initially generated
+                  strength ability score, and they gain a bonus of + 1 on dexterity.</p>
             </div>
-            
+
             <div n="half-orcs">
                <label>
                   <emph rend="bold">Half-Orcs</emph>
                </label>
-               
-               <p>Orcs are fecund and create many cross-breeds, most of the offspring of 
-                  such being typically orcish. However, some one-tenth of orc-human 
-                  mongrels ore sufficiently non-orcish to pass for human. Complete details 
-                  of orcs and crossbreeds will be found under the heading Orc in 
-                  <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph>.</p>
-               <p>As it is assumed that player characters which are of half-orc race are 
-                  within the superior lo%, they have certain advantages. A half-orc 
-                  character can become a cleric (maximum of 4th level), a fighter 
-                  (maximum of 10th level), a thief (maximum of 8th level), or an assassin. It 
-                  is also possible for a half-orc character to operate in two classes at the 
-                  same time: cleric/fighter, cleric/thief, cleric/assassin, fighter/thief, or 
-                  fighter/assassin. When playing a multi-classed character, the half-orc 
-                  must abide by the restrictions of the least favorable class with regard only 
-                  to armor. All earned experience is always divided equally between the 
-                  player's two classes, even though the character might no longer be able to 
-                  progress upwards in level in one of the two classes. (See <emph rend="bold">CHARACTER 
-                     CLASSES</emph> for more information regarding this subject.) </p>
-               <p>Half-orc characters are able to speak the "common tongue" of humanity, 
-                  their alignment language, and orcish as well. These characters are able to 
-                  learn a maximum of two additional languages. </p>
-               <p>Half-orcs have infravision, so that they can detect varying degrees of heat 
+
+               <p>Orcs are fecund and create many cross-breeds, most of the offspring of such being
+                  typically orcish. However, some one-tenth of orc-human mongrels ore sufficiently
+                  non-orcish to pass for human. Complete details of orcs and crossbreeds will be
+                  found under the heading Orc in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS,
+                     MONSTER MANUAL</emph>.</p>
+               <p>As it is assumed that player characters which are of half-orc race are within the
+                  superior lo%, they have certain advantages. A half-orc character can become a
+                  cleric (maximum of 4th level), a fighter (maximum of 10th level), a thief (maximum
+                  of 8th level), or an assassin. It is also possible for a half-orc character to
+                  operate in two classes at the same time: cleric/fighter, cleric/thief,
+                  cleric/assassin, fighter/thief, or fighter/assassin. When playing a multi-classed
+                  character, the half-orc must abide by the restrictions of the least favorable
+                  class with regard only to armor. All earned experience is always divided equally
+                  between the player's two classes, even though the character might no longer be
+                  able to progress upwards in level in one of the two classes. (See <emph
+                     rend="bold">CHARACTER CLASSES</emph> for more information regarding this
+                  subject.) </p>
+               <p>Half-orc characters are able to speak the "common tongue" of humanity, their
+                  alignment language, and orcish as well. These characters are able to learn a
+                  maximum of two additional languages. </p>
+               <p>Half-orcs have infravision, so that they can detect varying degrees of heat
                   radiation up to 60' distant in the dark. </p>
-               <p>As has been shown before, half-orc characters have bonuses of 
-                  + 1 to both 
-                  their strength and constitution scores initially rolled, but they must subtract 
-                  a charisma penalty of -2. Note that this penalty is in regard to those non- 
-                  player character henchmen who are not themselves of half-orc race, so 
-                  the initial, unaltered, charisma ability score should be recorded (cf. 
-                  Dwarves). </p>
+               <p>As has been shown before, half-orc characters have bonuses of + 1 to both their
+                  strength and constitution scores initially rolled, but they must subtract a
+                  charisma penalty of -2. Note that this penalty is in regard to those non- player
+                  character henchmen who are not themselves of half-orc race, so the initial,
+                  unaltered, charisma ability score should be recorded (cf. Dwarves). </p>
             </div>
-            
+
             <div n="humans">
                <label>
                   <emph rend="bold">Humans</emph>
                </label>
-               
-               <p>Human characters are neither given penalties nor bonuses, as they are 
-                  established as the norm upon which these subtractions or additions for 
-                  racial stock are based. Human characters are not limited as to what class of 
-                  character they can become, nor do they have any maximum limit - other than that intrinsic to the class - of level they can attain within a class. As 
-                  they are the rule rather than the exception, the basic information given 
-                  always applies to humans, and racial changes are noted for differences as 
-                  applicable for non-human or part-human stocks. </p>
+
+               <p>Human characters are neither given penalties nor bonuses, as they are established
+                  as the norm upon which these subtractions or additions for racial stock are based.
+                  Human characters are not limited as to what class of character they can become,
+                  nor do they have any maximum limit - other than that intrinsic to the class - of
+                  level they can attain within a class. As they are the rule rather than the
+                  exception, the basic information given always applies to humans, and racial
+                  changes are noted for differences as applicable for non-human or part-human
+                  stocks. </p>
             </div>
-            
+
             <div n="racetable">
                <label>
                   <emph rend="bold">Racial Preferences</emph>
                </label>
-               
+
                <p>BASIC ACCEPTABILITY OF RACIAL TYPE</p>
                <fs type="table">
                   <f name="row">
@@ -2525,22 +2572,35 @@
                      </fs>
                   </f>
                </fs>
-               
-               <p><emph rend="italics">' - Only with regard to Tallfellows and Stouts, other halflings are regarded with tolerance (T).</emph></p>
-               <p><emph rend="italics">" - Only Stouts regard dwarves as acceptable, other halflings tolerate them (T).</emph></p>
-               <p><emph rend="italics">"' - Only Tallfellows regard elves as good company, other halflings are tolerant (T).</emph></p>
-               
+
+               <p><emph rend="italics">' - Only with regard to Tallfellows and Stouts, other
+                     halflings are regarded with tolerance (T).</emph></p>
+               <p><emph rend="italics">" - Only Stouts regard dwarves as acceptable, other halflings
+                     tolerate them (T).</emph></p>
+               <p><emph rend="italics">"' - Only Tallfellows regard elves as good company, other
+                     halflings are tolerant (T).</emph></p>
+
                <p><emph rend="bold">Notes on the Racial Preferences Table:</emph></p>
                <list type="unordered">
-                  <item> <emph rend="bold">P:</emph> P indicates that the race is generally <emph rend="italics">preferred</emph>, and dealings with 
-                     the members of the race will be reflected accordingly.  </item>
-                  <item> <emph rend="bold">G:</emph> G  means that considerable <emph rend="italics">goodwill</emph> exists towards the race.</item>
-                  <item> <emph rend="bold">T:</emph> T indicates that the race is viewed with <emph rend="italics">tolerance</emph> and generolly 
-                     acceptable, if not loved. </item>
-                  <item> <emph rend="bold">N:</emph> N shows that the race is thought of <emph rend="italics">neutrally</emph>, although some 
-                     suspicion will be evidenced. </item>
-                  <item> <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. </item>
-                  <item> <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics">hatred</emph> for the race in question.  </item>
+                  <item>
+                     <emph rend="bold">P:</emph> P indicates that the race is generally <emph
+                        rend="italics">preferred</emph>, and dealings with the members of the race
+                     will be reflected accordingly. </item>
+                  <item>
+                     <emph rend="bold">G:</emph> G means that considerable <emph rend="italics"
+                        >goodwill</emph> exists towards the race.</item>
+                  <item>
+                     <emph rend="bold">T:</emph> T indicates that the race is viewed with <emph
+                        rend="italics">tolerance</emph> and generolly acceptable, if not loved. </item>
+                  <item>
+                     <emph rend="bold">N:</emph> N shows that the race is thought of <emph
+                        rend="italics">neutrally</emph>, although some suspicion will be evidenced. </item>
+                  <item>
+                     <emph rend="bold">A:</emph> A means that the race is greeted with <emph
+                        rend="italics">antipathy</emph>. </item>
+                  <item>
+                     <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics"
+                        >hatred</emph> for the race in question. </item>
                </list>
             </div>
          </div>

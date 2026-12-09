@@ -16,7 +16,7 @@
       </div>
       <div class="text-frame navbar">
          <header>
-            <nav class="please"><a href="index.html">home</a> | 
+            <nav><a href="index.html">home</a> | 
                <a href="classes.html">classes</a> |
                <a href="races.html">races</a></nav>
          </header>
@@ -30,19 +30,23 @@
                   <h1>About The Project</h1>
                </div>
                
-               <p>All of the pages on this site are contained within one TEI-compliant XML file, 'content.xml',
-                  with the tool-tips being referenced from another TEI file, 'glossary.xml'. The transformation
-                  from PDF -&gt; TEI -&gt; HTML is as follows:</p>
+               <p>All of the pages on this site are contained within one TEI-compliant XML file,
+                  'content.xml', with the tool-tips being referenced from another TEI file,
+                  'glossary.xml'. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
                
                <ul>
                   
-                  <li>Handcode a simple, human-readable <strong>XML</strong> file transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for tables, and
-                     other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for titles</li>
+                  <li>Handcode a simple, human-readable <strong>XML</strong> file
+                     transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for
+                     tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
+                     titles</li>
                   
-                  <li>Run an <strong>XSLT</strong> identity transformation on the initial <strong>XML</strong> file that adds &lt;rs&gt; elements to each tool-tippable phrase with attribute IDs matching
-                     the tooltip in our glossary. This also allows us to easily scan for the number of
-                     tooltips in a section and record it in the Table of Contents without sacrificing readability
-                     on our hand-coded document.</li>
+                  <li>Run an <strong>XSLT</strong> identity transformation on the initial
+                     <strong>XML</strong> file that adds &lt;rs&gt; elements to each
+                     tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
+                     This also allows us to easily scan for the number of tooltips in a section and
+                     record it in the Table of Contents without sacrificing readability on our
+                     hand-coded document.</li>
                   
                   <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages such as this one.</li>
                   </ul>
@@ -58,13 +62,13 @@
          <div class="text-frame" id="coders">
             <div class="content-cols">
                
-               <div class="centered">
-                  <h1>About The Encoders</h1>
-               </div>
-               
                
                <div class="centered"><img src="content/encoders.png"/></div>
                
+               
+               <div class="centered">
+                  <h1>About The Encoders</h1>
+               </div>
                
                <p>
                   <strong>
@@ -96,6 +100,62 @@
                                  Coded by: Nick Grundman</span></span></span></span>
                      </strong>
                   </p>
+               
+               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.</p>
+               </div>
+         </div>
+      </figure>
+      
+      <figure>
+         <div class="text-frame" id="history">
+            <div class="content-cols">
+               
+               <div class="centered">
+                  <h1>About AD&amp;D</h1>
+               </div>
+               
+               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
+                  unresolved the game used to be versus now. Dash should write this
+                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
+                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               
+               
+               <div class="centered"><img src="content/essay.png"/></div>
+               
+               </div>
+         </div>
+      </figure>
+      
+      <figure>
+         <div class="text-frame" id="analysis">
+            <div class="content-cols">
+               
+               
+               <div class="centered"><img src="content/analysis.png"/></div>
+               
+               
+               <div class="centered">
+                  <h1>Analysis of the Text</h1>
+               </div>
+               
+               <p>Using XSLT, we were able to count the number of tooltips in each section of both
+                  races and classes and organize them in the Table of Contents below. Some
+                  interesting things we found in doing this was how the count blah blah blah Lorem
+                  ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+                  officia deserunt mollit anim id est laborum.</p>
                </div>
          </div>
       </figure>
@@ -108,12 +168,10 @@
                   <h1>Table of Contents</h1>
                </div>
                
-               <p>
-                  This label is created through an XSLT transformation that finds every section in 'content.xml',
-                  counts how many of each unique tooltip there are, and creates this table here. Clicking
-                  on a title will send you to the full, marked-up description of the listed class or
-                  race.
-                  </p>
+               <p> This label is created through an XSLT transformation that finds every section in
+                  'content.xml', counts how many of each unique tooltip there are, and creates this
+                  table here. Clicking on a title will send you to the full, marked-up description
+                  of the listed class or race. </p>
                
                <table>
                   <tr>
@@ -149,7 +207,7 @@
                            <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
-                                 <th>Count (Total: 36)</th>
+                                 <th>Count (Total: 35)</th>
                               </tr>
                               <tr>
                                  <td>level</td>
@@ -189,10 +247,6 @@
                               </tr>
                               <tr>
                                  <td>fighter</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
                                  <td>1</td>
                               </tr>
                            </table>
@@ -394,7 +448,7 @@
                            <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
-                                 <th>Count (Total: 30)</th>
+                                 <th>Count (Total: 29)</th>
                               </tr>
                               <tr>
                                  <td>charisma</td>
@@ -405,15 +459,15 @@
                                  <td>6</td>
                               </tr>
                               <tr>
-                                 <td>saving throws</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
                                  <td>combat</td>
                                  <td>4</td>
                               </tr>
                               <tr>
                                  <td>level</td>
+                                 <td>3</td>
+                              </tr>
+                              <tr>
+                                 <td>saving throws</td>
                                  <td>3</td>
                               </tr>
                               <tr>
@@ -621,6 +675,17 @@
                            </table>
                         </div><br/></td>
                   </tr>
+                  <tr>
+                     <td><a class="toc" href="races.html#racetable" id="racetable">Racetable</a><p></p>
+                        <div class="content">
+                           <table class="styled-table">
+                              <tr>
+                                 <th>Tooltip</th>
+                                 <th>Count (Total: 0)</th>
+                              </tr>
+                           </table>
+                        </div><br/></td>
+                  </tr>
                </table>
                
                </div>
@@ -635,11 +700,11 @@
                   <h1>AD&amp;D 1e Player's Handbook</h1>
                </div>
                
-               <p>
-                  Here, we have provided the whole PDF of the original, scanned first edition AD&amp;D player's
-                  handbook for you to read through and experience the challenges we underwent marking
-                  up, analyzing, and HTMLifying this document. It is also accessible directly <a href="content/players-handbook.pdf">here</a>, or by clicking on any tooltip if you want a fullscreen version.
-                  </p>
+               <p> Here, we have provided the whole PDF of the original, scanned first edition
+                  AD&amp;D player's handbook for you to read through and experience the challenges
+                  we underwent marking up, analyzing, and HTMLifying this document. It is also
+                  accessible directly <a href="content/players-handbook.pdf">here</a>, or by
+                  clicking on any tooltip if you want a fullscreen version. </p>
                <iframe src="./content/players-handbook.pdf"></iframe>
                
                </div>
