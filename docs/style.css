@@ -68,7 +68,7 @@ nav {
     display: flex;
     justify-content: space-between;
     padding: 0.5em;
-}
+}tt
 
 nav a {
     font-size: 36px;
@@ -176,6 +176,11 @@ span.tt-frame {
     visibility: hidden;
     transition: opacity 0.15s ease, visibility 0.15s ease;
     font-weight: normal;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 0;
+    letter-spacing: 0;
+    line-height: 24px;
 }
 
 .tooltip-trigger.is-open span.tt-frame {

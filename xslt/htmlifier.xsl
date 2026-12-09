@@ -247,9 +247,6 @@
     <xsl:template match="label" mode="classes races">
         <h1>
             <xsl:apply-templates/>
-            <a href="content/players-handbook.pdf#page={$glossItems[@id eq current()/@id]}">
-                Handbook
-            </a>
         </h1>
         <a href="index.html#{parent::div/@n}">Back to TOC</a>
     </xsl:template>

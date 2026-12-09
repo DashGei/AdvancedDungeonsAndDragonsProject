@@ -85,9 +85,9 @@
                     <xsl:variable name="matchingGloss" as="element()?" 
                         select="$glossary//label[(normalize-space() ! lower-case(.) = regex-group(0) ! lower-case(.))]"/>
                     <!-- ebb: Our regex analyze-string matching substring is just regex-group(0) . Lower-case() both sides to ensure matches all round -->
-                    <!--nrg: this <xsl:choose> prevents tooltips on text that matches the section it's in, i.e. "cleric" won't be tooltipped in "The Cleric" section-->
+                    <!--nrg: this <xsl:choose> prevents tooltips on text that matches the section it's in, i.e. "cleric" won't be tooltipped in "The Cleric" section unless it's the label-->
                     <xsl:choose>
-                        <xsl:when test="not(contains(lower-case($currentNode/ancestor::div[1]/@n), lower-case(regex-group(0))))">
+                        <xsl:when test="$currentNode/ancestor::label or not(contains(lower-case($currentNode/ancestor::div[1]/@n), lower-case(regex-group(0))))">
                             <rs type="#{$matchingGloss/parent::list/@xml:id}" 
                                 ref="#{$matchingGloss//following-sibling::item[1]/@xml:id}">
                                 <xsl:value-of select="."/>

@@ -330,7 +330,8 @@
             </div>
             <div n="cleric" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Cleric</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#cleric">Cleric</rs>
+                  </emph>
                </label>
                <p part="N">As has been stated previously in the section detailing <emph rend="bold">CHARACTER
                      ABILITIES</emph>, the principal attribute of a cleric is <rs type="#char_stats" ref="#wis">wisdom</rs>. A character
@@ -883,7 +884,8 @@
             </div>
             <div n="druid" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Druid</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#druid">Druid</rs>
+                  </emph>
                </label>
                <p part="N">The druid is a sub-class of <rs type="#class_desc" ref="#cleric">cleric</rs>s. They are the only absolute neutrals (see
                      <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as
@@ -1309,7 +1311,8 @@
             </div>
             <div n="fighter" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Fighter</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#fighter">Fighter</rs>
+                  </emph>
                </label>
                <p part="N">The principal attribute of a fighter is <rs type="#char_stats" ref="#str">strength</rs>. To become a fighter, a character
                   must have a minimum <rs type="#char_stats" ref="#str">strength</rs> of 9 and a <rs type="#char_stats" ref="#con">constitution</rs> of 7 or greater. A good
@@ -1449,7 +1452,8 @@
             </div>
             <div n="paladin" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Paladin</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#paladin">Paladin</rs>
+                  </emph>
                </label>
                <p part="N">A paladin character is a <rs type="#class_desc" ref="#fighter">fighter</rs> sub-class, but unlike normal <rs type="#class_desc" ref="#fighter">fighter</rs>s, all
                   paladins must begin as lawful good in alignment (q.v.) and always remain lawful
@@ -1786,7 +1790,8 @@
             </div>
             <div n="ranger" part="N" org="uniform" sample="complete">
                <label>
-                  <emph rend="bold">The Ranger</emph>
+                  <emph rend="bold">The <rs type="#class_desc" ref="#ranger">Ranger</rs>
+                  </emph>
                </label>
                <p part="N">Rangers are a sub-class of <rs type="#class_desc" ref="#fighter">fighter</rs> who are adept at woodcraft, tracking,
                   scouting, and infiltration and spying. All rangers must be of good alignment
