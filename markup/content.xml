@@ -123,6 +123,23 @@
                <figure type="handbook"/>
                <!--nrg: location of the player's handbook-->
             </div>
+            <div n="ai-disclosure" resp="#nrg">
+               <label>AI Disclosure</label>
+               <p>For this project, AI was used in a limited manner, and only to help with certain
+                  features.</p>
+               <p>The Javascript code that keeps the tooltips on the page was mostly
+                  written by AI. Adding the boiler-plate header and footers in htmlfier.xslt was
+                  also debugged with the help of AI, but the rest of the XSLT in that file was
+                  entirely hand-written.</p>
+               <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
+                  project by writing and providing to us idTransform-analyze-string.xsl.</p>
+               <p>
+                  None of the XML for this project was in any written, spell-checked, formatted, or otherwise processed by an AI.
+               </p>
+               <figure type="graphic">
+                  <graphic url="content/ai-disclosure.png"/>
+               </figure>
+            </div>
          </div>
          <!--nrg: here and beyond is handled by mode="classes" in the htmlifier-->
          <div n="classes">

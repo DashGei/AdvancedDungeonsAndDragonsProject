@@ -1,90 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
-    xpath-default-namespace="http://www.tei-c.org/ns/1.0"
-    xmlns="http://www.w3.org/1999/xhtml"
+    xpath-default-namespace="http://www.tei-c.org/ns/1.0" xmlns="http://www.w3.org/1999/xhtml"
     version="3.0">
-    
-    <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" 
-        include-content-type="no" indent="yes"/>
-    
+
+    <xsl:output method="xhtml" html-version="5" omit-xml-declaration="yes" include-content-type="no"
+        indent="yes"/>
+
     <!--nrg: generates each HTML page using the shared template-->
     <xsl:template match="/">
         <xsl:result-document href="../docs/classes.html">
             <xsl:call-template name="page-shell">
-                <xsl:with-param name="page-title" select="'Classes - AD&amp;D 1e Player''s Handbook'"/>
+                <xsl:with-param name="page-title"
+                    select="'Classes - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
-                    <xsl:apply-templates mode="classes" select="//body/div[@n='classes']"/>
+                    <xsl:apply-templates mode="classes" select="//body/div[@n = 'classes']"/>
                 </xsl:with-param>
             </xsl:call-template>
         </xsl:result-document>
-        
+
         <xsl:result-document href="../docs/races.html">
             <xsl:call-template name="page-shell">
                 <xsl:with-param name="page-title" select="'Races - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
-                    <xsl:apply-templates mode="races" select="//body/div[@n='races']"/>
+                    <xsl:apply-templates mode="races" select="//body/div[@n = 'races']"/>
                 </xsl:with-param>
             </xsl:call-template>
         </xsl:result-document>
-        
+
         <xsl:result-document href="../docs/index.html">
             <xsl:call-template name="page-shell">
                 <xsl:with-param name="page-title" select="'Home - AD&amp;D 1e Player''s Handbook'"/>
                 <xsl:with-param name="content">
-                    <xsl:apply-templates mode="index" select="//body/div[@n='index']"/>
+                    <xsl:apply-templates mode="index" select="//body/div[@n = 'index']"/>
                 </xsl:with-param>
             </xsl:call-template>
         </xsl:result-document>
     </xsl:template>
-    
+
     <!--nrg: reusable HTML shell with the header and navbar-->
     <xsl:template name="page-shell">
         <xsl:param name="page-title" select="'AD&amp;D 1e Player''s Handbook'"/>
         <xsl:param name="content" as="node()*"/>
-        
+
         <html>
             <head>
-                <title><xsl:value-of select="$page-title"/></title>
+                <title>
+                    <xsl:value-of select="$page-title"/>
+                </title>
                 <link rel="icon" type="image/png" sizes="32x32" href="content/icon.png"/>
-                <meta charset="UTF-8" />
-                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-                <link rel="stylesheet" type="text/css" href="style.css" />
+                <meta charset="UTF-8"/>
+                <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+                <link rel="stylesheet" type="text/css" href="style.css"/>
                 <script type="text/javascript" src="script.js" defer="defer"/>
-            </head>               
+            </head>
             <body class="no-transition">
                 <div class="text-frame">
                     <header>
-                        <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First Edition Player's
-                            Handbook</h1>
-                        <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne Robertson, and Nick Grundman for DIGIT
-                            110 at PSU Behrend</h2>
+                        <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First
+                            Edition Player's Handbook</h1>
+                        <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne
+                            Robertson, and Nick Grundman for DIGIT 110 at PSU Behrend</h2>
                     </header>
                 </div>
                 <div class="text-frame navbar">
                     <header>
                         <nav>
-                            <a href="index.html">home</a> | 
-                            <a href="classes.html">classes</a> |
-                            <a href="races.html">races</a>
+                            <a href="index.html">home</a> | <a href="classes.html">classes</a> | <a
+                                href="races.html">races</a>
                         </nav>
                     </header>
                 </div>
                 <xsl:sequence select="$content"/>
             </body>
+            <div class="text-frame">
+                <footer>
+                    <a href="https://dashgei.github.io/AdvancedDungeonsAndDragonsProject/">Guide to the AD&amp;D 1e Player's Handbook</a> © 2026   by 
+                    <a href="https://github.com/DashGei">Dash Geiser</a>, <a href="https://github.com/raynerobertson">Rayne Robertson</a>, and <a href="https://codeberg.org/nickGru">Nick Grundman</a> is licensed under
+                        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA
+                        4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+                        alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+                            src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
+                            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+                                src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt=""
+                                style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
+                                    src="https://mirrors.creativecommons.org/presskit/icons/sa.svg"
+                                    alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"
+                                /></img>
+                        </img>
+                    </img>
+                </footer>
+            </div>
         </html>
     </xsl:template>
-    
-    
+
+
     <!--nrg: accessing the glossary-->
-    <xsl:variable name="glossary" as="document-node()"
-        select="doc('../markup/glossary.xml')"/>
-    
+    <xsl:variable name="glossary" as="document-node()" select="doc('../markup/glossary.xml')"/>
+
     <!-- ebb: Find the gloss item elements -->
     <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
-    
+
     <!--nrg: these templates are unique to index.html-->
     <!--nrg: turns the index div in content.xml into a readable HTML page-->
-    <xsl:template match="div[@n='index']" mode="index">
+    <xsl:template match="div[@n = 'index']" mode="index">
         <xsl:apply-templates mode="#current"/>
     </xsl:template>
     <xsl:template match="div" mode="index">
@@ -105,7 +123,7 @@
             </div>
         </figure>
     </xsl:template>
-    
+
     <!--nrg: changes TEI <label> to HTML <h1> for headers and centers it in a div-->
     <xsl:template match="label" mode="index">
         <div class="centered">
@@ -114,61 +132,70 @@
             </h1>
         </div>
     </xsl:template>
-    
+
     <!--nrg: changes TEI <graphic> to HTML <img>-->
-    <xsl:template match="graphic" mode="#all"> <!--nrg: not sure why this doesn't work if mode index, but it shouldn't be a problem if it's in all-->
+    <xsl:template match="graphic" mode="#all">
+        <!--nrg: not sure why this doesn't work if mode index, but it shouldn't be a problem if it's in all-->
         <div class="centered">
             <img src="{@url}"/>
         </div>
     </xsl:template>
-    
+
     <!--nrg: changes TEI <ref> to HTML <a href="">-->
     <xsl:template match="ref" mode="#all">
         <a href="{./@source}">
             <xsl:apply-templates/>
         </a>
     </xsl:template>
-    
+
     <!--nrg: transforms the <figure type="toc"/> into the full table of contents for both classes and races-->
-    <xsl:template mode="index" match="figure[@type='toc']">
-       <table>
-           <xsl:apply-templates mode="toc" select="//body/div[@n='classes']/div"/>
-       </table>
+    <xsl:template mode="index" match="figure[@type = 'toc']">
         <table>
-            <xsl:apply-templates mode="toc" select="//body/div[@n='races']/div"/>
+            <xsl:apply-templates mode="toc" select="//body/div[@n = 'classes']/div"/>
+        </table>
+        <table>
+            <xsl:apply-templates mode="toc" select="//body/div[@n = 'races']/div"/>
         </table>
     </xsl:template>
-    
+
     <!--nrg: transforms the <figure type="handbook"/> into the iframe for the player's handbook-->
-    <xsl:template mode="index" match="figure[@type='handbook']">
+    <xsl:template mode="index" match="figure[@type = 'handbook']">
         <iframe src="./content/players-handbook.pdf"/>
     </xsl:template>
-    
+
     <!--nrg: creates the table of contents, its links, and populates with tooltip data-->
     <!--nrg: classes table of contents-->
-    <xsl:template match="div[@n='classes']/div" mode="toc">
+    <xsl:template match="div[@n = 'classes']/div" mode="toc">
         <xsl:variable name="currentDiv" as="element(div)" select="current()"/>
         <tr>
             <td>
                 <a class="toc" href="classes.html#{@n}" id="{lower-case(current()/@n)}">
                     <!--nrg: returns the id of each class with the first letter uppercased-->
-                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>
+                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"
+                    />
                 </a>
-                <p/> <!--nrg: doesn't work as a <br/> for some reason???-->
+                <p/>
+                <!--nrg: doesn't work as a <br/> for some reason???-->
                 <div class="content">
                     <table class="styled-table">
                         <tr>
                             <th>Tooltip</th>
-                            <th>Count (Total: <xsl:value-of select="descendant::rs => count()"/>)</th>
+                            <th>Count (Total: <xsl:value-of select="descendant::rs => count()"
+                                />)</th>
                         </tr>
-                        <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
-                            <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
+                        <xsl:for-each
+                            select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
+                            <xsl:sort
+                                select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"
+                                data-type="number" order="descending"/>
                             <tr>
                                 <td>
                                     <xsl:value-of select="lower-case(current())"/>
                                 </td>
                                 <td>
-                                    <xsl:value-of select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"/>
+                                    <xsl:value-of
+                                        select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"
+                                    />
                                 </td>
                             </tr>
                         </xsl:for-each>
@@ -178,31 +205,39 @@
             </td>
         </tr>
     </xsl:template>
-    
+
     <!--nrg: races table of contents-->
-    <xsl:template match="div[@n='races']/div" mode="toc">
+    <xsl:template match="div[@n = 'races']/div" mode="toc">
         <xsl:variable name="currentDiv" as="element(div)" select="current()"/>
         <tr>
             <td>
                 <a class="toc" href="races.html#{@n}" id="{lower-case(current()/@n)}">
                     <!--nrg: returns the id of each class with the first letter uppercased-->
-                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"/>
+                    <xsl:value-of select="concat(upper-case(substring(@n, 1, 1)), substring(@n, 2))"
+                    />
                 </a>
-                <p/> <!--nrg: doesn't work as a <br/> for some reason???-->
+                <p/>
+                <!--nrg: doesn't work as a <br/> for some reason???-->
                 <div class="content">
                     <table class="styled-table">
                         <tr>
                             <th>Tooltip</th>
-                            <th>Count (Total: <xsl:value-of select="descendant::rs => count()"/>)</th>
+                            <th>Count (Total: <xsl:value-of select="descendant::rs => count()"
+                                />)</th>
                         </tr>
-                        <xsl:for-each select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
-                            <xsl:sort select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()" data-type="number" order="descending"/>
+                        <xsl:for-each
+                            select="distinct-values(descendant::rs/text() ! normalize-space() ! lower-case(.))">
+                            <xsl:sort
+                                select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"
+                                data-type="number" order="descending"/>
                             <tr>
                                 <td>
                                     <xsl:value-of select="lower-case(current())"/>
                                 </td>
                                 <td>
-                                    <xsl:value-of select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"/>
+                                    <xsl:value-of
+                                        select="$currentDiv//rs[lower-case(normalize-space(text())) eq current()] => count()"
+                                    />
                                 </td>
                             </tr>
                         </xsl:for-each>
@@ -212,13 +247,13 @@
             </td>
         </tr>
     </xsl:template>
-    
+
     <!--nrg: these templates are specific to classes.html and races.html-->
     <!--nrg: separates page into a new <figure> for every <div>, each with its own title-->
-    <xsl:template match="div[@n='classes']" mode="classes">
+    <xsl:template match="div[@n = 'classes']" mode="classes">
         <xsl:apply-templates mode="#current"/>
     </xsl:template>
-    
+
     <xsl:template match="div" mode="classes">
         <figure>
             <div class="text-frame" id="{@n}">
@@ -228,11 +263,11 @@
             </div>
         </figure>
     </xsl:template>
-    
-    <xsl:template match="div[@n='races']" mode="races">
+
+    <xsl:template match="div[@n = 'races']" mode="races">
         <xsl:apply-templates mode="#current"/>
     </xsl:template>
-    
+
     <xsl:template match="div" mode="races">
         <figure>
             <div class="text-frame" id="{@n}">
@@ -242,7 +277,7 @@
             </div>
         </figure>
     </xsl:template>
-    
+
     <!-- nrg: changes TEI <label> to HTML <h1> for headers and adds Back to TOC-->
     <xsl:template match="label" mode="classes races">
         <h1>
@@ -250,7 +285,7 @@
         </h1>
         <a href="index.html#{parent::div/@n}">Back to TOC</a>
     </xsl:template>
-    
+
     <!--nrg: all of these are not specific to any one page, thus they require mode="#all"-->
     <!--nrg: adds in the body of the text -->
     <xsl:template match="p" mode="#all">
@@ -258,64 +293,64 @@
             <xsl:apply-templates/>
         </p>
     </xsl:template>
-    
+
     <!--nrg: wraps the tables with basic formatting-->
-    <xsl:template match="fs[@type='table']" mode="#all">
+    <xsl:template match="fs[@type = 'table']" mode="#all">
         <div class="table-scroll">
             <table class="styled-table">
                 <xsl:apply-templates/>
             </table>
         </div>
     </xsl:template>
-    
+
     <!--nrg: rows within the table-->
-    <xsl:template match="f[@name='row']" mode="#all">
+    <xsl:template match="f[@name = 'row']" mode="#all">
         <tr>
             <xsl:apply-templates/>
         </tr>
     </xsl:template>
-    
+
     <!--nrg: only the first row within the table, is a header-->
-    <xsl:template match="f[@name='row'][1]/fs/f[@name='col']" mode="#all">
+    <xsl:template match="f[@name = 'row'][1]/fs/f[@name = 'col']" mode="#all">
         <th>
             <xsl:apply-templates/>
         </th>
     </xsl:template>
-    
+
     <!--nrg: every other row in the table-->
-    <xsl:template match="f[@name='row'][position() gt 1]/fs/f[@name='col']" mode="#all">
+    <xsl:template match="f[@name = 'row'][position() gt 1]/fs/f[@name = 'col']" mode="#all">
         <td>
             <xsl:apply-templates/>
         </td>
     </xsl:template>
-    
+
     <!--nrg: changes TEI bolding to HTML bolding-->
-    <xsl:template match="emph[@rend='bold']" mode="#all">
+    <xsl:template match="emph[@rend = 'bold']" mode="#all">
         <strong>
             <xsl:apply-templates/>
         </strong>
     </xsl:template>
-    
+
     <!--nrg: changes TEI bolding to HTML bolding-->
-    <xsl:template match="emph[@rend='italics']" mode="#all">
+    <xsl:template match="emph[@rend = 'italics']" mode="#all">
         <span class="italic">
             <xsl:apply-templates/>
         </span>
     </xsl:template>
-    
+
     <!--nrg: changes TEI lists to HTML lists depending on their type-->
     <xsl:template match="list" mode="#all">
-        <xsl:if test="./@type='unordered'">
+        <xsl:if test="./@type = 'unordered'">
             <ul>
                 <xsl:apply-templates/>
             </ul>
         </xsl:if>
-        <xsl:if test="./@type='numeric'">
+        <xsl:if test="./@type = 'numeric'">
             <ol type="1" start="{./@n}">
                 <xsl:apply-templates/>
             </ol>
         </xsl:if>
-        <xsl:if test="./@type='alpha'">
+        <xsl:if test="./@type = 'alpha'">
             <ol type="a" start="{./@n}">
                 <xsl:apply-templates/>
             </ol>
@@ -326,25 +361,33 @@
             <xsl:apply-templates/>
         </li>
     </xsl:template>
-    
+
     <xsl:template match="rs" mode="#all">
         <!--nrg: This is the HTML structure of a tooltip-->
         <span class="{concat(current()/substring-after(current()/@type, '#'), ' tooltip-trigger')}">
-            <xsl:variable name="matchingGloss" as="element()?" select="$glossary//item/list/item[@xml:id = substring-after(current()/@ref, '#')]"/>
-            <a class="tooltip" href="content/players-handbook.pdf#page={$matchingGloss/(@n + 1)}"> <!--nrg: this links to the matching page in the handbook. will maybe get a dedicated page in the future -->
-                <xsl:apply-templates/> <!--nrg: matching string, text that contains the tooltip-->
-            </a> 
+            <xsl:variable name="matchingGloss" as="element()?"
+                select="$glossary//item/list/item[@xml:id = substring-after(current()/@ref, '#')]"/>
+            <a class="tooltip" href="content/players-handbook.pdf#page={$matchingGloss/(@n + 1)}">
+                <!--nrg: this links to the matching page in the handbook. will maybe get a dedicated page in the future -->
+                <xsl:apply-templates/>
+                <!--nrg: matching string, text that contains the tooltip-->
+            </a>
             <span class="tt-frame">
                 <span class="tt-cont">
-                    <xsl:value-of select="$matchingGloss/p[@ana = '#tto']"/><br/> <!--nrg: content of the tooltip-->
-                    <span class="tt-desc">
-                        Category: <xsl:value-of select="$glossary//list[@xml:id = substring-after(current()/@type, '#')]/../preceding-sibling::label[1]"/> | <!--nrg: category description-->
-                        Page: <xsl:value-of select="$matchingGloss/@n"/> | <!--nrg: page number(s) of tooltip text-->
-                        Coded by: <xsl:value-of select="$glossary//item/list/item[@xml:id = substring-after($matchingGloss/@resp, '#')]/preceding-sibling::label[1]"/><!--nrg: encoder info, should find in glossary later-->
+                    <xsl:value-of select="$matchingGloss/p[@ana = '#tto']"/>
+                    <br/>
+                    <!--nrg: content of the tooltip-->
+                    <span class="tt-desc"> Category: <xsl:value-of
+                            select="$glossary//list[@xml:id = substring-after(current()/@type, '#')]/../preceding-sibling::label[1]"
+                        /> | <!--nrg: category description--> Page: <xsl:value-of
+                            select="$matchingGloss/@n"/> |
+                        <!--nrg: page number(s) of tooltip text--> Coded by: <xsl:value-of
+                            select="$glossary//item/list/item[@xml:id = substring-after($matchingGloss/@resp, '#')]/preceding-sibling::label[1]"
+                        /><!--nrg: encoder info, should find in glossary later-->
                     </span>
                 </span>
             </span>
         </span>
     </xsl:template>
-    
+
 </xsl:stylesheet>
