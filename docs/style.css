@@ -149,6 +149,11 @@ span.class_desc{
     text-shadow: 0.5px 0.5px 2px #da8ff7;
 }
 
+span.race_desc {
+    color: #F28B68;
+    text-shadow: 0.5px 0.5px 2px #F28B68;
+}
+
 span.encoders {
     color: #F5F4BF;
     text-shadow: 0.5px 0.5px 2px #F5F4BF;

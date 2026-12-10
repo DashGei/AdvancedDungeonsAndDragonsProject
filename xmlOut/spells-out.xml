@@ -117,7 +117,7 @@
                      </f>
                      <!--nrg: will need to be annotated later-->
                      <f name="desc"> A fireball is an explosive burst of flame, which detonates with
-                        a low roar, and delivers damage proportionate to the <rs type="#char_build" ref="#level">level</rs> of the magic-user
+                        a low roar, and delivers damage proportionate to the <rs type="#char_build" ref="#level">level</rs> of the <rs type="#class_desc" ref="#magic-user">magic-user</rs>
                         who cast it, i.e. 1 six-sided die (d6) for each <rs type="#char_build" ref="#level">level</rs> of experience of the
                         spell caster. Exception: Magic fireball wands deliver 6 die fireballs (6d6),
                         magic staves with this capability deliver 8 die fireballs, and scroll spells
@@ -131,7 +131,7 @@
                         the fireball will melt soft metals such as gold, copper, silver, etc. Items
                         exposed to the spell's effects must be rolled for to determine if they are
                         affected. Items with a creature which makes its saving throw are considered
-                        as unaffected. The magic-user points his or her finger and speaks the range
+                        as unaffected. The <rs type="#class_desc" ref="#magic-user">magic-user</rs> points his or her finger and speaks the range
                         (distance and height) at which the fireball is to burst. A streak flashes
                         from the pointing digit and, unless it impacts upon a material body prior to
                         attaining the prescribed range, flowers into the fireball. If creatures fail

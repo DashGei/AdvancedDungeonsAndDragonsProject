@@ -336,7 +336,7 @@
                   </item>
                   <label>Fighter</label>
                   <item xml:id="fighter" resp="#wdg" n="22">
-                     <p n="1" ana="#tto">Fighters ore the strongest of characters in regards to
+                     <p n="1" ana="#tto">Fighters are the strongest of characters in regards to
                         sheer physical strength, and they are the best at hand-to-hand combat Any
                         sort of armor or weapon is usable by fighters. Fighters may be of any
                         alignment - good or evil, lawful or chaotic, or neutral.</p>
@@ -354,6 +354,88 @@
                   <item xml:id="ranger" resp="#wdg" n="25">
                      <p n="1" ana="#tto">Rangers are a sub-class of fighter who are adept at
                         woodcraft, tracking, scouting, and infiltration and spying.</p>
+                  </item>
+                  <label>Magic-user</label>
+                  <item xml:id="magic-user" resp="#nrg" n="25">
+                     <p n="1" ana="#tto">Magic-users draw upon arcane powers in order to exercise their
+                        profession. While they have mighty spells of offensive, defensive, and
+                        informational nature, magic-users are very weak in combat.</p>
+                  </item>
+               </list>
+            </item>
+            <label>Race Descriptions</label>
+            <item>
+               <list xml:id="race_desc" type="gloss">
+                  <label>Dwarf</label>
+                  <item xml:id="dwarf" resp="#nrg" n="15">
+                     <p n="1" ana="#tto">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                     </p>
+                  </item>
+                  <label>Dwarves</label>
+                  <item xml:id="dwarves" resp="#nrg" n="15">
+                     <p n="1" ana="#tto">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                     </p>
+                  </item>
+                  <label>Elf</label>
+                  <item xml:id="elf" resp="#nrg" n="16">
+                     <p n="1" ana="#tto">
+                        There are many sorts of elves... Elven player characters are always considered to be high elves, the most
+                        common sort of elf.
+                     </p>
+                  </item>
+                  <label>Elves</label>
+                  <item xml:id="elves" resp="#nrg" n="16">
+                     <p n="1" ana="#tto">
+                        There are many sorts of elves... Elven player characters are always considered to be high elves, the most
+                        common sort of elf.
+                     </p>
+                  </item>
+                  <label>Gnome</label>
+                  <item xml:id="gnome" resp="#nrg" n="16">
+                     <p n="1" ana="#tto">
+                        A gnome's preferred habitation is an area of rolling, rocky hills, well-
+                        wooded and uninhabited by humans.
+                     </p>
+                  </item>
+                  <label>Half-elf</label>
+                  <item xml:id="half-elf" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Half-elves do not form a race unto themselves, but rather they can be
+                        found amongst both elvenkind and men. 
+                     </p>
+                  </item>
+                  <label>Half-elves</label>
+                  <item xml:id="half-elves" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Half-elves do not form a race unto themselves, but rather they can be
+                        found amongst both elvenkind and men.
+                     </p>
+                  </item>
+                  <label>Halfling</label>
+                  <item xml:id="halfling" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Halflings are very much like small humans, thus their name. As player
+                        characters, it is assumed that any of the sub-races of the race of halflings
+                        can be considered as that of the halfling character in question.
+                     </p>
+                  </item>
+                  <label>Half-orc</label>
+                  <item xml:id="half-orc" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Orcs are fecund and create many cross-breeds, most of the offspring of
+                        such being typically orcish. However, some one-tenth of orc-human
+                        mongrels are sufficiently non-orcish to pass for human.
+                     </p>
+                  </item>
+                  <label>Human</label>
+                  <item xml:id="human" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Human characters are neither given penalties nor bonuses, as they are
+                        established as the norm upon which these subtractions or additions for
+                        racial stock are based
+                     </p>
                   </item>
                </list>
             </item>
