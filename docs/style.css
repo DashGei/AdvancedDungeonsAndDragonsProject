@@ -295,8 +295,9 @@ iframe {
 
 .styled-table {
     border-collapse: collapse;
-    width: 100%;
-    max-width: 100%;
+    width: auto;
+    min-width: 100%;
+    max-width: 200%;
     box-shadow: 0 5px 10px #312733;
     background-color: #46284dd5;
     color: #eaebe2;
