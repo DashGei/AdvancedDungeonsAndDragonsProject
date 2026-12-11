@@ -199,6 +199,26 @@
                         key to leadership. The following table expresses the facts regarding
                         charisma scores</p>
                   </item>
+                  <label>Common Tongue</label>
+                  <item xml:id="common_tongue" resp="#arr" n="34">
+                     <p n="1" ana="#tto">
+                        This language is spoken by all states in the central campaign area
+                     </p>
+                  </item>
+                  <label>Infravision</label>
+                  <item xml:id="infravision" resp="#arr" n="102">
+                     <p n="1" ana="#tto">
+                        The ability to see radiation in the infra-red spectrum, is an 
+                        ability possessed by most of the creatures dwelling below ground and 
+                        nocturnal animals.
+                     </p>
+                  </item>
+                  <label>Thieves' Cant</label>
+                  <item xml:id="thievescant" resp="#arr" n="27">
+                     <p n="1" ana="#tto">
+                        All thieves, regardless of alignment, have their own language 
+                     </p>
+                  </item>
                </list>
             </item>
             <label>Game Descriptions</label>
@@ -356,6 +376,26 @@
                      <p n="1" ana="#tto">Magic-users draw upon arcane powers in order to exercise their
                         profession. While they have mighty spells of offensive, defensive, and
                         informational nature, magic-users are very weak in combat.</p>
+                  </item>
+                  <label>Illusionist</label>
+                  <item xml:id="illusionist" resp="#arr" n="26">
+                     <p n="1" ana="#tto">Illusionists form a sub-class of magic-users, and in most respects they conform to
+                        the characteristics of the latter.</p>
+                  </item>
+                  <label>Thief</label>
+                  <item xml:id="thief" resp="#arr" n="26">
+                     <p n="1" ana="#tto">The profession of thief is not dishonorable, albeit is neither honorable nor
+                        highly respected in some quarters.</p>
+                  </item>
+                  <label>Assassin</label>
+                  <item xml:id="assassin" resp="#arr" n="28">
+                     <p n="1" ana="#tto">Assassins are a sub-class of the thieves, and they have the functions of the
+                        latter as well as their own.</p>
+                  </item>
+                  <label>Monk</label>
+                  <item xml:id="monk" resp="#arr" n="30">
+                     <p n="1" ana="#tto">Monks are monastic aesthetics who practice rigorous mental and physical training
+                        and discipline in order to become superior.</p>
                   </item>
                </list>
             </item>
@@ -606,34 +646,67 @@
                         common wealth.
                      </p>
                   </item>
+                  <label>Chaotic Evil</label>
+                  <item xml:id="chaoticevil" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        The major precepts of this alignment are freedom, 
+                        randomness, and woe. Laws and order, kindness, and good deeds are 
+                        disdained.
+                     </p>
+                  </item>
+                  <label>Chaotic Good</label>
+                  <item xml:id="chaoticgood" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        While creatures of this alignment view freedom and the 
+                        randomness of action as ultimate truths, they likewise place value on life 
+                        and the welfare of each individual. Respect for individualism is also great.
+                     </p>
+                  </item>
+                  <label>Chaotic Neutral</label>
+                  <item xml:id="chaoticneutral" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        Above respect for life and good, or disregard for life and 
+                        promotion of evil, the chaotic neutral places randomness and disorder.
+                     </p>
+                  </item>
+                  <label>Lawful Evil</label>
+                  <item xml:id="lawfulevil" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        Creatures of this alignment are great respecters of laws and 
+                        strict order, but life, beauty, truth, freedom and the like are held as 
+                        valueless, or at least scorned.
+                     </p>
+                  </item>
+                  <label>Lawful Neutral</label>
+                  <item xml:id="lawfulneutral" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        Those of this alignment view regulation as all-important, 
+                        taking a middle road betwixt evil and good. This is because the ultimate 
+                        harmony of the world -and the whole of the universe - is considered by 
+                        lawful neutral creatures to have its sole hope rest upon law and order.
+                     </p>
+                  </item>
+                  <label>Neutral Evil</label>
+                  <item xml:id="neutralevil" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        The neutral evil creature views law and chaos as unnecessary 
+                        considerations, for pure evil is all-in-all. Either might be used, but both are 
+                        disdained as foolish clutter useless in eventually bringing maximum 
+                        evilness to the world. 
+                     </p>
+                  </item>
+                  <label>Neutral Good</label>
+                  <item xml:id="neutralgood" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        Unlike those directly opposite them (neutral evil) in 
+                        alignment, creatures of neutral good believe that there must be some 
+                        regulation in combination with freedoms if the best is to be brought to the 
+                        world - the most beneficial conditions for living things in general and 
+                        intelligent creatures in particular. 
+                     </p>
+                  </item>
                </list> 
             </item>
-            <!--
-            <label>Language</label>
-            <item>
-               <list xml:id="common" type="gloss">
-                  <label>Common Tongue</label>
-                  <item xml:id="common_tongue" resp="#arr" n="34">
-                     <p n="1" ana="#tto">
-                        This language is spoken by all states in the central campaign area
-                     </p>
-                  </item>
-               </list>
-            </item>
-            <label>Abilities</label>
-            <item>
-               <list xml:id="abilities" type="gloss">
-                  <label>Infravision</label>
-                  <item xml:id="infravision" resp="#arr" n="102">
-                     <p n="1" ana="#tto">
-                        The ability to see radiation in the infra-red spectrum, is an 
-                        ability possessed by most of the creatures dwelling below ground and 
-                        nocturnal animals.
-                     </p>
-                  </item>
-               </list>
-            </item>
-            -->
             <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
             <item>
