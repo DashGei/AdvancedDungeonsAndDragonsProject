@@ -107,13 +107,13 @@
         <figure>
             <div class="text-frame" id="{@n}">
                 <!--nrg: uses content-cols if not the table of contents or handbook-->
-                <xsl:if test="not(current()/@n eq 'toc' or current()/@n eq 'handbook')">
+                <xsl:if test="not(current()/@n eq 'tocgfd' or current()/@n eq 'handbook')">
                     <div class="content-cols">
                         <xsl:apply-templates mode="#current"/>
                     </div>
                 </xsl:if>
                 <!--nrg: uses content instead of content-cols for the table of contents and handbook-->
-                <xsl:if test="current()/@n eq 'toc' or current()/@n eq 'handbook'">
+                <xsl:if test="current()/@n eq 'tocgfd' or current()/@n eq 'handbook'">
                     <div class="content">
                         <xsl:apply-templates mode="#current"/>
                     </div>
@@ -149,11 +149,19 @@
     <!--nrg: transforms the <figure type="toc"/> into the full table of contents for both classes and races-->
     <xsl:template mode="index" match="figure[@type = 'toc']">
         <table>
+            <tr>
+                <th><h1>Classes</h1></th>
+            </tr>
             <xsl:apply-templates mode="toc" select="//body/div[@n = 'classes']/div"/>
         </table>
+        <!--nrg: this split guarantees that content-cols will put the classes table on the left and the races on the right-->
         <table>
+            <tr>
+                <th><h1>Races</h1></th> <!--nrg: needs to be in the table so it doesn't get disjointed-->
+            </tr>
             <xsl:apply-templates mode="toc" select="//body/div[@n = 'races']/div"/>
         </table>
+        
     </xsl:template>
 
     <!--nrg: transforms the <figure type="handbook"/> into the iframe for the player's handbook-->

@@ -53,8 +53,8 @@
                </div>
                
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
-                  'content.xml', with the tool-tips being referenced from another TEI file,
-                  'glossary.xml'. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
+                  <span class="italic">content.xml</span>, with the tool-tips being referenced from another TEI file,
+                  <span class="italic">glossary.xml</span>. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
                
                <ul>
                   
@@ -136,7 +136,13 @@
                
                <p>This small section handles the entire code for transforming &lt;rs&gt; elements
                   into fully structured HTML tooltips. Once this XSLT is run over the modified XML
-                  file, the website is good to go!</p>
+                  file, the website is good to go! For reference, the HTML it spits out is pretty
+                  unreadable, which is the main advantage of using XSLT to avoid ever having to
+                  touch it! Here's what most of it looks like:</p>
+               
+               
+               <div class="centered"><img src="content/html-example.png"/></div>
+               
                </div>
          </div>
       </figure>
@@ -217,18 +223,23 @@
       
       <figure>
          <div class="text-frame" id="toc">
-            <div class="content">
+            <div class="content-cols">
                
                <div class="centered">
                   <h1>Table of Contents</h1>
                </div>
                
                <p> This label is created through an XSLT transformation that finds every section in
-                  'content.xml', counts how many of each unique tooltip there are, and creates this
+                  <span class="italic">content.xml</span>, counts how many of each unique tooltip there are, and creates this
                   table here. Clicking on a title will send you to the full, marked-up description
                   of the listed class or race. </p>
                
                <table>
+                  <tr>
+                     <th>
+                        <h1>Classes</h1>
+                     </th>
+                  </tr>
                   <tr>
                      <td><a class="toc" href="classes.html#magic-user" id="magic-user">Magic-user</a><p></p>
                         <div class="content">
@@ -833,6 +844,11 @@
                   </tr>
                </table>
                <table>
+                  <tr>
+                     <th>
+                        <h1>Races</h1>
+                     </th>
+                  </tr>
                   <tr>
                      <td><a class="toc" href="races.html#dwarves" id="dwarves">Dwarves</a><p></p>
                         <div class="content">
@@ -1548,9 +1564,8 @@
                      </strong>
                   </p>
                
-               <p>For this project, Rayne filled out information about races, some class information,
-                  some of the
-                  tooltips, and was a cutie patootie :3 </p>
+               <p>For this project, Rayne filled out information about races, some class
+                  information, some of the tooltips, and was a cutie patootie :3 </p>
                
                <p>
                   <strong>
@@ -1569,8 +1584,42 @@
       </figure>
       
       <figure>
+         <div class="text-frame" id="sources">
+            <div class="content-cols">
+               
+               <div class="centered">
+                  <h1>Sources</h1>
+               </div>
+               
+               <p>
+                  <a href="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
+                     Handbook itself</a>, from the Internet Archive</p>
+               
+               <p>
+                  <a href="https://www.transparenttextures.com/">Background image</a>, from
+                  transparenttextures.com</p>
+               
+               <p>
+                  <a href="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn">Title font</a> and <a href="https://fonts.google.com/specimen/Spectral">text font</a>, both from Google Fonts</p>
+               
+               <p>
+                  <a href="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</a>
+                  </p>
+               
+               
+               <div class="centered"><img src="content/sources.png"/></div>
+               
+               </div>
+         </div>
+      </figure>
+      
+      <figure>
          <div class="text-frame" id="ai-disclosure">
             <div class="content-cols">
+               
+               
+               <div class="centered"><img src="content/ai-disclosure.png"/></div>
+               
                
                <div class="centered">
                   <h1>AI Disclosure</h1>
@@ -1587,21 +1636,17 @@
                               Coded by: Nick Grundman</span></span></span></span> oversight and edits.</p>
                
                <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
-                  Adding the boiler-plate header and footers in htmlfier.xsl was also debugged with
+                  Adding the boiler-plate header and footers in <span class="italic">htmlfier.xsl</span> was also debugged with
                   the help of AI, but the rest of the XSLT in that file was entirely
                   hand-written.</p>
                
                <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us idTransform-analyze-string.xsl. We then
+                  project by writing and providing to us <span class="italic">idTransform-analyze-string.xsl</span>. We then
                   bastardized her work somewhat by using AI to add some stipulations on when it
                   should add the &lt;rs&gt; elements and a couple other minor changes.</p>
                
                <p>None of the XML for this project was in any written, spell-checked, formatted, or
                   otherwise processed by an AI.</p>
-               
-               
-               <div class="centered"><img src="content/ai-disclosure.png"/></div>
-               
                </div>
          </div>
       </figure>

@@ -54,7 +54,7 @@
       <body>
          <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index">
-            <div n="history" resp="#nrg">
+            <div n="history" resp="#wdg">
                <figure type="graphic">
                   <graphic url="content/essay.png"/>
                </figure>
@@ -71,8 +71,8 @@
             <div n="intro" resp="#nrg">
                <label>About The Project (techy version)</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
-                  'content.xml', with the tool-tips being referenced from another TEI file,
-                  'glossary.xml'. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
+                  <emph rend="italics">content.xml</emph>, with the tool-tips being referenced from another TEI file,
+                  <emph rend="italics">glossary.xml</emph>. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
                <list type="unordered">
                   <item>Handcode a simple, <rs type="#race_desc" ref="#human">human</rs>-readable <emph rend="bold">XML</emph> file
                      transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for
@@ -125,7 +125,12 @@
                </figure>
                <p>This small section handles the entire code for transforming &lt;rs&gt; elements
                   into fully structured HTML tooltips. Once this XSLT is run over the modified XML
-                  file, the website is good to go!</p>
+                  file, the website is good to go! For reference, the HTML it spits out is pretty
+                  unreadable, which is the main advantage of using XSLT to avoid ever having to
+                  touch it! Here's what most of it looks like:</p>
+               <figure type="graphic">
+                  <graphic url="content/html-example.png"/>
+               </figure>
             </div>
             <div n="analysis" resp="#nrg">
                <label>Analysis of the Text</label>
@@ -150,7 +155,7 @@
             <div n="toc" resp="#nrg">
                <label>Table of Contents</label>
                <p> This label is created through an XSLT transformation that finds every section in
-                  'content.xml', counts how many of each unique tooltip there are, and creates this
+                  <emph rend="italics">content.xml</emph>, counts how many of each unique tooltip there are, and creates this
                   table here. Clicking on a title will send you to the full, marked-up description
                   of the listed class or race. </p>
                <figure type="toc"/>
@@ -166,7 +171,7 @@
                <figure type="handbook"/>
                <!--nrg: location of the player's handbook-->
             </div>
-            <div n="coders" resp="#nrg">
+            <div n="coders">
                <figure type="graphic">
                   <graphic url="content/encoders.png"/>
                </figure>
@@ -181,8 +186,8 @@
                      <rs type="#encoders" ref="#arr">Rayne Robertson</rs>
                   </emph>
                </p>
-               <p>For this project, Rayne filled out information about races, some class information, some of the
-                  tooltips, and was a cutie patootie :3 </p>
+               <p>For this project, Rayne filled out information about races, some class
+                  information, some of the tooltips, and was a cutie patootie :3 </p>
                <p>
                   <emph rend="bold">
                      <rs type="#encoders" ref="#nrg">Nick Grundman</rs>
@@ -192,25 +197,42 @@
                   lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
                   of the basic organization on the home page, and got on everyone's nerves. </p>
             </div>
+            <div n="sources">
+               <label>Sources</label>
+               <p>
+                  <ref source="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
+                     Handbook itself</ref>, from the Internet Archive</p>
+               <p>
+                  <ref source="https://www.transparenttextures.com/">Background image</ref>, from
+                  transparenttextures.com</p>
+               <p>
+                  <ref source="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn">Title font</ref> and <ref source="https://fonts.google.com/specimen/Spectral">text font</ref>, both from Google Fonts</p>
+               <p>
+                  <ref source="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</ref>
+               </p>
+               <figure type="graphic">
+                  <graphic url="content/sources.png"/>
+               </figure>
+            </div>
             <div n="ai-disclosure" resp="#nrg">
+               <figure type="graphic">
+                  <graphic url="content/ai-disclosure.png"/>
+               </figure>
                <label>AI Disclosure</label>
                <p>For this project, AI was used in a limited manner, and only to help with certain
                   features. The broad ideas, planning, and final decisions were all our own
                   regardless of how much of the grunt work was done by an LLM. No files were written
                   entirely without <rs type="#race_desc" ref="#human">human</rs> oversight and edits.</p>
                <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
-                  Adding the boiler-plate header and footers in htmlfier.xsl was also debugged with
+                  Adding the boiler-plate header and footers in <emph rend="italics">htmlfier.xsl</emph> was also debugged with
                   the help of AI, but the rest of the XSLT in that file was entirely
                   hand-written.</p>
                <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us idTransform-analyze-string.xsl. We then
+                  project by writing and providing to us <emph rend="italics">idTransform-analyze-string.xsl</emph>. We then
                   bastardized her work somewhat by using AI to add some stipulations on when it
                   should add the &lt;rs&gt; elements and a couple other minor changes.</p>
                <p>None of the XML for this project was in any written, spell-checked, formatted, or
                   otherwise processed by an AI.</p>
-               <figure type="graphic">
-                  <graphic url="content/ai-disclosure.png"/>
-               </figure>
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="classes" in the htmlifier-->
@@ -4349,7 +4371,8 @@
                   value in treasure in order to finance construction of the place. He or she may
                   also retain sufficient funds thereafter to maintain such a place.</p>
                <p>
-                  <emph rend="italics">Note that monk followers require no support, upkeep, or pay of any sort.</emph>
+                  <emph rend="italics">Note that monk followers require no support, upkeep, or pay
+                     of any sort.</emph>
                </p>
             </div>
          </div>
