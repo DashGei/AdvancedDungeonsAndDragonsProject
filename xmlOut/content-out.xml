@@ -61,7 +61,7 @@
                </figure>
                <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
                most recent 5th edition, our project looks at its earliest* inception in <rs type="#game_desc" ref="#adnd">Advanced Dungeons &amp; Dragons</rs>.
-            </p>
+               </p>
                <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
                quickly acess the PDF version of the handbook by clicking on them.</p>
                <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
@@ -76,7 +76,7 @@
                unititiated with role playing games (RPGs), nowadays most systems encourage player creativity and
                expression, and telling a player no they may not use magic because of their character's <rs type="#race_desc" ref="#dwarven">dwarven</rs> lineage
                is discouraged.
-            </p>
+               </p>
                <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
             </div>
             <div n="intro" resp="#nrg">
@@ -90,7 +90,7 @@
                      tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
                      titles</item>
                   <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial
-                        <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each
+                     <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each
                      tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
                      This also allows us to easily scan for the number of tooltips in a section and
                      record it in the Table of Contents without sacrificing readability on our
@@ -109,7 +109,8 @@
                <p>Keep in mind, all of these images are mere snippets of the whole code of each
                   document. First, we start out with the grunt work. We transcribe the PDF into a
                   simple, hand-coded and easily-readable section of basic TEI with nothing but text
-                  formatting. Here's a short snippet from this very document, <emph rend="italics">content.xml</emph>:</p>
+                  formatting. Here's a short snippet from this very document, <emph rend="italics">content.xml</emph>:
+               </p>
                <figure type="graphic">
                   <graphic url="content/cleric-example.png"/>
                </figure>
@@ -192,6 +193,7 @@
                      <rs type="#encoders" ref="#wdg">Dash Geiser</rs>
                   </emph>
                </p>
+               <p>Dash did the CSS work, filled out class information, and completed some glossary terms, and made the JS for tooltips.</p>
                <p>
                   <emph rend="bold">
                      <rs type="#encoders" ref="#arr">Rayne Robertson</rs>
@@ -284,7 +286,8 @@
                   cleric has the ability to wear armor, carry effective weaponry, and engage in
                   hand-to-hand (melee) <rs type="#combat_desc" ref="#combat">combat</rs> with a reasonable chance of success. Another important
                   attribute of the cleric is the ability to turn away (or actually command into
-                  service) the <emph rend="italics">undead</emph> and less powerful <emph rend="italics">demons</emph> and <emph rend="italics">devils</emph>.</p>
+                  service) the <emph rend="italics">undead</emph> and less powerful <emph rend="italics">demons</emph> and <emph rend="italics">devils</emph>.
+               </p>
                <p>The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
                   demons and devils. are detailed in <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>; MONSTER
@@ -805,7 +808,7 @@
                   </emph>
                </label>
                <p>The druid is a sub-class of clerics. They are the only absolute neutrals (see
-                     <emph rend="bold">
+                  <emph rend="bold">
                      <rs type="#align_desc" ref="#alignment">ALIGNMENT</rs>
                   </emph>), viewing good and evil, law and chaos, as
                   balancing forces of nature which are necessary for the continuation of all things.
@@ -4818,7 +4821,7 @@
                   race. For example, let us suppose a player who has rolled a <rs type="#char_stats" ref="#cha">charisma</rs> score of 18
                   decides to have a <rs type="#race_desc" ref="#dwarven">dwarven</rs> character, thus reducing <rs type="#char_stats" ref="#cha">charisma</rs> score by 1 due to
                   racial characteristics. However, the highest score possible for a <rs type="#race_desc" ref="#dwarf">dwarf</rs> is 16 (see
-                     <emph rend="bold">CHARACTER ABILITIES, <rs type="#char_stats" ref="#cha">CHARISMA</rs> TABLE)</emph>, so the
+                  <emph rend="bold">CHARACTER ABILITIES, <rs type="#char_stats" ref="#cha">CHARISMA</rs> TABLE)</emph>, so the
                   character's <rs type="#char_stats" ref="#cha">charisma</rs> score is recorded as 16 (le), the parenthetical number being
                   the actual score rolled. With regard to non-dwarven henchmen, the character is
                   limited to a maximum of 8, but with regard to dwarves the character has a score of
@@ -4975,7 +4978,7 @@
                   of that class when operating as a <rs type="#class_desc" ref="#thief">thief</rs>. All earned experience is always divided
                   evenly between the classes of the multi-classed character, even though the
                   character is no longer able to gain levels in one or more of the classes. (See
-                     <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
+                  <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
                   more detailed information pertaining to <rs type="#race_desc" ref="#half-elven">half-elven</rs> characters operating within the
                   stated classes.) </p>
                <p>
@@ -5063,7 +5066,8 @@
                   non-orcish to pass for <rs type="#race_desc" ref="#human">human</rs>. Complete details of orcs and crossbreeds will be
                   found under the heading Orc in <emph rend="bold">
                      <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>,
-                     MONSTER MANUAL</emph>.</p>
+                     MONSTER MANUAL</emph>.
+               </p>
                <p>As it is assumed that player characters which are of half-orc race are within the
                   superior lo%, they have certain advantages. A half-orc character can become a
                   <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 4th <rs type="#char_build" ref="#level">level</rs>), a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 10th <rs type="#char_build" ref="#level">level</rs>), a <rs type="#class_desc" ref="#thief">thief</rs> (maximum
@@ -5258,7 +5262,8 @@
                   <item>
                      <emph rend="bold">N:</emph> N shows that the race is thought of <emph rend="italics">neutrally</emph>, although some suspicion will be evidenced. </item>
                   <item>
-                     <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. </item>
+                     <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. 
+                  </item>
                   <item>
                      <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics">hatred</emph> for the race in question. </item>
                </list>
@@ -5433,7 +5438,7 @@
                      class is major, sub-classes are shown with the first letter capitalized only.
                      The letter or letters appearing after each class indicate the <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.)
                      possibilities of each character class: <emph rend="bold">(A)</emph> means any,
-                        <emph rend="bold">(N)</emph> means <rs type="#align_desc" ref="#neutral">neutral</rs> only, <emph rend="bold">(LG)</emph> means <rs type="#align_desc" ref="#lawfulgood">lawful good</rs> only, <emph rend="bold">(G)</emph> means good
+                     <emph rend="bold">(N)</emph> means <rs type="#align_desc" ref="#neutral">neutral</rs> only, <emph rend="bold">(LG)</emph> means <rs type="#align_desc" ref="#lawfulgood">lawful good</rs> only, <emph rend="bold">(G)</emph> means good
                      only, <emph rend="bold">(N to E)</emph> means any <rs type="#align_desc" ref="#neutral">neutral</rs> to any evil
                      <rs type="#align_desc" ref="#alignment">alignment</rs>, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a <rs type="#class_desc" ref="#cleric">cleric</rs> cannot
                      be true <rs type="#align_desc" ref="#neutral">neutral</rs> unless of the <rs type="#class_desc" ref="#druid">druid</rs> subclass.</emph>
