@@ -295,7 +295,7 @@ iframe {
 
 .styled-table {
     border-collapse: collapse;
-    width: auto;
+    width: auto%;
     min-width: 100%;
     max-width: 200%;
     box-shadow: 0 5px 10px #312733;

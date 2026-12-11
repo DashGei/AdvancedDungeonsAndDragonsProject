@@ -55,21 +55,32 @@
          <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index">
             <div n="history" resp="#wdg">
+               <label>About AD&amp;D</label>
                <figure type="graphic">
                   <graphic url="content/essay.png"/>
                </figure>
-               <label>About The Project (literary version)</label>
-               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
-                  unresolved the game used to be versus now. Dash should write this
-                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
+               most recent 5th edition, our project looks at its earliest* inception in <rs type="#game_desc" ref="#adnd">Advanced Dungeons &amp; Dragons</rs>.
+            </p>
+               <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
+               quickly acess the PDF version of the handbook by clicking on them.</p>
+               <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
+               would be players to more quickly build characters.</p>
+               <p>And mind you, increasing the accessibility of this game is no joke, this game was at the forefront of RPG
+               design and culture for its time. This definitely shows up in the game's rules, which can be very
+               convoluted and arbitrary at points. One such point is with races and the restrictions it places on player
+               choice. Those unfamiliar with old-school RPGs might be surprised by races limiting the most impactful
+               choice one could make in D&amp;D, but
+               alongside other constraints surrounding character creation it was simply how the game was built. For
+               those
+               unititiated with role playing games (RPGs), nowadays most systems encourage player creativity and
+               expression, and telling a player no they may not use magic because of their character's <rs type="#race_desc" ref="#dwarven">dwarven</rs> lineage
+               is discouraged.
+            </p>
+               <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
             </div>
             <div n="intro" resp="#nrg">
-               <label>About The Project (techy version)</label>
+               <label>Encoding Decisions</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
                   <emph rend="italics">content.xml</emph>, with the tool-tips being referenced from another TEI file,
                   <emph rend="italics">glossary.xml</emph>. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
