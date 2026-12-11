@@ -3618,7 +3618,7 @@
                   grandmother must pay all remaining followers of the former head 1000 gold pieces
                   for each of their experience levels, destroy the old headquarters, and construct a
                   new one somewhere else.</p>
-               
+
                <p><emph rend="bold">ASSASSINS (THIEVES) TABLE</emph></p>
                <fs type="table">
                   <f name="row">
@@ -3751,13 +3751,588 @@
                   </f>
                </fs>
             </div>
-            
+
             <div n="monk">
                <label>
                   <emph rend="bold">The Monk</emph>
                </label>
-               
-               <p></p>
+
+               <p>The monk is the most unusual of all characters, the hardest to qualify for, and
+                  perhaps, the most deadly. That is why the class is given out of alphabetical order
+                  at the end of the section pertaining to character classes.</p>
+               <p>To be a monk a character must have the following minimum ability scores: strength
+                  15, wisdom 15, dexterity 15, and constitution 11. Monks never gain any experience
+                  points bonuses. Dexterity gives them no armor class adjustment. </p>
+               <p>Monks are monastic aesthetics who practice rigorous mental and physical training
+                  and discipline in order to become superior. Therefore they must always be lawful
+                  in alignment, although they can be evil, good, or neutral with respect to their
+                  approach to lawfulness. A monk who for any reason loses this lawful alignment
+                  loses all monk abilities and must begin again as a first level character.
+                  Non-player character monks will be aligned as follows: 50% lawful good, 35% lawful
+                  neutral, 15% lawful evil. </p>
+               <p>A brief study of CHARACTER CLASSES TABLES I and II will reveal that the monk
+                  appears to be quite weak, even considering that at the topmost level a monk can
+                  have 18, albeit four-sided, hit dice (an average of 45 hit points without
+                  constitution score additions, if any) and has a good selection of weapons to
+                  choose from. Monks have no spell ability, cannot wear armor or use a shield, and
+                  not even flaming ail is usable by them. This seems to make a weak character class
+                  indeed. But this impression is false, for monks have their own special attack and
+                  defense capabilities, certain other powers, and most of the abilities of the thief
+                  class and some clerical-type capabilities as well. So, while the class has
+                  drawbacks, it is very strong. </p>
+               <p>With respect to combat, monks attack on the same table as thieves. However, they
+                  add one-half of a hit point per level of experience to the amount of damage they
+                  score when they successfully attack an opponent with a weapon. This simulates
+                  their study and knowledge of weapons and anatomy. A 1st level monk scores x + % HP
+                  of damage, where x equals the damage done by the weapon used and HP equals the
+                  number of hit points of damage. A 2nd level monk does x + 1 when he or she scores
+                  a hit, a 3rd level x + 1 %, and so on all the way to Grand Master of Flowers who
+                  scores x + 8% HP damage. Monks of median level and above actually fight better
+                  without weapons, using their open hands, despite the weapon damage bonus they
+                  receive.</p>
+               <p>Open hand combat damage is shown on MONKS TABLE II below. In addition, the monk
+                  has a chance to stun, or even kill, an opponent. An opponent is stunned by a monk
+                  for 1-6 (d6) melee rounds if the score of the monk's "to hit" die score exceeds
+                  the minimum number required for a hit by 5 or more, i.e. if 15 is required, a
+                  score of 20 would indicate a stun. The "to hit" scores rolled by the monk are
+                  never modified by any strength ability bonuses. The chance to kill is a percentage
+                  which equals the armor class (AC) of the opponent, modified by the number of
+                  experience levels above seven which the monk has attained. AC -1 is a negative
+                  chance for killing, as an example, but a monk of 9th level (two above 7th) would
+                  allow a 1% chance of killing. Note that 1) the monk must score a hit, and 2) the
+                  hit must stun the opponent, and 3) the percentile dice score must be equal to or
+                  less than the armor class of the stunned opponent, modified by the monk's levels
+                  over 7th, in order to score a kill. </p>
+               <p>Open hand fighting also allows the monk multiple attacks at such time as the monk
+                  has attained the 4th or higher experience level.</p>
+               <p>Monks make saving throws on the table used by thieves, but they gain certain
+                  advantages: Non-magical missiles (arrows, bolts, bullets, thrown daggers, thrown
+                  javelins, thrown spears, etc.) which would normally hit can be dodged or knocked
+                  aside if the monk is able to make his or her saving throw against petrification
+                  for each such potential hit. In other respects, if a monk makes his or her saving
+                  throw against an attack farm, the monk will sustain no damage from the attack,
+                  even if the attack farm was a fireball, for instance. At 9th level (Master of the
+                  North Wind) or higher, a monk who fails to make his or her saving throw will still
+                  sustain but one-half the total potential damage which the attack form could
+                  deliver, if possible. That is, a fireball would do 50% of total damage, but the
+                  gaze of a basilisk would still petrify the monk. </p>
+               <p>At 1st level of experience, a monk is as likely to be surprised as any other
+                  character, i.e. 33 1/3%. This chance goes down to 32% at 2nd level, and it
+                  thereafter goes down 2% per level, so there is only a 30% chance of surprising a
+                  3rd level monk, 28% chance at 4th level, 26% chance at 5th level, etc. </p>
+               <p>Monks have the following thief abilities which they perform at identical level of
+                  experience to that of a thief, i.e. a 1st level monk performs as a 1st level
+                  thief, a 2nd level monk as a 2nd level thief, etc. The abilities are:</p>
+
+               <list type="numeric" n="1">
+                  <item>Open Locks</item>
+                  <item>Find/Remove Traps</item>
+                  <item>Move Silently</item>
+                  <item>Hide in Shadows</item>
+                  <item>Hear Noise</item>
+                  <item>Climb Walls</item>
+               </list>
+
+               <p>Although the chance of falling while climbing walls is the same as that of a thief
+                  of equal level, monks can escape taking damage as follows:</p>
+
+               <list type="unordered">
+                  <item> At 4th level (Disciple), a monk can fall up to 20' if he or she is within
+                     1' of a wall. </item>
+                  <item> At 6th level (Master), a monk can fall up to 30' if he or she is within 4'
+                     of a wall. </item>
+                  <item> At 13th level (Master of Winter), a monk can fall any distance if he or she
+                     is within 8' of a wall. </item>
+               </list>
+
+               <p>The monk must have an opportunity to periodically make contact with the wall
+                  during the descent. The wall is used by the monk to slow the fall so that no hit
+                  points of damage are sustained from the fall. Note that when reference to a wall
+                  is made, any similar surface, such as a tree trunk, cliff face, and the like, are
+                  equally useful to the monk. The other abilities of monks are shown on the <emph
+                     rend="bold">MONKS ABILITY TABLE</emph> below.</p>
+
+               <p><emph rend="bold">MONKS TABLE I. EXPERIENCE POINTS AND LEVELS</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience Level </f>
+                        <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col"> Level Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0-2,250 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Novice </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,251-4,750 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Initiate </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4,751-10,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Brother </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10,001-22,500 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Disciple </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 22,501-47,500 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Immaculate </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 47,501-98,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Master </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 98,001-200,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Superior Master </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 200,001-350,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Master of Dragons </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 350,001-500,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Master of the North Wind </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 500,001-700,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> Master of the West Wind </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 700,001-950,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> Master of the South Wind </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 950,001-1,250,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> Master of the East Wind </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,250,001-1,750,000 </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> Master of Winter </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,750,001-2,250,000 </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> Master of Autumn </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,250,001-2,750,000 </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 16 </f>
+                        <f name="col"> Master of Summer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,750,001-3,250,000 </f>
+                        <f name="col"> 16 </f>
+                        <f name="col"> 17 </f>
+                        <f name="col"> Master of Spring </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3,250,001 &amp; + </f>
+                        <f name="col"> 17 </f>
+                        <f name="col"> 18 </f>
+                        <f name="col"> Grand Master of Flowers </f>
+                     </fs>
+                  </f>
+               </fs>
+
+               <p><emph rend="bold">MONKS TABLE II. MONKS ABILITY TABLE</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Level Title </f>
+                        <f name="col"> Level </f>
+                        <f name="col"> Effective Armor Class </f>
+                        <f name="col"> Move </f>
+                        <f name="col"> Open Hand Attacks per Melee Round* </f>
+                        <f name="col"> Open Hand Damage </f>
+                        <f name="col"> Special Abilities </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Novice </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 15" </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1-3 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Initiate </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 16" </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1-4 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Brother </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 17" </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1-6 </f>
+                        <f name="col"> A </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Disciple </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 18" </f>
+                        <f name="col"> 5/4 </f>
+                        <f name="col"> 1-6 </f>
+                        <f name="col"> B </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Immaculate </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 19" </f>
+                        <f name="col"> 5/4 </f>
+                        <f name="col"> 2-7 </f>
+                        <f name="col"> C </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 20" </f>
+                        <f name="col"> 3/2 </f>
+                        <f name="col"> 2-8 </f>
+                        <f name="col"> D </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Superior Master </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 21" </f>
+                        <f name="col"> 3/2 </f>
+                        <f name="col"> 3-9 </f>
+                        <f name="col"> E </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of Dragons </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 22" </f>
+                        <f name="col"> 3/2 </f>
+                        <f name="col"> 2-12 </f>
+                        <f name="col"> F </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of the North Wind </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 23" </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3-12 </f>
+                        <f name="col"> G </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of West Wind </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 24" </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3-13 </f>
+                        <f name="col"> H </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of South Wind </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 25" </f>
+                        <f name="col"> 5/2 </f>
+                        <f name="col"> 4-13 </f>
+                        <f name="col"> I </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of East Wind </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 26" </f>
+                        <f name="col"> 5/2 </f>
+                        <f name="col"> 4-16 </f>
+                        <f name="col"> J </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of Winter </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 0 </f>
+                        <f name="col"> 27" </f>
+                        <f name="col"> 5/2 </f>
+                        <f name="col"> 5-17 </f>
+                        <f name="col"> K </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of Autumn </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> -1 </f>
+                        <f name="col"> 28" </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 5-20 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of Summer </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> -1 </f>
+                        <f name="col"> 29" </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 6-24 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Master of Spring </f>
+                        <f name="col"> 16 </f>
+                        <f name="col"> -2 </f>
+                        <f name="col"> 30" </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 5-30 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Grand Master of Flowers </f>
+                        <f name="col"> 17 </f>
+                        <f name="col"> -3 </f>
+                        <f name="col"> 32" </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 8-32 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p><emph rend="italics">*Listings with a slash indicate extra attacks after the
+                     appropriate number of rounds, i.e. 5/4 means 5 attacks per 4 rounds, with the
+                     additional attack coming at the end of the round sequence.</emph></p>
+
+               <p><emph rend="bold">Notes Regarding Special Abilities:</emph></p>
+               <p>Each special obility is designoted by a capital letter.</p>
+
+               <p><emph rend="bold">A</emph> - The ability to speak with animals as druids do which
+                  begins at 3rd level of experience.</p>
+               <p><emph rend="bold">B</emph> - The ability to mask the mind so that ESP has only a
+                  30% chance of success. This power begins at 4th level, and with each level of
+                  experience which the monk gains thereafter, the chance for success of ESPing the
+                  monk's thoughts drops by 2%, i.e. 28% chance of success on a 5th level monk, 26%
+                  on a 6th level, etc.</p>
+               <p><emph rend="bold">C</emph> - At 5th experience level a monk is not subject to
+                  diseases of any sort, nor is he ever affected by haste or slow spells. </p>
+               <p><emph rend="bold">D</emph> - The ability to use self-induced catalepsy to appear
+                  dead. This can be done perfectly, as the 6th (or higher) level monk is able to
+                  lower his or her body temperature and heart rate. The monk is able to maintain
+                  this state for twice the number of turns (10 minute periods) which equal his
+                  level, i.e. 12 turns at 6th level, 14 at 7th, etc.</p>
+               <p><emph rend="bold">E</emph> - At 7th level the monk gains the ability to heal
+                  damage on his or her body. The amount of damage which can be healed is 2- 5 hit
+                  points (d4 + l), and this amount increases by 1 hit point with each experience
+                  level gained thereafter, i.e. 3-6 HP at 8th level, 4-7 at 9th, etc. This may be
+                  done once per day.</p>
+               <p><emph rend="bold">F</emph> - The ability to speak with plants as druids do. This
+                  power is attained at 8th level.</p>
+               <p><emph rend="bold">G</emph> - Beguiling, charms, hypnosis, and suggestion spells
+                  have only a 50% chance of affecting a monk of the 9th level of experience. That
+                  is, the monk is 50% resistant to such magic. This resistance increases 5% per
+                  level thereafter, so that at 10th level such spells have but a 45% chance of
+                  affecting the monk, 40% at 11th level, and so on. Saving throws apply if
+                  resistance fails.</p>
+               <p><emph rend="bold">H</emph> - Telepathic and mind blast attacks (see <emph
+                     rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph>, Mind
+                  Flayer) upon a monk of 10th or higher level are made as if the character had an 18
+                  intelligence, due to the monk's mental discipline.</p>
+               <p><emph rend="bold">I</emph> - At 11th and higher levels of experience monks are not
+                  affected by poison of any type.</p>
+               <p><emph rend="bold">J</emph> - Geas and quest spells have no effect upon monks of
+                  12th or higher level.</p>
+               <p><emph rend="bold">K</emph> - The last ability gained, and perhaps the most
+                  terrible power, is that fabled attack which enables the monk to set up vibrations
+                  in the body of the victim, and the monk can then control such vibrations so as to
+                  cause death to occur when the monk stops them. Known as the "quivering palm", the
+                  monk merely touches his victim to set up the deadly vibrations. The victim can be
+                  virtually any creature. This power is limited as follows:</p>
+
+               <list type="numeric" n="1">
+                  <item>It can be attempted but once per week, and the monk must touch the intended
+                     victim within 3 melee rounds or the power is drained for one week. </item>
+                  <item>It has no affect on the undead or creatures which can be hit only by magical
+                     weaponry.</item>
+                  <item>The victim cannot have more hit dice than the monk using the power, and in
+                     any event, the total hit points of the victim cannot exceed those of the monk
+                     by more than 200%, or the power has no effect.</item>
+                  <item>The command to die (the control of the vibrations) must be given by the monk
+                     within a set time limit, or else the vibrations simply cease of their own
+                     accord and do no damage whatsoever. The time limit of death command is one day
+                     per level of experience the monk has gained at the time the power is
+                     used.</item>
+               </list>
+
+               <p>There are a number of strictures which monk characters must abide by. These
+                  restrictions apply to 1) armor and weapons, 2) treasure, 3) magic items usable, 4)
+                  strength ability adjustments, 5) henchmen, and 6) advancement in level, as
+                  follows:</p>
+
+               <list type="numeric" n="1">
+                  <item>Armor, as previously stated, cannot be worn. Weapons usable by monk
+                     characters are shown on <emph rend="bold">CHARACTER CLASSES TABLE II</emph>;
+                     weapons not listed cannot be used.</item>
+                  <item>Monks, much like paladins (q.v.), may not retain more than a small fraction
+                     of whatever treasure they gain. A monk may possess no more than two magic
+                     weapons and three other magic items (see 3 below) at any time. While monks may
+                     retain money sufficient for their modest needs, and to support their henchmen
+                     (see 5 below), all other treasure and excess magic items must be bestowed upon
+                     (non-player) religious institutions. (See also Followers hereafter.) </item>
+                  <item>Magic items usable by monks include all magical varieties of weapons listed
+                     (unless proscribed), rings, and those miscellaneous magic items which are
+                     usable by thieves. No other magic items of any sort may be employed by
+                     monks.</item>
+                  <item>Monks do not gain any bonuses, either with respect to increasing "to hit"
+                     probability or to increase hit points of damage, for strength ability. </item>
+                  <item>Until attaining the rank of Master, monks may not have any hirelings or
+                     henchmen at all. At 6th level of experience, monks may hire persons on a
+                     short-duration basis - for the duration of a single adventure only. At this
+                     level, they may also acquire up to two henchmen. Henchmen may be fighters (but
+                     not paladins nor rangers), thieves, or assassins. With each level of experience
+                     above the 6th which the monk attains, he or she may add one additional
+                     henchman, until the maximum number established by the monk's charisma score is
+                     reached. Monks will gain followers upon attaining 8th level; this is discussed
+                     hereafter. </item>
+                  <item>There can be only a limited number of monks above 7th level (Superior
+                     Master). There are three 8th level (Master of Dragons) and but one of each
+                     higher level. When a player character monk gains sufficient experience points
+                     to qualify him or her for 8th level, the commensurate abilities are attained
+                     only temporarily. The monk must find and defeat in single combat, hand-to-hand,
+                     without weapons or magic items, one of the 8th level monks - the White, the
+                     Green, or the Red. The same must be done at the ninth and higher levels. The
+                     loser of these combats loses enough experience points to place him or her at
+                     the lowest number possible to attain the level just beneath the new level. The
+                     monk character will know where to locate the higher level monks; and he or she
+                     must proceed immediately to do combat or else lose experience points equal to
+                     the number which will place him or her at the lowest number possible to have
+                     attained the level just beneath that of the monk he or she should have sought
+                     out but did not. That is, the player character drops to 7th level in the above
+                     case and must then work upwards once again.</item>
+               </list>
+
+               <p><emph rend="italics">Followers:</emph> When a monk player character attains the
+                  8th level of experience, he or she will gain a number of monks as followers upon
+                  defeating the monk which held the 8th level position that the player character has
+                  now gotten. He or she will attract from 2-5 1st level monks if the player
+                  character has a monastery or monastery-like building to use as a headquarters.
+                  These followers may be worked upwards in levels of experience. The player
+                  character will attract 1 or 2 additional monks of 1st level for each additional
+                  level of experience the player gains.</p>
+               <p>While followers of a monk are as loyal as his or her other henchmen, they
+                  automatically leave service when they attain the level of Superior Master
+                  (7th).</p>
+               <p>All followers will be of the exact same alignment as the monk player character. If
+                  he or she changes alignment, the current followers will desert, but new ones can
+                  still be gained by advancement in level. </p>
+               <p>The monastery or monastery-like headquarters of the monk can be that of the
+                  character he or she defeated to attain 8th or higher level, or it can be a
+                  building specially constructed by the monk player character after attaining 8th or
+                  higher level. In the latter case, the monk may retain up to 250,000 gold pieces
+                  value in treasure in order to finance construction of the place. He or she may
+                  also retain sufficient funds thereafter to maintain such a place.</p>
+               <p><emph rend="italics">Note that monk followers require no support, upkeep, or pay of any sort.</emph></p>
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
