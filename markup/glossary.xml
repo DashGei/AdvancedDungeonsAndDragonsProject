@@ -44,7 +44,7 @@
                   </item>
                   <label>Rayne Robertson</label>
                   <item xml:id="arr">
-                     <p n="1" ana="#tto"> Miss Robertson should fill this in herself </p>
+                     <p n="1" ana="#tto"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on track to graduate in the fall of 2027. For this project, Rayne wrote about the races and race tables, some of the race tooltips, and was a cutie patootie :3 </p>
                   </item>
                   <label>Nick Grundman</label>
                   <item xml:id="nrg" resp="#nrg" n="0">
@@ -378,6 +378,12 @@
                         The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
                      </p>
                   </item>
+                  <label>Dwarven</label>
+                  <item xml:id="dwarven" resp="#arr" n="15">
+                     <p n="1" ana="#tto">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                     </p>
+                  </item>
                   <label>Elf</label>
                   <item xml:id="elf" resp="#nrg" n="16">
                      <p n="1" ana="#tto">
@@ -392,8 +398,22 @@
                         common sort of elf.
                      </p>
                   </item>
+                  <label>Elven</label>
+                  <item xml:id="elven" resp="#arr" n="16">
+                     <p n="1" ana="#tto">
+                        There are many sorts of elves... Elven player characters are always considered to be high elves, the most
+                        common sort of elf.
+                     </p>
+                  </item>
                   <label>Gnome</label>
                   <item xml:id="gnome" resp="#nrg" n="16">
+                     <p n="1" ana="#tto">
+                        A gnome's preferred habitation is an area of rolling, rocky hills, well-
+                        wooded and uninhabited by humans.
+                     </p>
+                  </item>
+                  <label>Gnomes</label>
+                  <item xml:id="gnomes" resp="#arr" n="16">
                      <p n="1" ana="#tto">
                         A gnome's preferred habitation is an area of rolling, rocky hills, well-
                         wooded and uninhabited by humans.
@@ -413,8 +433,23 @@
                         found amongst both elvenkind and men.
                      </p>
                   </item>
+                  <label>Half-elven</label>
+                  <item xml:id="half-elven" resp="#arr" n="17">
+                     <p n="1" ana="#tto">
+                        Half-elves do not form a race unto themselves, but rather they can be
+                        found amongst both elvenkind and men.
+                     </p>
+                  </item>
                   <label>Halfling</label>
                   <item xml:id="halfling" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Halflings are very much like small humans, thus their name. As player
+                        characters, it is assumed that any of the sub-races of the race of halflings
+                        can be considered as that of the halfling character in question.
+                     </p>
+                  </item>
+                  <label>Halflings</label>
+                  <item xml:id="halflings" resp="#arr" n="17">
                      <p n="1" ana="#tto">
                         Halflings are very much like small humans, thus their name. As player
                         characters, it is assumed that any of the sub-races of the race of halflings
@@ -429,8 +464,24 @@
                         mongrels are sufficiently non-orcish to pass for human.
                      </p>
                   </item>
+                  <label>Half-orcs</label>
+                  <item xml:id="half-orcs" resp="#arr" n="17">
+                     <p n="1" ana="#tto">
+                        Orcs are fecund and create many cross-breeds, most of the offspring of
+                        such being typically orcish. However, some one-tenth of orc-human
+                        mongrels are sufficiently non-orcish to pass for human.
+                     </p>
+                  </item>
                   <label>Human</label>
                   <item xml:id="human" resp="#nrg" n="17">
+                     <p n="1" ana="#tto">
+                        Human characters are neither given penalties nor bonuses, as they are
+                        established as the norm upon which these subtractions or additions for
+                        racial stock are based
+                     </p>
+                  </item>
+                  <label>Humans</label>
+                  <item xml:id="humans" resp="#arr" n="17">
                      <p n="1" ana="#tto">
                         Human characters are neither given penalties nor bonuses, as they are
                         established as the norm upon which these subtractions or additions for
