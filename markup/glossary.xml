@@ -586,6 +586,32 @@
                   </item>
                </list>
             </item>
+            <label>Alignment Descriptions</label>
+            <!--arr: only added the ones that are in content.xml -->
+            <item>
+               <list xml:id="align_desc" type="gloss">
+                  <label>Dwarf</label>
+                  <item xml:id="allignment" resp="#arr" n="15">
+                     <p n="1" ana="#tto">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                     </p>
+                  </item>
+                  <label>Neutral</label>
+                  <item xml:id="neutral" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        Neutral looks upon all other alignments as facets of the system of things. Thus, each aspect - evil and good, chaos and law - of things must be retained in balance to maintain the status quo.
+                     </p>
+                  </item>
+                  <label>Lawful Good</label>
+                  <item xml:id="lawfulgood" resp="#arr" n="33">
+                     <p n="1" ana="#tto">
+                        While as strict in their prosecution of law and order, 
+                        characters of lawful good alignment follow these precepts to improve the 
+                        common wealth.
+                     </p>
+                  </item>
+               </list> 
+            </item>
             <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
             <item>
