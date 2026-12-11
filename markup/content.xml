@@ -37,7 +37,7 @@
          <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index">
             <div n="intro" resp="#nrg">
-               <label>About The Project</label>
+               <label>About The Project (techy version)</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
                   'content.xml', with the tool-tips being referenced from another TEI file,
                   'glossary.xml'. The transformation from PDF -> TEI -> HTML is as follows:</p>
@@ -60,23 +60,11 @@
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
-            <div n="coders" resp="#nrg">
-               <figure type="graphic">
-                  <graphic url="content/encoders.png"/>
-               </figure>
-               <label>About The Encoders</label>
-               <p><emph rend="bold">Dash Geiser</emph></p>
-               <p><emph rend="bold">Rayne Robertson</emph></p>
-               <p><emph rend="bold">Nick Grundman</emph></p>
-               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-                  officia deserunt mollit anim id est laborum.</p>
-            </div>
             <div n="history" resp="#nrg">
-               <label>About AD&amp;D</label>
+               <figure type="graphic">
+                  <graphic url="content/essay.png"/>
+               </figure>
+               <label>About AD&amp;D (literary version)</label>
                <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
                   unresolved the game used to be versus now. Dash should write this
                   !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
@@ -85,14 +73,65 @@
                   commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
                   cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
                   proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+            </div>
+            <div n="coders" resp="#nrg">
+
+               <label>About The Encoders</label>
+               <p><emph rend="bold">Dash Geiser</emph></p>
+               <p><emph rend="bold">Rayne Robertson</emph></p>
+               <p>For this project, Rayne wrote about the races and race tables, some of the
+                  tooltips, and was a cutie patootie :3 </p>
+               <p><emph rend="bold">Nick Grundman</emph></p>
+               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
+                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
+                  of the basic organization on the home page, and got on everyone's nerves. </p>
                <figure type="graphic">
-                  <graphic url="content/essay.png"/>
+                  <graphic url="content/encoders.png"/>
                </figure>
             </div>
-            <div n="analysis" resp="#nrg">
+            <div n="code-view" resp="#nrg">
+               <label>Project Code</label>
                <figure type="graphic">
-                  <graphic url="content/analysis.png"/>
+                  <graphic url="content/code-view.png"/>
                </figure>
+               <p>Keep in mind, all of these images are mere snippets of the whole code of each
+                  document. First, we start out with the grunt work. We transcribe the PDF into a
+                  simple, hand-coded and easily-readable section of basic TEI with nothing but text
+                  formatting. Here's a short snippet from this very document, <emph rend="italic"
+                     >content.xml</emph>:</p>
+               <figure type="graphic">
+                  <graphic url="content/cleric-example.png"/>
+               </figure>
+               <p>Next, we need to get tooltips on that code. The file for us now is <emph
+                     rend="italic">idTransform-analyze-string.xsl</emph>, shown here: </p>
+               <figure type="graphic">
+                  <graphic url="content/analyze-string-example.png"/>
+               </figure>
+               <p>which searches through all of the text letter-by-letter to see if it matches any
+                  of the xml:ids in our glossary file, <emph rend="italic">glossary.xml</emph>, and
+                  adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
+                  existing structure of the document. The glossary looks like this:</p>
+               <figure type="graphic">
+                  <graphic url="content/glossary-example.png"/>
+               </figure>
+               <p>We originally planned (and haven't yet written off!) for there to be an option to
+                  expand the tooltip if you wanted more data, so these earlier tooltips all have
+                  multiple numbered &lt;p&gt; elements despite only the first being used for
+                  now.</p>
+               <p>The final step in this process is to send the modified XML file, <emph
+                     rend="italic">content-out.xml</emph>, through <emph rend="italic"
+                     >htmlifier.xsl</emph>, which processes every single TEI element and transforms
+                  all of it into well-formed HTML across three separate pages. Here's what it looks
+                  like:</p>
+               <figure type="graphic">
+                  <graphic url="content/htmlifier-example.png"/>
+               </figure>
+               <p>This small section handles the entire code for transforming &lt;rs&gt; elements
+                  into fully structured HTML tooltips. Once this XSLT is run over the modified XML
+                  file, the website is good to go!</p>
+            </div>
+            <div n="analysis" resp="#nrg">
                <label>Analysis of the Text</label>
                <p>Using XSLT, we were able to count the number of tooltips in each section of both
                   races and classes and organize them in the Table of Contents below. Some
@@ -103,7 +142,11 @@
                   irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
                   pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
                   officia deserunt mollit anim id est laborum.</p>
+               <figure type="graphic">
+                  <graphic url="content/analysis.png"/>
+               </figure>
             </div>
+
             <div n="toc" resp="#nrg">
                <label>Table of Contents</label>
                <p> This label is created through an XSLT transformation that finds every section in
@@ -126,15 +169,19 @@
             <div n="ai-disclosure" resp="#nrg">
                <label>AI Disclosure</label>
                <p>For this project, AI was used in a limited manner, and only to help with certain
-                  features.</p>
+                  features. The broad ideas, planning, and final decisions were all our own
+                  regardless of how much of the grunt work was done by an LLM. No files were written
+                  entirely without human oversight and edits.</p>
                <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
-                  Adding the boiler-plate header and footers in htmlfier.xslt was also debugged with
+                  Adding the boiler-plate header and footers in htmlfier.xsl was also debugged with
                   the help of AI, but the rest of the XSLT in that file was entirely
                   hand-written.</p>
                <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us idTransform-analyze-string.xsl.</p>
-               <p> None of the XML for this project was in any written, spell-checked, formatted, or
-                  otherwise processed by an AI. </p>
+                  project by writing and providing to us idTransform-analyze-string.xsl. We then
+                  bastardized her work somewhat by using AI to add some stipulations on when it
+                  should add the &lt;rs&gt; elements and a couple other minor changes.</p>
+               <p>None of the XML for this project was in any written, spell-checked, formatted, or
+                  otherwise processed by an AI.</p>
                <figure type="graphic">
                   <graphic url="content/ai-disclosure.png"/>
                </figure>
@@ -2109,7 +2156,7 @@
                <p>325,000 experience points per level for each additional level above the12th</p>
                <p>Rangers gain 2 h.p. per level after the 10th.</p>
             </div>
-            
+
             <div n="illusionist">
                <label>
                   <emph rend="bold">The Illusionist</emph>
@@ -2141,15 +2188,14 @@
                      characters, crystal balls (but not with any added powers), all robes (excluding
                      robe of the arch-rnogi), and books and similar written works readable by
                      magic-users</item>
-                  <item>artifacts which are not proscribed items with respect to 
-                     illusionists (such as armor, swords, axes, etc.)</item>
+                  <item>artifacts which are not proscribed items with respect to illusionists (such
+                     as armor, swords, axes, etc.)</item>
                   <item>Magic daggers</item>
                </list>
-               <p>Illusionists are capable of manufacturing those magical items which create 
-                  or sustain illusion. They may do so at 10th level (Illusionist) and above; this 
-                  is done in much the same manner in which regular magic-users create 
-                  magic items. </p>
-               
+               <p>Illusionists are capable of manufacturing those magical items which create or
+                  sustain illusion. They may do so at 10th level (Illusionist) and above; this is
+                  done in much the same manner in which regular magic-users create magic items. </p>
+
                <p><emph rend="bold">ILLUSIONIST (MAGIC-USERS) TABLE I.</emph></p>
                <fs type="table">
                   <f name="row">
@@ -2257,10 +2303,12 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">220,000 experience points per level of experience beyond the 12th</emph></p>
+               <p><emph rend="italics">220,000 experience points per level of experience beyond the
+                     12th</emph></p>
                <p><emph rend="italics">Illusionists gain 1 h.p. per level after the 10th</emph></p>
-               
-               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS (MAGIC-USERS)</emph></p>
+
+               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS
+                     (MAGIC-USERS)</emph></p>
                <fs type="table">
                   <f name="row">
                      <fs>

@@ -55,7 +55,7 @@
          <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index">
             <div n="intro" resp="#nrg">
-               <label>About The Project</label>
+               <label>About The Project (techy version)</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
                   'content.xml', with the tool-tips being referenced from another TEI file,
                   'glossary.xml'. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
@@ -76,10 +76,21 @@
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
-            <div n="coders" resp="#nrg">
+            <div n="history" resp="#nrg">
                <figure type="graphic">
-                  <graphic url="content/encoders.png"/>
+                  <graphic url="content/essay.png"/>
                </figure>
+               <label>About AD&amp;D (literary version)</label>
+               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
+                  unresolved the game used to be versus now. Dash should write this
+                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
+                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
+            <div n="coders" resp="#nrg">
                <label>About The Encoders</label>
                <p>
                   <emph rend="bold">
@@ -91,36 +102,58 @@
                      <rs type="#encoders" ref="#arr">Rayne Robertson</rs>
                   </emph>
                </p>
+               <p>For this project, Rayne wrote about the races and race tables, some of the
+                  tooltips, and was a cutie patootie :3 </p>
                <p>
                   <emph rend="bold">
                      <rs type="#encoders" ref="#nrg">Nick Grundman</rs>
                   </emph>
                </p>
-               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-                  officia deserunt mollit anim id est laborum.</p>
-            </div>
-            <div n="history" resp="#nrg">
-               <label>About AD&amp;D</label>
-               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
-                  unresolved the game used to be versus now. Dash should write this
-                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
+                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
+                  of the basic organization on the home page, and got on everyone's nerves. </p>
                <figure type="graphic">
-                  <graphic url="content/essay.png"/>
+                  <graphic url="content/encoders.png"/>
                </figure>
+            </div>
+            <div n="code-view" resp="#nrg">
+               <label>Project Code</label>
+               <figure type="graphic">
+                  <graphic url="content/code-view.png"/>
+               </figure>
+               <p>Keep in mind, all of these images are mere snippets of the whole code of each
+                  document. First, we start out with the grunt work. We transcribe the PDF into a
+                  simple, hand-coded and easily-readable section of basic TEI with nothing but text
+                  formatting. Here's a short snippet from this very document, <emph rend="italic">content.xml</emph>:</p>
+               <figure type="graphic">
+                  <graphic url="content/cleric-example.png"/>
+               </figure>
+               <p>Next, we need to get tooltips on that code. The file for us now is <emph rend="italic">idTransform-analyze-string.xsl</emph>, shown here: </p>
+               <figure type="graphic">
+                  <graphic url="content/analyze-string-example.png"/>
+               </figure>
+               <p>which searches through all of the text letter-by-letter to see if it matches any
+                  of the xml:ids in our glossary file, <emph rend="italic">glossary.xml</emph>, and
+                  adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
+                  existing structure of the document. The glossary looks like this:</p>
+               <figure type="graphic">
+                  <graphic url="content/glossary-example.png"/>
+               </figure>
+               <p>We originally planned (and haven't yet written off!) for there to be an option to
+                  expand the tooltip if you wanted more data, so these earlier tooltips all have
+                  multiple numbered &lt;p&gt; elements despite only the first being used for
+                  now.</p>
+               <p>The final step in this process is to send the modified XML file, <emph rend="italic">content-out.xml</emph>, through <emph rend="italic">htmlifier.xsl</emph>, which processes every single TEI element and transforms
+                  all of it into well-formed HTML across three separate pages. Here's what it looks
+                  like:</p>
+               <figure type="graphic">
+                  <graphic url="content/htmlifier-example.png"/>
+               </figure>
+               <p>This small section handles the entire code for transforming &lt;rs&gt; elements
+                  into fully structured HTML tooltips. Once this XSLT is run over the modified XML
+                  file, the website is good to go!</p>
             </div>
             <div n="analysis" resp="#nrg">
-               <figure type="graphic">
-                  <graphic url="content/analysis.png"/>
-               </figure>
                <label>Analysis of the Text</label>
                <p>Using XSLT, we were able to count the number of tooltips in each section of both
                   races and classes and organize them in the Table of Contents below. Some
@@ -131,6 +164,9 @@
                   irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
                   pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
                   officia deserunt mollit anim id est laborum.</p>
+               <figure type="graphic">
+                  <graphic url="content/analysis.png"/>
+               </figure>
             </div>
             <div n="toc" resp="#nrg">
                <label>Table of Contents</label>
@@ -154,16 +190,19 @@
             <div n="ai-disclosure" resp="#nrg">
                <label>AI Disclosure</label>
                <p>For this project, AI was used in a limited manner, and only to help with certain
-                  features.</p>
-               <p>The Javascript code that keeps the tooltips on the page was mostly
-                  written by AI. Adding the boiler-plate header and footers in htmlfier.xslt was
-                  also debugged with the help of AI, but the rest of the XSLT in that file was
-                  entirely hand-written.</p>
+                  features. The broad ideas, planning, and final decisions were all our own
+                  regardless of how much of the grunt work was done by an LLM. No files were written
+                  entirely without <rs type="#race_desc" ref="#human">human</rs> oversight and edits.</p>
+               <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
+                  Adding the boiler-plate header and footers in htmlfier.xsl was also debugged with
+                  the help of AI, but the rest of the XSLT in that file was entirely
+                  hand-written.</p>
                <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us idTransform-analyze-string.xsl.</p>
-               <p>
-                  None of the XML for this project was in any written, spell-checked, formatted, or otherwise processed by an AI.
-               </p>
+                  project by writing and providing to us idTransform-analyze-string.xsl. We then
+                  bastardized her work somewhat by using AI to add some stipulations on when it
+                  should add the &lt;rs&gt; elements and a couple other minor changes.</p>
+               <p>None of the XML for this project was in any written, spell-checked, formatted, or
+                  otherwise processed by an AI.</p>
                <figure type="graphic">
                   <graphic url="content/ai-disclosure.png"/>
                </figure>
@@ -2084,6 +2123,497 @@
                <p>325,000 experience points per <rs type="#char_build" ref="#level">level</rs> for each additional <rs type="#char_build" ref="#level">level</rs> above the12th</p>
                <p>Rangers gain 2 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 10th.</p>
             </div>
+            <div n="illusionist">
+               <label>
+                  <emph rend="bold">The Illusionist</emph>
+               </label>
+               <p>Illusionists form a sub-class of magic-users, and in most respects they conform to
+                  the characteristics of the latter. To be an illusionist, a character must have a
+                  minimum <rs type="#char_stats" ref="#int">intelligence</rs> of 15 and a minimum <rs type="#char_stats" ref="#dex">dexterity</rs> of 16 (a high manual <rs type="#char_stats" ref="#dex">dexterity</rs>
+                  is required in casting of the spells used by this class). An important difference
+                  between illusionists and magic-users is that the former do not gain any experience
+                  bonus for having high scores in their required abilities of <rs type="#char_stats" ref="#int">intelligence</rs> and
+                  <rs type="#char_stats" ref="#dex">dexterity</rs>.</p>
+               <p>While being equal, or even slightly inferior, to normal magic-users in most
+                  respects, illusionists have different and highly effective spells to employ. A
+                  perusal of the number and types of spells usable by illusionists (see <emph rend="bold">CHARACTER SPELLS)</emph> will reveal that they are at least as
+                  powerful as normal magic-users and possibly slightly more potent at very high
+                  levels. The power of illusionists due to their spells is offset, however, by the
+                  limitations placed upon the magic items they can use. The magical items usable by
+                  illusionist class characters are enumerated below:</p>
+               <list type="unordered">
+                  <item> All potions not restricted to fighters only</item>
+                  <item>Illusionist scrolls and <rs type="#class_desc" ref="#magic-user">magic-user</rs> scrolls which contain spells usable by
+                     illusionists </item>
+                  <item>All rings</item>
+                  <item>Rod of cancellation, staff of striking, and wands of enemy detection, fear,
+                     illusion, magic detection, metal 8 mineral detection, secret door 8 trap
+                     detection, wonder miscellaneous magic items usable by every class of
+                     characters, crystal balls (but not with any added powers), all robes (excluding
+                     robe of the arch-rnogi), and books and similar written works readable by
+                     magic-users</item>
+                  <item>artifacts which are not proscribed items with respect to illusionists (such
+                     as armor, swords, axes, etc.)</item>
+                  <item>Magic daggers</item>
+               </list>
+               <p>Illusionists are capable of manufacturing those magical items which create or
+                  sustain illusion. They may do so at 10th <rs type="#char_build" ref="#level">level</rs> (Illusionist) and above; this is
+                  done in much the same manner in which regular magic-users create magic items. </p>
+               <p>
+                  <emph rend="bold">ILLUSIONIST (MAGIC-USERS) TABLE I.</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience <rs type="#char_build" ref="#level">Level</rs>
+                        </f>
+                        <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col">
+                           <rs type="#char_build" ref="#level">Level</rs> Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0-2,250 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> Prestidigitator </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,251-4,500 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Minor Trickster </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4,501-9,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Trickster </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 9,001-18,000 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Master Trickster </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 18,001-35,000 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Cabalist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 35,001-60,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Visionist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 60,001-95,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Phantasmist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 95,001-145,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Apparitionist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 145,001-220,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Spellbinder </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 220,001-440,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Illusionist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 440,001-660,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 10+1 </f>
+                        <f name="col"> Illusionist (11th <rs type="#char_build" ref="#level">level</rs>) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 660,001-880,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 10+2 </f>
+                        <f name="col"> Illusionist (12th <rs type="#char_build" ref="#level">level</rs>) </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>
+                  <emph rend="italics">220,000 experience points per <rs type="#char_build" ref="#level">level</rs> of experience beyond the
+                     12th</emph>
+               </p>
+               <p>
+                  <emph rend="italics">Illusionists gain 1 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 10th</emph>
+               </p>
+               <p>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs> - ILLUSIONISTS
+                     (MAGIC-USERS)</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Illusionists <rs type="#char_build" ref="#level">Level</rs>
+                        </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 7 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 16 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 17 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 18 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 19 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 20 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 21 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 22 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 23 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 24 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 25 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 26 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                     </fs>
+                  </f>
+               </fs>
+            </div>
+            <div n="thief">
+               <label>
+                  <emph rend="bold">The Thief</emph>
+               </label>
+            </div>
          </div>
          <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
          <div n="races">
@@ -2095,8 +2625,8 @@
                </label>
                <p>The race of dwarves typically dwells in hilly or mountainous regions. For details
                   of the race in general the reader is referred to <emph rend="bold">ADVANCED
-                     DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
-                  and their cousins the "mountain dwarves" can be considered.</p>
+                     DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph> As player characters, both
+                  dwarves and their cousins the "mountain dwarves" can be considered.</p>
                <p>A character of the <rs type="#race_desc" ref="#dwarven">dwarven</rs> race can be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), a thief,
                   or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a <rs type="#race_desc" ref="#dwarven">dwarven</rs> character
                   to opt to work simultaneously in the <rs type="#class_desc" ref="#fighter">fighter</rs> and thief classes; in the latter
@@ -2166,9 +2696,9 @@
                   </f>
                </fs>
                <p>
-                  <emph rend="italtics">Note that the <rs type="#race_desc" ref="#dwarven">dwarven</rs> character must be actively seeking to determine the
-                  phenomenon in question in order to be able to determine the answer; the
-                  information does not simply spring to mind unbidden.</emph>
+                  <emph rend="italtics">Note that the <rs type="#race_desc" ref="#dwarven">dwarven</rs> character must be actively seeking to
+                     determine the phenomenon in question in order to be able to determine the
+                     answer; the information does not simply spring to mind unbidden.</emph>
                </p>
                <p>In melee <rs type="#combat_desc" ref="#combat">combat</rs> (see <emph rend="bold">
                      <rs type="#combat_desc" ref="#combat">COMBAT</rs>),</emph> dwarves add 1 to their dice
@@ -2375,7 +2905,8 @@
                   it is assumed that any of the sub-races of the race of halflings can be considered
                   as that of the halfling character in question. Complete information on halflings
                   is found in <emph rend="bold">
-                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER MANUAL.</emph>
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER
+                     MANUAL.</emph>
                </p>
                <p>A character of the halfling race can be a <rs type="#class_desc" ref="#fighter">fighter</rs>, a thief, or a <rs type="#class_desc" ref="#fighter">fighter</rs>/thief. As
                   halflings are unable to work beyond 6th <rs type="#char_build" ref="#level">level</rs> as fighters, it is most probable
@@ -2790,10 +3321,14 @@
                   </f>
                </fs>
                <p>
-                  <emph rend="italtics">Character Class names are shown in capital letters if the class is major, sub-classes are shown with the first letter capitalized only. The letter or letters 
-                     appearing after each class indicate the <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.) possibilities of each character class: <emph rend="bold">(A)</emph> means any, <emph rend="bold">(N)</emph> means <rs type="#align_desc" ref="#neutral">neutral</rs> only, <emph rend="bold">(LG)</emph> means lawful 
-                     good only, <emph rend="bold">(G)</emph> means good only, <emph rend="bold">(N to E)</emph> means any <rs type="#align_desc" ref="#neutral">neutral</rs> to any evil <rs type="#align_desc" ref="#alignment">alignment</rs>, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a <rs type="#class_desc" ref="#cleric">cleric</rs> cannot be 
-                  true <rs type="#align_desc" ref="#neutral">neutral</rs> unless of the <rs type="#class_desc" ref="#druid">druid</rs> subclass.</emph>
+                  <emph rend="italtics">Character Class names are shown in capital letters if the
+                     class is major, sub-classes are shown with the first letter capitalized only.
+                     The letter or letters appearing after each class indicate the <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.)
+                     possibilities of each character class: <emph rend="bold">(A)</emph> means any,
+                        <emph rend="bold">(N)</emph> means <rs type="#align_desc" ref="#neutral">neutral</rs> only, <emph rend="bold">(LG)</emph> means <rs type="#align_desc" ref="#lawfulgood">lawful good</rs> only, <emph rend="bold">(G)</emph> means good
+                     only, <emph rend="bold">(N to E)</emph> means any <rs type="#align_desc" ref="#neutral">neutral</rs> to any evil
+                     <rs type="#align_desc" ref="#alignment">alignment</rs>, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a <rs type="#class_desc" ref="#cleric">cleric</rs> cannot
+                     be true <rs type="#align_desc" ref="#neutral">neutral</rs> unless of the <rs type="#class_desc" ref="#druid">druid</rs> subclass.</emph>
                </p>
                <p>
                   <emph rend="bold">ii: CLASS <rs type="#char_build" ref="#level">LEVEL</rs> LIMITATIONS</emph>
@@ -2959,47 +3494,62 @@
                   </f>
                </fs>
                <p>
-                  <emph rend="italics">' - <rs type="#race_desc" ref="#dwarven">Dwarven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 7th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 8th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">' - <rs type="#race_desc" ref="#dwarven">Dwarven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited
+                     to 7th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 8th <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">" - <rs type="#race_desc" ref="#elven">Elven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 5th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">" - <rs type="#race_desc" ref="#elven">Elven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to
+                     5th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">"' - <rs type="#race_desc" ref="#gnome">Gnome</rs> fighters of less than 18 <rs type="#char_stats" ref="#str">strength</rs> are limited to 5th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">"' - <rs type="#race_desc" ref="#gnome">Gnome</rs> fighters of less than 18 <rs type="#char_stats" ref="#str">strength</rs> are limited to
+                     5th <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">"" - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> fighters of less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those of 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">"" - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> fighters of less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited
+                     to 6th <rs type="#char_build" ref="#level">level</rs>; those of 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">""' - <rs type="#race_desc" ref="#halfling">Halfling</rs> fighters of hairfeet sub-race, as well as all other types of sub-races with <rs type="#char_stats" ref="#str">strength</rs> of under 17, are limited to 4th <rs type="#char_build" ref="#level">level</rs>. Tallfellows of 17 <rs type="#char_stats" ref="#str">strength</rs> and 
-                     Stouts of I8 <rs type="#char_stats" ref="#str">strength</rs> can work up to 5th <rs type="#char_build" ref="#level">level</rs>. Tallfellows that somehow obtain 18 <rs type="#char_stats" ref="#str">strength</rs> can work up to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">""' - <rs type="#race_desc" ref="#halfling">Halfling</rs> fighters of hairfeet sub-race, as well as all
+                     other types of sub-races with <rs type="#char_stats" ref="#str">strength</rs> of under 17, are limited to 4th <rs type="#char_build" ref="#level">level</rs>.
+                     Tallfellows of 17 <rs type="#char_stats" ref="#str">strength</rs> and Stouts of I8 <rs type="#char_stats" ref="#str">strength</rs> can work up to 5th <rs type="#char_build" ref="#level">level</rs>.
+                     Tallfellows that somehow obtain 18 <rs type="#char_stats" ref="#str">strength</rs> can work up to 6th
+                  <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">""" - <rs type="#race_desc" ref="#elven">Elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than 17 are limited to 9th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 10th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">""" - <rs type="#race_desc" ref="#elven">Elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than 17 are
+                     limited to 9th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 10th
+                     <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">"""' - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">"""' - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than
+                     17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 7th
+                     <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">"""" - <rs type="#race_desc" ref="#gnome">Gnome</rs> illusionists with <rs type="#char_stats" ref="#int">intelligence</rs> or <rs type="#char_stats" ref="#dex">dexterity</rs> under 17 are limited to 5th <rs type="#char_build" ref="#level">level</rs>; those with both <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#dex">dexterity</rs> of 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">"""" - <rs type="#race_desc" ref="#gnome">Gnome</rs> illusionists with <rs type="#char_stats" ref="#int">intelligence</rs> or <rs type="#char_stats" ref="#dex">dexterity</rs>
+                     under 17 are limited to 5th <rs type="#char_build" ref="#level">level</rs>; those with both <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#dex">dexterity</rs>
+                     of 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
-                  <emph rend="italics">""""' - <rs type="#race_desc" ref="#half-orc">Half-Orc</rs> thieves with <rs type="#char_stats" ref="#dex">dexterity</rs> of less than 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#dex">dexterity</rs> of 17 are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+                  <emph rend="italics">""""' - <rs type="#race_desc" ref="#half-orc">Half-Orc</rs> thieves with <rs type="#char_stats" ref="#dex">dexterity</rs> of less than 17 are
+                     limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#dex">dexterity</rs> of 17 are limited to 7th
+                     <rs type="#char_build" ref="#level">level</rs>.</emph>
                </p>
                <p>
                   <emph rend="bold">Notes Regarding Character Race Table ii:</emph>
                </p>
                <list type="unordered">
                   <item>
-                     <emph rend="italics">Numbers in Parentheses ()</emph>  indicate that this class exists only as non-player 
-                     characters in the race in question.</item>
+                     <emph rend="italics">Numbers in Parentheses ()</emph> indicate that this class
+                     exists only as non-player characters in the race in question.</item>
                   <item>
-                     <emph rend="italics">Numbers</emph> - not in parentheses -  indicate the maximum <rs type="#char_build" ref="#level">level</rs> attainable 
-                     by a character of the race in question.</item>
+                     <emph rend="italics">Numbers</emph> - not in parentheses - indicate the maximum
+                     <rs type="#char_build" ref="#level">level</rs> attainable by a character of the race in question.</item>
                   <item>
-                     <emph rend="italics">U</emph> appearing in a race column indicates that a character of the race in 
-                     question has no limitation as to how high the character can go with regard 
-                     to <rs type="#char_build" ref="#level">level</rs> in the appropriate class</item>
+                     <emph rend="italics">U</emph> appearing in a race column indicates that a
+                     character of the race in question has no limitation as to how high the
+                     character can go with regard to <rs type="#char_build" ref="#level">level</rs> in the appropriate class</item>
                </list>
                <p>
                   <emph rend="bold">iii: ABILITY SCORE MINIMUMS &amp; MAXIMUMS</emph>
@@ -3154,17 +3704,18 @@
                </p>
                <list type="unordered">
                   <item>
-                     <emph rend="italics">Minimum Scores</emph> indicate the lowest possible roll for consideration of a 
-                        character to be of the racial type indicated. Scores below the minimum 
-                        indicated are not allowable, so any character with less than the minimum 
-                        shown can not be of the appropriate race.</item>
+                     <emph rend="italics">Minimum Scores</emph> indicate the lowest possible roll
+                     for consideration of a character to be of the racial type indicated. Scores
+                     below the minimum indicated are not allowable, so any character with less than
+                     the minimum shown can not be of the appropriate race.</item>
                   <item>
-                     <emph rend="italics">Maximum Scores</emph> include racial penalties and bonuses; thus, some races 
-                        can exceed the 18 total possible in the initial generation of abilities with 
-                        three six-sided dice. Penalties and bonuses for race are taken before 
-                        adjusting for maximum score. </item>
+                     <emph rend="italics">Maximum Scores</emph> include racial penalties and
+                     bonuses; thus, some races can exceed the 18 total possible in the initial
+                     generation of abilities with three six-sided dice. Penalties and bonuses for
+                     race are taken before adjusting for maximum score. </item>
                   <item>
-                     <emph rend="italics">The Slash (/)</emph> separates the minimums and maximums possible.</item>
+                     <emph rend="italics">The Slash (/)</emph> separates the minimums and maximums
+                     possible.</item>
                </list>
             </div>
          </div>

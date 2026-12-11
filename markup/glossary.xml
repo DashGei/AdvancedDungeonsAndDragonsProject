@@ -44,15 +44,13 @@
                   </item>
                   <label>Rayne Robertson</label>
                   <item xml:id="arr">
-                     <p n="1" ana="#tto"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on track to graduate in the fall of 2027. For this project, Rayne wrote about the races and race tables, some of the tooltips, and was a cutie patootie :3 </p>
+                     <p n="1" ana="#tto"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on track to graduate in the fall of 2027.</p>
                   </item>
                   <label>Nick Grundman</label>
                   <item xml:id="nrg" resp="#nrg" n="0">
                      <p n="1" ana="#tto"> Nick Grundman is a DIGIT major minoring in Psychology,
                         Data Visualization, and hoping to obtain a certificate in Human Factors. He
-                        is on track to graduate in 2028. For this project, Nick filled out a lot of
-                        the tooltip info in the glossary, did lots of XSLT and Javascripting, did
-                        the code for the Table of Contents, and got on everyone's nerves. </p>
+                        is on track to graduate in 2028.</p>
                      <!--Don't know what other information we should put in these?-->
                   </item>
                </list>
@@ -208,8 +206,6 @@
                <list xml:id="game_desc" type="gloss">
                   <label>Advanced Dungeons &amp; Dragons</label>
                   <item xml:id="adnd" resp="#nrg" n="7">
-                     <!--nrg: This entry is heavily cobbled together from snippets on this one page
-                              Should get a handwritten TTe-->
                      <p n="1" ana="#tto">The game is ideally for three or more adult players: one
                         player must serve as the Dungeon Master, the shaper of the fantasy milieu,
                         the "world" in which all action will take place. The other participants

@@ -25,7 +25,7 @@
             <div class="content-cols">
                
                <div class="centered">
-                  <h1>About The Project</h1>
+                  <h1>About The Project (techy version)</h1>
                </div>
                
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
@@ -62,12 +62,32 @@
       </figure>
       
       <figure>
-         <div class="text-frame" id="coders">
+         <div class="text-frame" id="history">
             <div class="content-cols">
                
                
-               <div class="centered"><img src="content/encoders.png"/></div>
+               <div class="centered"><img src="content/essay.png"/></div>
                
+               
+               <div class="centered">
+                  <h1>About AD&amp;D (literary version)</h1>
+               </div>
+               
+               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
+                  unresolved the game used to be versus now. Dash should write this
+                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
+                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               </div>
+         </div>
+      </figure>
+      
+      <figure>
+         <div class="text-frame" id="coders">
+            <div class="content-cols">
                
                <div class="centered">
                   <h1>About The Encoders</h1>
@@ -83,53 +103,88 @@
                <p>
                   <strong>
                      <span class="encoders tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=">Rayne Robertson</a><span class="tt-frame"><span class="tt-cont"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on track to
-                              graduate in the fall of 2027. For this project, Rayne wrote about the races and race
-                              tables, some of the tooltips, and was a cutie patootie :3 <br/><span class="tt-desc"> Category: Encoder Information |  Page:  |
+                              graduate in the fall of 2027.<br/><span class="tt-desc"> Category: Encoder Information |  Page:  |
                                  Coded by: </span></span></span></span>
                      </strong>
                   </p>
+               
+               <p>For this project, Rayne wrote about the races and race tables, some of the
+                  tooltips, and was a cutie patootie :3 </p>
                
                <p>
                   <strong>
                      <span class="encoders tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=1">Nick Grundman</a><span class="tt-frame"><span class="tt-cont"> Nick Grundman is a DIGIT major minoring in Psychology,
                               Data Visualization, and hoping to obtain a certificate in Human Factors. He
-                              is on track to graduate in 2028. For this project, Nick filled out a lot of
-                              the tooltip info in the glossary, did lots of XSLT and Javascripting, did
-                              the code for the Table of Contents, and got on everyone's nerves. <br/><span class="tt-desc"> Category: Encoder Information |  Page: 0 |
+                              is on track to graduate in 2028.<br/><span class="tt-desc"> Category: Encoder Information |  Page: 0 |
                                  Coded by: Nick Grundman</span></span></span></span>
                      </strong>
                   </p>
                
-               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-                  officia deserunt mollit anim id est laborum.</p>
+               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
+                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
+                  of the basic organization on the home page, and got on everyone's nerves. </p>
+               
+               
+               <div class="centered"><img src="content/encoders.png"/></div>
+               
                </div>
          </div>
       </figure>
       
       <figure>
-         <div class="text-frame" id="history">
+         <div class="text-frame" id="code-view">
             <div class="content-cols">
                
                <div class="centered">
-                  <h1>About AD&amp;D</h1>
+                  <h1>Project Code</h1>
                </div>
                
-               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
-                  unresolved the game used to be versus now. Dash should write this
-                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+               
+               <div class="centered"><img src="content/code-view.png"/></div>
                
                
-               <div class="centered"><img src="content/essay.png"/></div>
+               <p>Keep in mind, all of these images are mere snippets of the whole code of each
+                  document. First, we start out with the grunt work. We transcribe the PDF into a
+                  simple, hand-coded and easily-readable section of basic TEI with nothing but text
+                  formatting. Here's a short snippet from this very document, content.xml:</p>
                
+               
+               <div class="centered"><img src="content/cleric-example.png"/></div>
+               
+               
+               <p>Next, we need to get tooltips on that code. The file for us now is idTransform-analyze-string.xsl,
+                  shown here: </p>
+               
+               
+               <div class="centered"><img src="content/analyze-string-example.png"/></div>
+               
+               
+               <p>which searches through all of the text letter-by-letter to see if it matches any
+                  of the xml:ids in our glossary file, glossary.xml, and
+                  adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
+                  existing structure of the document. The glossary looks like this:</p>
+               
+               
+               <div class="centered"><img src="content/glossary-example.png"/></div>
+               
+               
+               <p>We originally planned (and haven't yet written off!) for there to be an option to
+                  expand the tooltip if you wanted more data, so these earlier tooltips all have
+                  multiple numbered &lt;p&gt; elements despite only the first being used for
+                  now.</p>
+               
+               <p>The final step in this process is to send the modified XML file, content-out.xml,
+                  through htmlifier.xsl, which processes every single TEI element and transforms
+                  all of it into well-formed HTML across three separate pages. Here's what it looks
+                  like:</p>
+               
+               
+               <div class="centered"><img src="content/htmlifier-example.png"/></div>
+               
+               
+               <p>This small section handles the entire code for transforming &lt;rs&gt; elements
+                  into fully structured HTML tooltips. Once this XSLT is run over the modified XML
+                  file, the website is good to go!</p>
                </div>
          </div>
       </figure>
@@ -137,10 +192,6 @@
       <figure>
          <div class="text-frame" id="analysis">
             <div class="content-cols">
-               
-               
-               <div class="centered"><img src="content/analysis.png"/></div>
-               
                
                <div class="centered">
                   <h1>Analysis of the Text</h1>
@@ -155,6 +206,10 @@
                   irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
                   pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
                   officia deserunt mollit anim id est laborum.</p>
+               
+               
+               <div class="centered"><img src="content/analysis.png"/></div>
+               
                </div>
          </div>
       </figure>
@@ -499,6 +554,44 @@
                               <tr>
                                  <td>paladin</td>
                                  <td>1</td>
+                              </tr>
+                           </table>
+                        </div><br/></td>
+                  </tr>
+                  <tr>
+                     <td><a class="toc" href="classes.html#illusionist" id="illusionist">Illusionist</a><p></p>
+                        <div class="content">
+                           <table class="styled-table">
+                              <tr>
+                                 <th>Tooltip</th>
+                                 <th>Count (Total: 15)</th>
+                              </tr>
+                              <tr>
+                                 <td>level</td>
+                                 <td>9</td>
+                              </tr>
+                              <tr>
+                                 <td>dexterity</td>
+                                 <td>3</td>
+                              </tr>
+                              <tr>
+                                 <td>intelligence</td>
+                                 <td>2</td>
+                              </tr>
+                              <tr>
+                                 <td>magic-user</td>
+                                 <td>1</td>
+                              </tr>
+                           </table>
+                        </div><br/></td>
+                  </tr>
+                  <tr>
+                     <td><a class="toc" href="classes.html#thief" id="thief">Thief</a><p></p>
+                        <div class="content">
+                           <table class="styled-table">
+                              <tr>
+                                 <th>Tooltip</th>
+                                 <th>Count (Total: 0)</th>
                               </tr>
                            </table>
                         </div><br/></td>
@@ -995,7 +1088,7 @@
                            <table class="styled-table">
                               <tr>
                                  <th>Tooltip</th>
-                                 <th>Count (Total: 102)</th>
+                                 <th>Count (Total: 103)</th>
                               </tr>
                               <tr>
                                  <td>level</td>
@@ -1074,6 +1167,10 @@
                                  <td>2</td>
                               </tr>
                               <tr>
+                                 <td>lawful good</td>
+                                 <td>1</td>
+                              </tr>
+                              <tr>
                                  <td>wisdom</td>
                                  <td>1</td>
                               </tr>
@@ -1122,20 +1219,27 @@
                </div>
                
                <p>For this project, AI was used in a limited manner, and only to help with certain
-                  features.</p>
+                  features. The broad ideas, planning, and final decisions were all our own
+                  regardless of how much of the grunt work was done by an LLM. No files were written
+                  entirely without <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
+                           Human characters are neither given penalties nor bonuses, as they are
+                           established as the norm upon which these subtractions or additions for
+                           racial stock are based
+                           <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 17 |
+                              Coded by: Nick Grundman</span></span></span></span> oversight and edits.</p>
                
-               <p>The Javascript code that keeps the tooltips on the page was mostly
-                  written by AI. Adding the boiler-plate header and footers in htmlfier.xslt was
-                  also debugged with the help of AI, but the rest of the XSLT in that file was
-                  entirely hand-written.</p>
+               <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
+                  Adding the boiler-plate header and footers in htmlfier.xsl was also debugged with
+                  the help of AI, but the rest of the XSLT in that file was entirely
+                  hand-written.</p>
                
                <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us idTransform-analyze-string.xsl.</p>
+                  project by writing and providing to us idTransform-analyze-string.xsl. We then
+                  bastardized her work somewhat by using AI to add some stipulations on when it
+                  should add the &lt;rs&gt; elements and a couple other minor changes.</p>
                
-               <p>
-                  None of the XML for this project was in any written, spell-checked, formatted, or
-                  otherwise processed by an AI.
-                  </p>
+               <p>None of the XML for this project was in any written, spell-checked, formatted, or
+                  otherwise processed by an AI.</p>
                
                
                <div class="centered"><img src="content/ai-disclosure.png"/></div>
