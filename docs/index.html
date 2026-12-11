@@ -1,1661 +1,1789 @@
-<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml">
-   <head>
-      <title>Home - AD&amp;D 1e Player's Handbook</title>
-      <link rel="icon" type="image/png" sizes="32x32" href="content/icon.png"/>
-      <meta charset="UTF-8"/>
-      <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-      <link rel="stylesheet" type="text/css" href="style.css"/><script type="text/javascript" src="script.js" defer="defer"></script></head>
-   <body class="no-transition">
-      <div class="text-frame">
-         <header>
-            <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First
-               Edition Player's Handbook</h1>
-            <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne
-               Robertson, and Nick Grundman for DIGIT 110 at PSU Behrend</h2>
-         </header>
-      </div>
-      <div class="text-frame navbar">
-         <header>
-            <nav><a href="index.html">home</a> | <a href="classes.html">classes</a> | <a href="races.html">races</a></nav>
-         </header>
-      </div>
-      
-      <figure>
-         <div class="text-frame" id="history">
-            <div class="content-cols">
-               
-               
-               <div class="centered"><img src="content/essay.png"/></div>
-               
-               
-               <div class="centered">
-                  <h1>About The Project (literary version)</h1>
-               </div>
-               
-               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
-                  unresolved the game used to be versus now. Dash should write this
-                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-               </div>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+   <title>Home - AD&amp;D 1e Player's Handbook</title>
+   <link rel="icon" type="image/png" sizes="32x32" href="content/icon.png" />
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link rel="stylesheet" type="text/css" href="style.css" />
+   <script type="text/javascript" src="script.js" defer="defer"></script>
+</head>
+
+<body class="no-transition">
+   <div class="text-frame">
+      <header>
+         <h1 class="header">Guide to the Advanced Dungeons &amp; Dragons First
+            Edition Player's Handbook</h1>
+         <h2 class="header">Created by <span title="doofus">Dash Geiser</span>, Rayne
+            Robertson, and Nick Grundman for DIGIT 110 at PSU Behrend</h2>
+      </header>
+   </div>
+   <div class="text-frame navbar">
+      <header>
+         <nav><a href="index.html">home</a> | <a href="classes.html">classes</a> | <a href="races.html">races</a></nav>
+      </header>
+   </div>
+
+   <figure>
+      <div class="text-frame" id="history">
+         <div class="content-cols">
+
+
+            <div class="centered">
+               <h1>About AD&amp;D</h1>
+            </div>
+
+            <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
+               most recent 5th edition, our project looks at its earliest* inception in Advanced Dungeons &amp; Dragons.
+            </p>
+            <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
+               quickly acess the PDF version of the handbook by clicking on them.</p>
+            <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
+               would be players to more quickly build characters.</p>
+            <p>And mind you, increasing the accessibility of this game is no joke, this game was at the forefront of RPG
+               design and culture for its time. This definetly shows up in the game's rules, which can be very
+               convoluted and arbitrary at points. One such point is with races and the restrictions it places on player
+               choice. Those unfamiliar with old-school RPGs might be surprised by races limiting the most impactful
+               choice one could make in D&amp;D, but
+               along side other constraints surrounding character creation it was simply how the game was built. For
+               those
+               unititiated with role playing games (RPGs), nowadays most systems encourage player creativity and
+               expression, and telling a player no they may not use magic because of their character's dwarven lineage
+               is discouraged.
+            </p>
+            <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
+
+            <div class="centered"><img src="content/essay.png" /></div>
          </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="intro">
-            <div class="content-cols">
-               
-               <div class="centered">
-                  <h1>About The Project (techy version)</h1>
-               </div>
-               
-               <p>All of the pages on this site are contained within one TEI-compliant XML file,
-                  <span class="italic">content.xml</span>, with the tool-tips being referenced from another TEI file,
-                  <span class="italic">glossary.xml</span>. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:</p>
-               
-               <ul>
-                  
-                  <li>Handcode a simple, <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
-                              Human characters are neither given penalties nor bonuses, as they are
-                              established as the norm upon which these subtractions or additions for
-                              racial stock are based
-                              <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 17 |
-                                 Coded by: Nick Grundman</span></span></span></span>-readable <strong>XML</strong> file
-                     transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for
-                     tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
-                     titles</li>
-                  
-                  <li>Run an <strong>XSLT</strong> identity transformation on the initial
-                     <strong>XML</strong> file that adds &lt;rs&gt; elements to each
-                     tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
-                     This also allows us to easily scan for the number of tooltips in a section and
-                     record it in the Table of Contents without sacrificing readability on our
-                     hand-coded document.</li>
-                  
-                  <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation, converting the tool-tipped <strong>XML</strong> into fully functional pages such as this one.</li>
-                  </ul>
-               
-               
-               <div class="centered"><img src="content/awesome_guys.png"/></div>
-               
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="code-view">
-            <div class="content-cols">
-               
-               <div class="centered">
-                  <h1>Project Code</h1>
-               </div>
-               
-               
-               <div class="centered"><img src="content/code-view.png"/></div>
-               
-               
-               <p>Keep in mind, all of these images are mere snippets of the whole code of each
-                  document. First, we start out with the grunt work. We transcribe the PDF into a
-                  simple, hand-coded and easily-readable section of basic TEI with nothing but text
-                  formatting. Here's a short snippet from this very document, <span class="italic">content.xml</span>:</p>
-               
-               
-               <div class="centered"><img src="content/cleric-example.png"/></div>
-               
-               
-               <p>Next, we need to get tooltips on that code. The file for us now is <span class="italic">idTransform-analyze-string.xsl</span>, shown partially here: </p>
-               
-               
-               <div class="centered"><img src="content/analyze-string-example.png"/></div>
-               
-               
-               <p>which searches through all of the text letter-by-letter to see if it matches any
-                  of the xml:ids in our glossary file, <span class="italic">glossary.xml</span>, and
-                  adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
-                  existing structure of the document. The glossary looks like this:</p>
-               
-               
-               <div class="centered"><img src="content/glossary-example.png"/></div>
-               
-               
-               <p>We originally planned (and haven't yet written off!) for there to be an option to
-                  expand the tooltip if you wanted more data, so these earlier tooltips all have
-                  multiple numbered &lt;p&gt; elements despite only the first being used for
-                  now.</p>
-               
-               <p>The final step in this process is to send the modified XML file, <span class="italic">content-out.xml</span>, through <span class="italic">htmlifier.xsl</span>, which processes every single TEI element and transforms
-                  all of it into well-formed HTML across three separate pages. Here's what it looks
-                  like:</p>
-               
-               
-               <div class="centered"><img src="content/htmlifier-example.png"/></div>
-               
-               
-               <p>This small section handles the entire code for transforming &lt;rs&gt; elements
-                  into fully structured HTML tooltips. Once this XSLT is run over the modified XML
-                  file, the website is good to go! For reference, the HTML it spits out is pretty
-                  unreadable, which is the main advantage of using XSLT to avoid ever having to
-                  touch it! Here's what most of it looks like:</p>
-               
-               
-               <div class="centered"><img src="content/html-example.png"/></div>
-               
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="analysis">
-            <div class="content-cols">
-               
-               <div class="centered">
-                  <h1>Analysis of the Text</h1>
-               </div>
-               
-               <p>Using XSLT, we were able to count the number of tooltips in each section of both
-                  races and classes and organize them in the Table of Contents below. Some
-                  interesting things we found in doing this was how the counts of each tooltip
-                  differed by class.</p>
-               
-               <p> For instance, in <span class="class_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=25">Paladin</a><span class="tt-frame"><span class="tt-cont">A paladin character is a fighter sub-class, but unlike
-                           normal fighters, all paladins must begin as lawful good in alignment (q.v.)
-                           and always remain lawful good or absolutely lose all of the special powers
-                           which are given to them. They have both fighting abilities and limited spell
-                           powers (at high level).<br/><span class="tt-desc"> Category: Class Descriptions |  Page: 24 |
-                              Coded by: Dash Geiser</span></span></span></span>, a subclass of <span class="class_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=23">Fighter</a><span class="tt-frame"><span class="tt-cont">Fighters are the strongest of characters in regards to
-                           sheer physical strength, and they are the best at hand-to-hand combat Any
-                           sort of armor or weapon is usable by fighters. Fighters may be of any
-                           alignment - good or evil, lawful or chaotic, or neutral.<br/><span class="tt-desc"> Category: Class Descriptions |  Page: 22 |
-                              Coded by: Dash Geiser</span></span></span></span> that also shares features with
-                  <span class="class_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=21">Cleric</a><span class="tt-frame"><span class="tt-cont">This class of character bears a certain resemblance to
-                           religious orders of knighthood of medieval times... The cleric is dedicated
-                           to a deity, or deities, and at the same time a skilled combatant at arms.
-                           <br/><span class="tt-desc"> Category: Class Descriptions |  Page: 20 |
-                              Coded by: Dash Geiser</span></span></span></span>, mentions those two classes more than any other. <span class="class_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=25">Paladin</a><span class="tt-frame"><span class="tt-cont">A paladin character is a fighter sub-class, but unlike
-                           normal fighters, all paladins must begin as lawful good in alignment (q.v.)
-                           and always remain lawful good or absolutely lose all of the special powers
-                           which are given to them. They have both fighting abilities and limited spell
-                           powers (at high level).<br/><span class="tt-desc"> Category: Class Descriptions |  Page: 24 |
-                              Coded by: Dash Geiser</span></span></span></span> also mentions
-                  "lawful good" quite often, as that is a requirement for the class. </p>
-               
-               <p> Another interesting example is <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=16">Dwarves</a><span class="tt-frame"><span class="tt-cont">
-                           The race of dwarves typically dwells in hilly or mountainous regions... As player
-                           characters, both dwarves and their cousins the "mountain dwarves" can be considered.
-                           <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 15 |
-                              Coded by: Nick Grundman</span></span></span></span>. Regarding character traits, their section
-                  mentions <span class="char_stats tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span class="tt-cont">Charisma is the measure of the character's combined
-                           physical attractiveness, persuasiveness, and personal magnetism.<br/><span class="tt-desc"> Category: Character Stats |  Page: 13 |
-                              Coded by: Nick Grundman</span></span></span></span> most and <span class="char_stats tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=13">Constitution</a><span class="tt-frame"><span class="tt-cont">Constitution is a term which encompasses the character’s
-                           physique, fitness, health, and resistance.<br/><span class="tt-desc"> Category: Character Stats |  Page: 12 |
-                              Coded by: Nick Grundman</span></span></span></span> second. If you look closer, you see the
-                  references to <span class="char_stats tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span class="tt-cont">Charisma is the measure of the character's combined
-                           physical attractiveness, persuasiveness, and personal magnetism.<br/><span class="tt-desc"> Category: Character Stats |  Page: 13 |
-                              Coded by: Nick Grundman</span></span></span></span> are from a single, detailed paragraph on the penalties to
-                  <span class="char_stats tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span class="tt-cont">Charisma is the measure of the character's combined
-                           physical attractiveness, persuasiveness, and personal magnetism.<br/><span class="tt-desc"> Category: Character Stats |  Page: 13 |
-                              Coded by: Nick Grundman</span></span></span></span> you will receive if you play a <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=16">dwarf</a><span class="tt-frame"><span class="tt-cont">
-                           The race of dwarves typically dwells in hilly or mountainous regions... As player
-                           characters, both dwarves and their cousins the "mountain dwarves" can be considered.
-                           <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 15 |
-                              Coded by: Nick Grundman</span></span></span></span>. <span class="char_stats tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=13">Constitution</a><span class="tt-frame"><span class="tt-cont">Constitution is a term which encompasses the character’s
-                           physique, fitness, health, and resistance.<br/><span class="tt-desc"> Category: Character Stats |  Page: 12 |
-                              Coded by: Nick Grundman</span></span></span></span> is similarly mentioned
-                  because they have buffs in that category relative to the baseline <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="intro">
+         <div class="content-cols">
+
+            <div class="centered">
+               <h1>About The Project (techy version)</h1>
+            </div>
+
+            <p>All of the pages on this site are contained within one TEI-compliant XML file,
+               <span class="italic">content.xml</span>, with the tool-tips being referenced from another TEI file,
+               <span class="italic">glossary.xml</span>. The transformation from PDF -&gt; TEI -&gt; HTML is as follows:
+            </p>
+
+            <ul>
+
+               <li>Handcode a simple, <span class="race_desc tooltip-trigger"><a class="tooltip"
+                        href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span
+                           class="tt-cont">
                            Human characters are neither given penalties nor bonuses, as they are
                            established as the norm upon which these subtractions or additions for
                            racial stock are based
-                           <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 17 |
-                              Coded by: Nick Grundman</span></span></span></span> stats. </p>
-               
-               <p>In general, the Table of Contents represents a clean, easy way to get a good grasp
-                  of each class or race's base mechanics and playstyle.</p>
-               
-               
-               <div class="centered"><img src="content/analysis.png"/></div>
-               
-               </div>
+                           <br /><span class="tt-desc"> Category: Race Descriptions | Page: 17 |
+                              Coded by: Nick Grundman</span></span></span></span>-readable <strong>XML</strong> file
+                  transcribed from the handbook with &lt;p&gt; elements for text, &lt;fs&gt; for
+                  tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
+                  titles</li>
+
+               <li>Run an <strong>XSLT</strong> identity transformation on the initial
+                  <strong>XML</strong> file that adds &lt;rs&gt; elements to each
+                  tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
+                  This also allows us to easily scan for the number of tooltips in a section and
+                  record it in the Table of Contents without sacrificing readability on our
+                  hand-coded document.
+               </li>
+
+               <li>Run that transformed <strong>XML</strong> file through an <strong>XHTML</strong> transformation,
+                  converting the tool-tipped <strong>XML</strong> into fully functional pages such as this one.</li>
+            </ul>
+
+
+            <div class="centered"><img src="content/awesome_guys.png" /></div>
+
          </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="toc">
-            <div class="content-cols">
-               
-               <div class="centered">
-                  <h1>Table of Contents</h1>
-               </div>
-               
-               <p> This label is created through an XSLT transformation that finds every section in
-                  <span class="italic">content.xml</span>, counts how many of each unique tooltip there are, and creates this
-                  table here. Clicking on a title will send you to the full, marked-up description
-                  of the listed class or race. </p>
-               
-               <table>
-                  <tr>
-                     <th>
-                        <h1>Classes</h1>
-                     </th>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#magic-user" id="magic-user">Magic-user</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 23)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>13</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#cleric" id="cleric">Cleric</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 39)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>14</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>8</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orc</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>druid</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#druid" id="druid">Druid</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 30)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>19</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>druid</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#fighter" id="fighter">Fighter</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 23)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>9</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>paladin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>ranger</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#paladin" id="paladin">Paladin</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 52)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>23</td>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>7</td>
-                              </tr>
-                              <tr>
-                                 <td>lawful good</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>paladin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#ranger" id="ranger">Ranger</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 41)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>18</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>ranger</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>druid</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>paladin</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#illusionist" id="illusionist">Illusionist</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 16)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>9</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>illusionist</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#thief" id="thief">Thief</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 45)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>25</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elf</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral good</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarf</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elf</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orc</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>infravision</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#assassin" id="assassin">Assassin</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 64)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>25</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>8</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>chaotic evil</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>chaotic good</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>lawful evil</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral evil</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral good</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>thieves' cant</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="classes.html#monk" id="monk">Monk</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 110)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>73</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>armor class</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>monk</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>lawful good</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>lawful evil</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-               </table>
-               <table>
-                  <tr>
-                     <th>
-                        <h1>Races</h1>
-                     </th>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#dwarves" id="dwarves">Dwarves</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 50)</th>
-                              </tr>
-                              <tr>
-                                 <td>dwarven</td>
-                                 <td>9</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>9</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarf</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orcs</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#elves" id="elves">Elves</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 36)</th>
-                              </tr>
-                              <tr>
-                                 <td>elven</td>
-                                 <td>11</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>elves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elf</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halflings</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#gnomes" id="gnomes">Gnomes</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 25)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>illusionist</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>combat</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>gnomes</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>infravision</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#half-elves" id="half-elves">Half-elves</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 44)</th>
-                              </tr>
-                              <tr>
-                                 <td>half-elven</td>
-                                 <td>9</td>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elf</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elf</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>druid</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>ranger</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#halflings" id="halflings">Halflings</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 32)</th>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>saving throws</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>infravision</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>halflings</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#half-orcs" id="half-orcs">Half-orcs</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 23)</th>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orcs</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>advanced dungeons &amp; dragons</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>infravision</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarves</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#humans" id="humans">Humans</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 2)</th>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#preftable" id="preftable">Preftable</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 19)</th>
-                              </tr>
-                              <tr>
-                                 <td>halflings</td>
-                                 <td>4</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarves</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>elves</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>gnomes</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elves</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orcs</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>humans</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>elven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elven</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orc</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-                  <tr>
-                     <td><a class="toc" href="races.html#race-table" id="race-table">Race-table</a><p></p>
-                        <div class="content">
-                           <table class="styled-table">
-                              <tr>
-                                 <th>Tooltip</th>
-                                 <th>Count (Total: 111)</th>
-                              </tr>
-                              <tr>
-                                 <td>level</td>
-                                 <td>21</td>
-                              </tr>
-                              <tr>
-                                 <td>strength</td>
-                                 <td>12</td>
-                              </tr>
-                              <tr>
-                                 <td>intelligence</td>
-                                 <td>7</td>
-                              </tr>
-                              <tr>
-                                 <td>elven</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>gnome</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>half-elven</td>
-                                 <td>6</td>
-                              </tr>
-                              <tr>
-                                 <td>dwarven</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>halfling</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>half-orc</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>dexterity</td>
-                                 <td>5</td>
-                              </tr>
-                              <tr>
-                                 <td>cleric</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>druid</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>neutral</td>
-                                 <td>3</td>
-                              </tr>
-                              <tr>
-                                 <td>human</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>fighter</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>paladin</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>ranger</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>magic-user</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>illusionist</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>thief</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>assassin</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>monk</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>alignment</td>
-                                 <td>2</td>
-                              </tr>
-                              <tr>
-                                 <td>lawful good</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>wisdom</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>constitution</td>
-                                 <td>1</td>
-                              </tr>
-                              <tr>
-                                 <td>charisma</td>
-                                 <td>1</td>
-                              </tr>
-                           </table>
-                        </div><br/></td>
-                  </tr>
-               </table>
-               
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="handbook">
-            <div class="content">
-               
-               <div class="centered">
-                  <h1>AD&amp;D 1e Player's Handbook</h1>
-               </div>
-               
-               <p> Here, we have provided the whole PDF of the original, scanned first edition
-                  AD&amp;D player's handbook for you to read through and experience the challenges
-                  we underwent marking up, analyzing, and HTMLifying this document. It is also
-                  accessible directly <a href="content/players-handbook.pdf">here</a>, or by
-                  clicking on any tooltip if you want a fullscreen version. </p>
-               <iframe src="./content/players-handbook.pdf"></iframe>
-               
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="coders">
-            <div class="content-cols">
-               
-               
-               <div class="centered"><img src="content/encoders.png"/></div>
-               
-               
-               <div class="centered">
-                  <h1>About The Encoders</h1>
-               </div>
-               
-               <p>
-                  <strong>
-                     <span class="encoders tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=">Dash Geiser</a><span class="tt-frame"><span class="tt-cont"> Mr. Geiser should fill this in himself <br/><span class="tt-desc"> Category: Encoder Information |  Page:  |
-                                 Coded by: </span></span></span></span>
-                     </strong>
-                  </p>
-               
-               <p>
-                  <strong>
-                     <span class="encoders tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=">Rayne Robertson</a><span class="tt-frame"><span class="tt-cont"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on track to
-                              graduate in the fall of 2027.<br/><span class="tt-desc"> Category: Encoder Information |  Page:  |
-                                 Coded by: </span></span></span></span>
-                     </strong>
-                  </p>
-               
-               <p>For this project, Rayne filled out information about races, some class
-                  information, some of the tooltips, and was a cutie patootie :3 </p>
-               
-               <p>
-                  <strong>
-                     <span class="encoders tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=1">Nick Grundman</a><span class="tt-frame"><span class="tt-cont"> Nick Grundman is a DIGIT major minoring in Psychology,
-                              Data Visualization, and hoping to obtain a certificate in Human Factors. He
-                              is on track to graduate in 2028.<br/><span class="tt-desc"> Category: Encoder Information |  Page: 0 |
-                                 Coded by: Nick Grundman</span></span></span></span>
-                     </strong>
-                  </p>
-               
-               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
-                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
-                  of the basic organization on the home page, and got on everyone's nerves. </p>
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="sources">
-            <div class="content-cols">
-               
-               <div class="centered">
-                  <h1>Sources</h1>
-               </div>
-               
-               <p>
-                  <a href="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
-                     Handbook itself</a>, from the Internet Archive</p>
-               
-               <p>
-                  <a href="https://www.transparenttextures.com/">Background image</a>, from
-                  transparenttextures.com</p>
-               
-               <p>
-                  <a href="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn">Title font</a> and <a href="https://fonts.google.com/specimen/Spectral">text font</a>, both from Google Fonts</p>
-               
-               <p>
-                  <a href="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</a>
-                  </p>
-               
-               
-               <div class="centered"><img src="content/sources.png"/></div>
-               
-               </div>
-         </div>
-      </figure>
-      
-      <figure>
-         <div class="text-frame" id="ai-disclosure">
-            <div class="content-cols">
-               
-               
-               <div class="centered"><img src="content/ai-disclosure.png"/></div>
-               
-               
-               <div class="centered">
-                  <h1>AI Disclosure</h1>
-               </div>
-               
-               <p>For this project, AI was used in a limited manner, and only to help with certain
-                  features. The broad ideas, planning, and final decisions were all our own
-                  regardless of how much of the grunt work was done by an LLM. No files were written
-                  entirely without <span class="race_desc tooltip-trigger"><a class="tooltip" href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
-                           Human characters are neither given penalties nor bonuses, as they are
-                           established as the norm upon which these subtractions or additions for
-                           racial stock are based
-                           <br/><span class="tt-desc"> Category: Race Descriptions |  Page: 17 |
-                              Coded by: Nick Grundman</span></span></span></span> oversight and edits.</p>
-               
-               <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
-                  Adding the boiler-plate header and footers in <span class="italic">htmlfier.xsl</span> was also debugged with
-                  the help of AI, but the rest of the XSLT in that file was entirely
-                  hand-written.</p>
-               
-               <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
-                  project by writing and providing to us <span class="italic">idTransform-analyze-string.xsl</span>. We then
-                  bastardized her work somewhat by using AI to add some stipulations on when it
-                  should add the &lt;rs&gt; elements and a couple other minor changes.</p>
-               
-               <p>None of the XML for this project was in any written, spell-checked, formatted, or
-                  otherwise processed by an AI.</p>
-               </div>
-         </div>
-      </figure>
-      
-      <div class="text-frame">
-         <footer><a href="https://dashgei.github.io/AdvancedDungeonsAndDragonsProject/">Guide to the AD&amp;D 1e Player's Handbook</a> © 2026   by 
-            <a href="https://github.com/DashGei">Dash Geiser</a>, <a href="https://github.com/raynerobertson">Rayne Robertson</a>, and <a href="https://codeberg.org/nickGru">Nick Grundman</a> is licensed under
-            <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA
-               4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/></footer>
       </div>
-   </body>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="code-view">
+         <div class="content-cols">
+
+            <div class="centered">
+               <h1>Project Code</h1>
+            </div>
+
+
+            <div class="centered"><img src="content/code-view.png" /></div>
+
+
+            <p>Keep in mind, all of these images are mere snippets of the whole code of each
+               document. First, we start out with the grunt work. We transcribe the PDF into a
+               simple, hand-coded and easily-readable section of basic TEI with nothing but text
+               formatting. Here's a short snippet from this very document, <span class="italic">content.xml</span>:</p>
+
+
+            <div class="centered"><img src="content/cleric-example.png" /></div>
+
+
+            <p>Next, we need to get tooltips on that code. The file for us now is <span
+                  class="italic">idTransform-analyze-string.xsl</span>, shown partially here: </p>
+
+
+            <div class="centered"><img src="content/analyze-string-example.png" /></div>
+
+
+            <p>which searches through all of the text letter-by-letter to see if it matches any
+               of the xml:ids in our glossary file, <span class="italic">glossary.xml</span>, and
+               adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
+               existing structure of the document. The glossary looks like this:</p>
+
+
+            <div class="centered"><img src="content/glossary-example.png" /></div>
+
+
+            <p>We originally planned (and haven't yet written off!) for there to be an option to
+               expand the tooltip if you wanted more data, so these earlier tooltips all have
+               multiple numbered &lt;p&gt; elements despite only the first being used for
+               now.</p>
+
+            <p>The final step in this process is to send the modified XML file, <span
+                  class="italic">content-out.xml</span>, through <span class="italic">htmlifier.xsl</span>, which
+               processes every single TEI element and transforms
+               all of it into well-formed HTML across three separate pages. Here's what it looks
+               like:</p>
+
+
+            <div class="centered"><img src="content/htmlifier-example.png" /></div>
+
+
+            <p>This small section handles the entire code for transforming &lt;rs&gt; elements
+               into fully structured HTML tooltips. Once this XSLT is run over the modified XML
+               file, the website is good to go! For reference, the HTML it spits out is pretty
+               unreadable, which is the main advantage of using XSLT to avoid ever having to
+               touch it! Here's what most of it looks like:</p>
+
+
+            <div class="centered"><img src="content/html-example.png" /></div>
+
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="analysis">
+         <div class="content-cols">
+
+            <div class="centered">
+               <h1>Analysis of the Text</h1>
+            </div>
+
+            <p>Using XSLT, we were able to count the number of tooltips in each section of both
+               races and classes and organize them in the Table of Contents below. Some
+               interesting things we found in doing this was how the counts of each tooltip
+               differed by class.</p>
+
+            <p> For instance, in <span class="class_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=25">Paladin</a><span class="tt-frame"><span
+                        class="tt-cont">A paladin character is a fighter sub-class, but unlike
+                        normal fighters, all paladins must begin as lawful good in alignment (q.v.)
+                        and always remain lawful good or absolutely lose all of the special powers
+                        which are given to them. They have both fighting abilities and limited spell
+                        powers (at high level).<br /><span class="tt-desc"> Category: Class Descriptions | Page: 24 |
+                           Coded by: Dash Geiser</span></span></span></span>, a subclass of <span
+                  class="class_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=23">Fighter</a><span class="tt-frame"><span
+                        class="tt-cont">Fighters are the strongest of characters in regards to
+                        sheer physical strength, and they are the best at hand-to-hand combat Any
+                        sort of armor or weapon is usable by fighters. Fighters may be of any
+                        alignment - good or evil, lawful or chaotic, or neutral.<br /><span class="tt-desc"> Category:
+                           Class Descriptions | Page: 22 |
+                           Coded by: Dash Geiser</span></span></span></span> that also shares features with
+               <span class="class_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=21">Cleric</a><span class="tt-frame"><span
+                        class="tt-cont">This class of character bears a certain resemblance to
+                        religious orders of knighthood of medieval times... The cleric is dedicated
+                        to a deity, or deities, and at the same time a skilled combatant at arms.
+                        <br /><span class="tt-desc"> Category: Class Descriptions | Page: 20 |
+                           Coded by: Dash Geiser</span></span></span></span>, mentions those two classes more than any
+               other. <span class="class_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=25">Paladin</a><span class="tt-frame"><span
+                        class="tt-cont">A paladin character is a fighter sub-class, but unlike
+                        normal fighters, all paladins must begin as lawful good in alignment (q.v.)
+                        and always remain lawful good or absolutely lose all of the special powers
+                        which are given to them. They have both fighting abilities and limited spell
+                        powers (at high level).<br /><span class="tt-desc"> Category: Class Descriptions | Page: 24 |
+                           Coded by: Dash Geiser</span></span></span></span> also mentions
+               "lawful good" quite often, as that is a requirement for the class.
+            </p>
+
+            <p> Another interesting example is <span class="race_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=16">Dwarves</a><span class="tt-frame"><span
+                        class="tt-cont">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player
+                        characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                        <br /><span class="tt-desc"> Category: Race Descriptions | Page: 15 |
+                           Coded by: Nick Grundman</span></span></span></span>. Regarding character traits, their
+               section
+               mentions <span class="char_stats tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span
+                        class="tt-cont">Charisma is the measure of the character's combined
+                        physical attractiveness, persuasiveness, and personal magnetism.<br /><span class="tt-desc">
+                           Category: Character Stats | Page: 13 |
+                           Coded by: Nick Grundman</span></span></span></span> most and <span
+                  class="char_stats tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=13">Constitution</a><span class="tt-frame"><span
+                        class="tt-cont">Constitution is a term which encompasses the character’s
+                        physique, fitness, health, and resistance.<br /><span class="tt-desc"> Category: Character Stats
+                           | Page: 12 |
+                           Coded by: Nick Grundman</span></span></span></span> second. If you look closer, you see the
+               references to <span class="char_stats tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span
+                        class="tt-cont">Charisma is the measure of the character's combined
+                        physical attractiveness, persuasiveness, and personal magnetism.<br /><span class="tt-desc">
+                           Category: Character Stats | Page: 13 |
+                           Coded by: Nick Grundman</span></span></span></span> are from a single, detailed paragraph on
+               the penalties to
+               <span class="char_stats tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=14">Charisma</a><span class="tt-frame"><span
+                        class="tt-cont">Charisma is the measure of the character's combined
+                        physical attractiveness, persuasiveness, and personal magnetism.<br /><span class="tt-desc">
+                           Category: Character Stats | Page: 13 |
+                           Coded by: Nick Grundman</span></span></span></span> you will receive if you play a <span
+                  class="race_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=16">dwarf</a><span class="tt-frame"><span class="tt-cont">
+                        The race of dwarves typically dwells in hilly or mountainous regions... As player
+                        characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                        <br /><span class="tt-desc"> Category: Race Descriptions | Page: 15 |
+                           Coded by: Nick Grundman</span></span></span></span>. <span
+                  class="char_stats tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=13">Constitution</a><span class="tt-frame"><span
+                        class="tt-cont">Constitution is a term which encompasses the character’s
+                        physique, fitness, health, and resistance.<br /><span class="tt-desc"> Category: Character Stats
+                           | Page: 12 |
+                           Coded by: Nick Grundman</span></span></span></span> is similarly mentioned
+               because they have buffs in that category relative to the baseline <span
+                  class="race_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
+                        Human characters are neither given penalties nor bonuses, as they are
+                        established as the norm upon which these subtractions or additions for
+                        racial stock are based
+                        <br /><span class="tt-desc"> Category: Race Descriptions | Page: 17 |
+                           Coded by: Nick Grundman</span></span></span></span> stats.
+            </p>
+
+            <p>In general, the Table of Contents represents a clean, easy way to get a good grasp
+               of each class or race's base mechanics and playstyle.</p>
+
+
+            <div class="centered"><img src="content/analysis.png" /></div>
+
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="toc">
+         <div class="content-cols">
+
+            <div class="centered">
+               <h1>Table of Contents</h1>
+            </div>
+
+            <p> This label is created through an XSLT transformation that finds every section in
+               <span class="italic">content.xml</span>, counts how many of each unique tooltip there are, and creates
+               this
+               table here. Clicking on a title will send you to the full, marked-up description
+               of the listed class or race.
+            </p>
+
+            <table>
+               <tr>
+                  <th>
+                     <h1>Classes</h1>
+                  </th>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#magic-user" id="magic-user">Magic-user</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 23)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>13</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#cleric" id="cleric">Cleric</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 39)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>14</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>8</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-elven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-orc</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>druid</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#druid" id="druid">Druid</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 30)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>19</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>druid</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#fighter" id="fighter">Fighter</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 23)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>9</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>paladin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>ranger</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#paladin" id="paladin">Paladin</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 52)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>23</td>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>7</td>
+                           </tr>
+                           <tr>
+                              <td>lawful good</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>paladin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#ranger" id="ranger">Ranger</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 41)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>18</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>ranger</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>druid</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>paladin</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#illusionist" id="illusionist">Illusionist</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 16)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>9</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>illusionist</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#thief" id="thief">Thief</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 45)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>25</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>half-elf</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral good</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarf</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elf</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-orc</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>infravision</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#assassin" id="assassin">Assassin</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 64)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>25</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>8</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>chaotic evil</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>chaotic good</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>lawful evil</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral evil</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>neutral good</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>thieves' cant</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="classes.html#monk" id="monk">Monk</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 110)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>73</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>armor class</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>monk</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>lawful good</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>lawful evil</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+            </table>
+            <table>
+               <tr>
+                  <th>
+                     <h1>Races</h1>
+                  </th>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#dwarves" id="dwarves">Dwarves</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 50)</th>
+                           </tr>
+                           <tr>
+                              <td>dwarven</td>
+                              <td>9</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>9</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>dwarf</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>dwarves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-orcs</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#elves" id="elves">Elves</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 36)</th>
+                           </tr>
+                           <tr>
+                              <td>elven</td>
+                              <td>11</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>elves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elf</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halflings</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#gnomes" id="gnomes">Gnomes</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 25)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>illusionist</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>combat</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>gnomes</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>infravision</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#half-elves" id="half-elves">Half-elves</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 44)</th>
+                           </tr>
+                           <tr>
+                              <td>half-elven</td>
+                              <td>9</td>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>half-elves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-elf</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elf</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>druid</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>ranger</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#halflings" id="halflings">Halflings</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 32)</th>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>saving throws</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>infravision</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>halflings</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#half-orcs" id="half-orcs">Half-orcs</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 23)</th>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>half-orcs</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>advanced dungeons &amp; dragons</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>infravision</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarves</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#humans" id="humans">Humans</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 2)</th>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#preftable" id="preftable">Preftable</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 19)</th>
+                           </tr>
+                           <tr>
+                              <td>halflings</td>
+                              <td>4</td>
+                           </tr>
+                           <tr>
+                              <td>dwarves</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>elves</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>gnomes</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-elves</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-orcs</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>humans</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>dwarven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>elven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-elven</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>half-orc</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+               <tr>
+                  <td><a class="toc" href="races.html#race-table" id="race-table">Race-table</a>
+                     <p></p>
+                     <div class="content">
+                        <table class="styled-table">
+                           <tr>
+                              <th>Tooltip</th>
+                              <th>Count (Total: 111)</th>
+                           </tr>
+                           <tr>
+                              <td>level</td>
+                              <td>21</td>
+                           </tr>
+                           <tr>
+                              <td>strength</td>
+                              <td>12</td>
+                           </tr>
+                           <tr>
+                              <td>intelligence</td>
+                              <td>7</td>
+                           </tr>
+                           <tr>
+                              <td>elven</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>gnome</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>half-elven</td>
+                              <td>6</td>
+                           </tr>
+                           <tr>
+                              <td>dwarven</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>halfling</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>half-orc</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>dexterity</td>
+                              <td>5</td>
+                           </tr>
+                           <tr>
+                              <td>cleric</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>druid</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>neutral</td>
+                              <td>3</td>
+                           </tr>
+                           <tr>
+                              <td>human</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>fighter</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>paladin</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>ranger</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>magic-user</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>illusionist</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>thief</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>assassin</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>monk</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>alignment</td>
+                              <td>2</td>
+                           </tr>
+                           <tr>
+                              <td>lawful good</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>wisdom</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>constitution</td>
+                              <td>1</td>
+                           </tr>
+                           <tr>
+                              <td>charisma</td>
+                              <td>1</td>
+                           </tr>
+                        </table>
+                     </div><br />
+                  </td>
+               </tr>
+            </table>
+
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="handbook">
+         <div class="content">
+
+            <div class="centered">
+               <h1>AD&amp;D 1e Player's Handbook</h1>
+            </div>
+
+            <p> Here, we have provided the whole PDF of the original, scanned first edition
+               AD&amp;D player's handbook for you to read through and experience the challenges
+               we underwent marking up, analyzing, and HTMLifying this document. It is also
+               accessible directly <a href="content/players-handbook.pdf">here</a>, or by
+               clicking on any tooltip if you want a fullscreen version. </p>
+            <iframe src="./content/players-handbook.pdf"></iframe>
+
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="coders">
+         <div class="content-cols">
+
+
+            <div class="centered"><img src="content/encoders.png" /></div>
+
+
+            <div class="centered">
+               <h1>About The Encoders</h1>
+            </div>
+
+            <p>
+               <strong>
+                  <span class="encoders tooltip-trigger"><a class="tooltip"
+                        href="content/players-handbook.pdf#page=">Dash Geiser</a><span class="tt-frame"><span
+                           class="tt-cont"> Mr. Geiser should fill this in himself <br /><span class="tt-desc">
+                              Category: Encoder Information | Page: |
+                              Coded by: </span></span></span></span>
+               </strong>
+            </p>
+
+            <p>
+               <strong>
+                  <span class="encoders tooltip-trigger"><a class="tooltip"
+                        href="content/players-handbook.pdf#page=">Rayne Robertson</a><span class="tt-frame"><span
+                           class="tt-cont"> Rayne Robertson is a DIGIT major specializing in UX/UI design. She is on
+                           track to
+                           graduate in the fall of 2027.<br /><span class="tt-desc"> Category: Encoder Information |
+                              Page: |
+                              Coded by: </span></span></span></span>
+               </strong>
+            </p>
+
+            <p>For this project, Rayne filled out information about races, some class
+               information, some of the tooltips, and was a cutie patootie :3 </p>
+
+            <p>
+               <strong>
+                  <span class="encoders tooltip-trigger"><a class="tooltip"
+                        href="content/players-handbook.pdf#page=1">Nick Grundman</a><span class="tt-frame"><span
+                           class="tt-cont"> Nick Grundman is a DIGIT major minoring in Psychology,
+                           Data Visualization, and hoping to obtain a certificate in Human Factors. He
+                           is on track to graduate in 2028.<br /><span class="tt-desc"> Category: Encoder Information |
+                              Page: 0 |
+                              Coded by: Nick Grundman</span></span></span></span>
+               </strong>
+            </p>
+
+            <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
+               lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
+               of the basic organization on the home page, and got on everyone's nerves. </p>
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="sources">
+         <div class="content-cols">
+
+            <div class="centered">
+               <h1>Sources</h1>
+            </div>
+
+            <p>
+               <a href="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
+                  Handbook itself</a>, from the Internet Archive
+            </p>
+
+            <p>
+               <a href="https://www.transparenttextures.com/">Background image</a>, from
+               transparenttextures.com
+            </p>
+
+            <p>
+               <a href="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn">Title font</a> and
+               <a href="https://fonts.google.com/specimen/Spectral">text font</a>, both from Google Fonts
+            </p>
+
+            <p>
+               <a href="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</a>
+            </p>
+
+
+            <div class="centered"><img src="content/sources.png" /></div>
+
+         </div>
+      </div>
+   </figure>
+
+   <figure>
+      <div class="text-frame" id="ai-disclosure">
+         <div class="content-cols">
+
+
+            <div class="centered"><img src="content/ai-disclosure.png" /></div>
+
+
+            <div class="centered">
+               <h1>AI Disclosure</h1>
+            </div>
+
+            <p>For this project, AI was used in a limited manner, and only to help with certain
+               features. The broad ideas, planning, and final decisions were all our own
+               regardless of how much of the grunt work was done by an LLM. No files were written
+               entirely without <span class="race_desc tooltip-trigger"><a class="tooltip"
+                     href="content/players-handbook.pdf#page=18">human</a><span class="tt-frame"><span class="tt-cont">
+                        Human characters are neither given penalties nor bonuses, as they are
+                        established as the norm upon which these subtractions or additions for
+                        racial stock are based
+                        <br /><span class="tt-desc"> Category: Race Descriptions | Page: 17 |
+                           Coded by: Nick Grundman</span></span></span></span> oversight and edits.</p>
+
+            <p>The Javascript code that keeps the tooltips on the page was mostly written by AI.
+               Adding the boiler-plate header and footers in <span class="italic">htmlfier.xsl</span> was also debugged
+               with
+               the help of AI, but the rest of the XSLT in that file was entirely
+               hand-written.</p>
+
+            <p>Dr. Elisa Beshero-Bondar, an LLM in her own right, also contributed to this
+               project by writing and providing to us <span class="italic">idTransform-analyze-string.xsl</span>. We
+               then
+               bastardized her work somewhat by using AI to add some stipulations on when it
+               should add the &lt;rs&gt; elements and a couple other minor changes.</p>
+
+            <p>None of the XML for this project was in any written, spell-checked, formatted, or
+               otherwise processed by an AI.</p>
+         </div>
+      </div>
+   </figure>
+
+   <div class="text-frame">
+      <footer><a href="https://dashgei.github.io/AdvancedDungeonsAndDragonsProject/">Guide to the AD&amp;D 1e Player's
+            Handbook</a> © 2026 by
+         <a href="https://github.com/DashGei">Dash Geiser</a>, <a href="https://github.com/raynerobertson">Rayne
+            Robertson</a>, and <a href="https://codeberg.org/nickGru">Nick Grundman</a> is licensed under
+         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA
+            4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;" /><img
+            src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;" /><img
+            src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;" /><img
+            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt=""
+            style="max-width: 1em;max-height:1em;margin-left: .2em;" />
+      </footer>
+   </div>
+</body>
+
 </html>
