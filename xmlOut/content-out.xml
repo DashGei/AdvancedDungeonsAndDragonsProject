@@ -188,11 +188,11 @@
                   the least favorable table and progression as regards missile and melee <rs type="#combat_desc" ref="#combat">combat</rs>.
                   Furthermore, they can wear no armor and have few weapons they can use, for martial
                   training is so foreign to magic-use as to make the two almost mutually exclusive.
-                  Magic-users can be of any alignment (explained hereafter). </p>
+                  Magic-users can be of any <rs type="#align_desc" ref="#alignment">alignment</rs> (explained hereafter). </p>
                <p>When a magic-user begins his or her profession, the character is usually assumed
                   to possess a strange tome in which he or she has scribed the formulae for some of
                   the spells known to the character. This spell book, and each book later added (as
-                  the magic-user advances in <rs type="#char_build" ref="#level">level</rs>s of ability, a book of spells for each higher
+                  the magic-user advances in levels of ability, a book of spells for each higher
                   <rs type="#char_build" ref="#level">level</rs> of spells which become usable will have to have been prepared through study
                   and research), must be maintained by the magic-user. He or she must memorize and
                   prepare for the use of each spell, and its casting makes it necessary to reabsorb
@@ -203,14 +203,14 @@
                   employ. Most magic scrolls, wands, staves, and many of the miscellaneous items of
                   magic are usable only by this class. Thus, while magic-users are not strong in
                   <rs type="#combat_desc" ref="#combat">combat</rs> with weapons, they are possibly the most fearsome of all character classes
-                  when high <rs type="#char_build" ref="#level">level</rs>s of ability are finally attained. Survival to that point can be a
-                  problem, however, as low-<rs type="#char_build" ref="#level">level</rs> magic-users are quite weak. </p>
+                  when high levels of ability are finally attained. Survival to that point can be a
+                  problem, however, as low-level magic-users are quite weak. </p>
                <p>When a magic-user attains 11th <rs type="#char_build" ref="#level">level</rs> (Wizard) or higher, he or she may enchant
                   items or scribe magic scrolls. This process requires the undivided attention of
                   the magic-user for quite long periods of time - weeks to months - and it is also
                   costly. As the Dungeon Master is carefully instructed to keep exact record of game
-                  time spent in such activity, the magic-user will effectively remove hims<rs type="#race_desc" ref="#elf">elf</rs> or
-                  hers<rs type="#race_desc" ref="#elf">elf</rs> from a number of adventures while enchanting items or inscribing scrolls
+                  time spent in such activity, the magic-user will effectively remove himself or
+                  herself from a number of adventures while enchanting items or inscribing scrolls
                   of magic spells. As this relative inactivity means that the character will not get
                   experience points and treasure (monetary or magical) gained from adventures which
                   take place during the inactive period, it is not usual for a Wizard to manufacture
@@ -385,8 +385,7 @@
                </label>
                <p>As has been stated previously in the section detailing <emph rend="bold">CHARACTER
                      ABILITIES</emph>, the principal attribute of a cleric is <rs type="#char_stats" ref="#wis">wisdom</rs>. A character
-                  must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> ability score of 9 (13 if a multi-classed half-elven
-                  cleric but 9 if a multi-classed <rs type="#race_desc" ref="#half-orc">half-orc</rs> cleric). If <rs type="#char_stats" ref="#wis">wisdom</rs> ability is greater
+                  must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> ability score of 9 (13 if a multi-classed <rs type="#race_desc" ref="#half-elven">half-elven</rs> cleric but 9 if a multi-classed <rs type="#race_desc" ref="#half-orc">half-orc</rs> cleric). If <rs type="#char_stats" ref="#wis">wisdom</rs> ability is greater
                   than 15, the character adds 10% to experience (q.v.) awarded to him or her by the
                   referee. Example: A cleric character gains an award of 975 experience points from
                   the DM after a successful adventure. Because the character has a <rs type="#char_stats" ref="#wis">wisdom</rs> ability
@@ -400,9 +399,9 @@
                <p>This class of character bears a certain resemblance to religious orders of
                   knighthood of medieval times. The cleric has an eight-sided die (d8) per <rs type="#char_build" ref="#level">level</rs> to
                   determine how many hit points (q.v.) he or she has. The cleric is dedicated to a
-                  deity, or deities, and at the same time a skilled <rs type="#combat_desc" ref="#combat">combat</rs>ant at arms. The cleric
-                  can be of any alignment (q.v.) save (true) neutral (see <rs type="#class_desc" ref="#druid">Druid</rs> hereafter)
-                  alignment, depending upon that of the deity the cleric serves. All clerics have
+                  deity, or deities, and at the same time a skilled combatant at arms. The cleric
+                  can be of any <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.) save (true) <rs type="#align_desc" ref="#neutral">neutral</rs> (see <rs type="#class_desc" ref="#druid">Druid</rs> hereafter)
+                  <rs type="#align_desc" ref="#alignment">alignment</rs>, depending upon that of the deity the cleric serves. All clerics have
                   certain holy symbols which aid them and give power to their spells. All are
                   likewise forbidden to use edged and/or pointed weapons which shed blood. All
                   clerics have their own spells, bestowed upon them by their deity for correct and
@@ -419,16 +418,16 @@
                <p>The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
                   demons and devils. are detailed in <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>; MONSTER
-                  MANUAL. The matrix showing what effect clerics of various <rs type="#char_build" ref="#level">level</rs>s have upon such
+                  MANUAL. The matrix showing what effect clerics of various levels have upon such
                   creatures is for use by the Dungeon Master only. As a rule of thumb, a cleric is
                   effective against any undead monster whose hit dice are not greater than those of
                   the cleric. Only high <rs type="#char_build" ref="#level">level</rs> clerics have any hope of driving away or influencing
                   demons or devils.</p>
-               <p>Only <rs type="#race_desc" ref="#human">human</rs>s will normally have clericism as their sole class: thus they are the
+               <p>Only <rs type="#race_desc" ref="#humans">humans</rs> will normally have clericism as their sole class: thus they are the
                   only clerics with unlimited advancement in <rs type="#char_build" ref="#level">level</rs>.</p>
-               <p>Clerics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as <rs type="#class_desc" ref="#fighter">fighter</rs>s (the
+               <p>Clerics have nearly as good a prospect of success in melee <rs type="#combat_desc" ref="#combat">combat</rs> as fighters (the
                   best in such situations). They move upwards in <rs type="#combat_desc" ref="#combat">combat</rs> ability in steps consisting
-                  of three ability <rs type="#char_build" ref="#level">level</rs>s. Similarly, they make <emph rend="italic">saving
+                  of three ability levels. Similarly, they make <emph rend="italic">saving
                      throws</emph> (q.v.) against magical and poison attacks in like steps.</p>
                <p>Clerics can employ a fair number of magic items including most potions; clerical
                   and "protection" scrolls; most rings; some wands, rods, and staves; many other
@@ -438,7 +437,7 @@
                <p>When a cleric achieves 8th <rs type="#char_build" ref="#level">level</rs> (Patriarch or Matriarch) he or she automatically
                   attracts followers if the cleric establishes a place of worship — a building of
                   not less than 2,000 square feet in floor area and serve without pay so long as the
-                  cleric does not change deities and/or alignment. These followers number between 20
+                  cleric does not change deities and/or <rs type="#align_desc" ref="#alignment">alignment</rs>. These followers number between 20
                   and 200 (2d10, totaled, and multiplied by 10). In addition, there will be
                   followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee
                   will relay the types and numbers at the appropriate time.</p>
@@ -448,7 +447,7 @@
                   floor. It can be a castle, a monastery, an abbey or the like. It must be dedicated
                   to the cleric's deity (or deities). The cost of construction will be only one-half
                   the usual for such a place because of religious help. If the cleric then clears
-                  the surrounding territory and <rs type="#race_desc" ref="#human">human</rs>s dwell in this area, there will be a monthly
+                  the surrounding territory and <rs type="#race_desc" ref="#humans">humans</rs> dwell in this area, there will be a monthly
                   revenue of 9 silver pieces per inhabitant from trade, taxation, and tithes.</p>
                <p>
                   <emph rend="bold">CLERICS TABLE I</emph>
@@ -935,15 +934,17 @@
                   <emph rend="bold">The <rs type="#class_desc" ref="#druid">Druid</rs>
                   </emph>
                </label>
-               <p>The druid is a sub-class of <rs type="#class_desc" ref="#cleric">cleric</rs>s. They are the only absolute neutrals (see
-                     <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as
+               <p>The druid is a sub-class of clerics. They are the only absolute neutrals (see
+                     <emph rend="bold">
+                     <rs type="#align_desc" ref="#alignment">ALIGNMENT</rs>
+                  </emph>), viewing good and evil, law and chaos, as
                   balancing forces of nature which are necessary for the continuation of all things.
                   As priests of nature, they must have a minimum <rs type="#char_stats" ref="#wis">wisdom</rs> of 12 and a <rs type="#char_stats" ref="#cha">charisma</rs> of 15.
                   Both of these major attributes must exceed 15 if a druid is to gain a 10% bonus to
                   earned experience.</p>
                <p>It will be noted that the spells usable by druids are more attuned to nature and
-                  the outdoors than are the spells of other <rs type="#class_desc" ref="#cleric">cleric</rs>s or <rs type="#class_desc" ref="#magic-user">magic-user</rs>s.</p>
-               <p>Nonetheless, druids serve to <rs type="#char_stats" ref="#str">strength</rs>en, protect, and revitalize as the usual
+                  the outdoors than are the spells of other clerics or magic-users.</p>
+               <p>Nonetheless, druids serve to strengthen, protect, and revitalize as the usual
                   <rs type="#class_desc" ref="#cleric">cleric</rs> does. The more powerful druidic spells, as well as their wider range of
                   weaponry, make up for the fact that druids are unable to use any armor or shields
                   other than leather armor and wooden shields (metallic armor spoils their magical
@@ -960,11 +961,11 @@
                   hostile, druids would not destroy it, although nothing would prevent them from
                   changing the nature of the place if the desire and wherewithal existed. In similar
                   fashion, they avoid slaying wild animals or even domestic ones except as necessary
-                  for s<rs type="#race_desc" ref="#elf">elf</rs>-preservation and sustenance. </p>
+                  for self-preservation and sustenance. </p>
                <p>If druids observe any creature destroying their charges, the druids are unlikely
                   to risk their lives to prevent the destruction. Rather, it is probable that the
                   druids will seek retribution and revenge at a later date as opportunity presents
-                  its<rs type="#race_desc" ref="#elf">elf</rs>. </p>
+                  itself. </p>
                <p>In connection with their nature worship, druids have certain innate powers which
                   are gained at higher <rs type="#char_build" ref="#level">level</rs>. At 3rd <rs type="#char_build" ref="#level">level</rs> (Initiate of the 1st Circle), a druid
                   gains the following obilities:</p>
@@ -1000,14 +1001,14 @@
                   (Initiate of the 1st Circle), and with each <rs type="#char_build" ref="#level">level</rs> increase thereafter, a druid
                   gains a language of his choice: centaur, dryad, elvish, faun, <rs type="#race_desc" ref="#gnome">gnome</rs>, green dragon,
                   hill giant, lizardman, manticore, nixie, pixie, sprite, treantish.</p>
-               <p>In melee <rs type="#combat_desc" ref="#combat">combat</rs>, druids fight as <rs type="#class_desc" ref="#cleric">cleric</rs>s, but they do suffer somewhat from their
+               <p>In melee <rs type="#combat_desc" ref="#combat">combat</rs>, druids fight as clerics, but they do suffer somewhat from their
                   inability to wear protective armor of metal. They likewise make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>
-                  (q.v.) as <rs type="#class_desc" ref="#cleric">cleric</rs>s, but against fire and lightning (electrical) attacks they get a
+                  (q.v.) as clerics, but against fire and lightning (electrical) attacks they get a
                   bonus of +2 on their dice rolls.</p>
                <p>Druids can use those magic items not otherwise proscribed which are for all
-                  classes and those for regular <rs type="#class_desc" ref="#cleric">cleric</rs>s which are not written, i.e. books and
+                  classes and those for regular clerics which are not written, i.e. books and
                   scrolls.</p>
-               <p>At the upper <rs type="#char_build" ref="#level">level</rs>s there are only a limited number of characters. At 12th <rs type="#char_build" ref="#level">level</rs>
+               <p>At the upper levels there are only a limited number of characters. At 12th <rs type="#char_build" ref="#level">level</rs>
                   (Druid) there can be but nine of these nature priests. Each such 12th <rs type="#char_build" ref="#level">level</rs> druid
                   is the leader of a body of lesser druids and will have an entourage of three of
                   their underlings, i.e. the lowest (in experience) Druid (12th <rs type="#char_build" ref="#level">level</rs>) will have
@@ -1018,7 +1019,7 @@
                <p>Above all other druids is a lone figure, The Great Druid. The supreme druid is
                   always attended by nine Initiates of the 9th Circle.</p>
                <p>(Note: It is possible that other henchmen and hirelings, as well as worshippers,
-                  will be found with any particular druid. All servitors of upper-<rs type="#char_build" ref="#level">level</rs> druids are
+                  will be found with any particular druid. All servitors of upper-level druids are
                   faithful protectors. They are not otherwise considered henchmen (q.v.) per se.) </p>
                <p>At such time as a druid class player character attains experience points
                   sufficient to advance him or her to Druid (12th <rs type="#char_build" ref="#level">level</rs>), the corresponding powers
@@ -1026,7 +1027,7 @@
                <list type="numeric" n="1">
                   <item> If there are currently fewer than nine other characters of Druid <rs type="#char_build" ref="#level">level</rs>, or </item>
                   <item> The player character bests one of the nine Druid <rs type="#char_build" ref="#level">level</rs> characters in spell
-                     or hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs>. If the <rs type="#combat_desc" ref="#combat">combat</rs> is not mortal, the losing <rs type="#combat_desc" ref="#combat">combat</rs>ant drops
+                     or hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs>. If the <rs type="#combat_desc" ref="#combat">combat</rs> is not mortal, the losing combatant drops
                      the exact number of experience points necessary to place him or her in the
                      beginning of the next lower <rs type="#char_build" ref="#level">level</rs>. </item>
                </list>
@@ -1038,7 +1039,7 @@
                   Archdruid becoming the Great Druid. Multiple attempts to move upwards are possible
                   as long as the character survives.</p>
                <p>
-                  <emph rend="bold">DRUIDS (<rs type="#class_desc" ref="#cleric">Cleric</rs>s) TABLE I.</emph>
+                  <emph rend="bold">DRUIDS (Clerics) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1165,7 +1166,7 @@
                   </f>
                </fs>
                <p>
-                  <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRUIDS (<rs type="#class_desc" ref="#cleric">CLERIC</rs>S)</emph>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs>—DRUIDS (CLERICS)</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1352,7 +1353,7 @@
                </fs>
                <p>Druids as a class do not dwell permanently in castles, or even in cities or towns.
                   All druids prefer to live in scared groves, dwelling in sod, log, or stone
-                  buildings of smallish size. When attaining <rs type="#char_build" ref="#level">level</rs>s above the 1 lth, characters will
+                  buildings of smallish size. When attaining levels above the 1 lth, characters will
                   generally inhabit building complexes set in woodlands and similar natural
                   surroundings.</p>
             </div>
@@ -1372,7 +1373,7 @@
                   sub-classes of fighters) is so strong in this regard. Fighters ore the strongest
                   of characters in regards to sheer physical <rs type="#char_stats" ref="#str">strength</rs>, and they are the best at
                   hand-to-hand <rs type="#combat_desc" ref="#combat">combat</rs> Any sort of armor or weapon is usable by fighters. Fighters
-                  may be of any alignment - good or evil, lawful or chaotic, or neutral. </p>
+                  may be of any <rs type="#align_desc" ref="#alignment">alignment</rs> - good or evil, lawful or chaotic, or <rs type="#align_desc" ref="#neutral">neutral</rs>. </p>
                <p>Although fighters do not have magic spells to use, their armor and weapons can
                   compensate. They have the most advantageous <rs type="#combat_desc" ref="#combat">combat</rs> table and generally have good
                   saving throw (q.v.) possibilities as well. </p>
@@ -1502,8 +1503,8 @@
                   <emph rend="bold">The <rs type="#class_desc" ref="#paladin">Paladin</rs>
                   </emph>
                </label>
-               <p>A paladin character is a <rs type="#class_desc" ref="#fighter">fighter</rs> sub-class, but unlike normal <rs type="#class_desc" ref="#fighter">fighter</rs>s, all
-                  paladins must begin as lawful good in alignment (q.v.) and always remain lawful
+               <p>A paladin character is a <rs type="#class_desc" ref="#fighter">fighter</rs> sub-class, but unlike normal fighters, all
+                  paladins must begin as <rs type="#align_desc" ref="#lawfulgood">lawful good</rs> in <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.) and always remain lawful
                   good or absolutely lose all of the special powers which are given to them. They
                   have both fighting abilities and limited spell powers (at high <rs type="#char_build" ref="#level">level</rs>). To become a
                   paladin a character must be <rs type="#race_desc" ref="#human">human</rs>, have a <rs type="#char_stats" ref="#str">strength</rs> of not less than 12, a minimum
@@ -1513,7 +1514,8 @@
                   Dungeon Master. </p>
                <p>Law and good deeds are the meat and drink of paladins. If they ever knowingly
                   perform an act which is chaotic in nature, they must seek a high <rs type="#char_build" ref="#level">level</rs> (7th or
-                  above) <rs type="#class_desc" ref="#cleric">cleric</rs> of lawful good alignment, confess their sin, and do penance as
+                  above) <rs type="#class_desc" ref="#cleric">cleric</rs> of <rs type="#align_desc" ref="#lawfulgood">lawful good</rs>
+                  <rs type="#align_desc" ref="#alignment">alignment</rs>, confess their sin, and do penance as
                   prescribed by the <rs type="#class_desc" ref="#cleric">cleric</rs>. If a paladin should ever knowingly and willingly perform
                   on evil act, he or she loses the status of paladinhood immediately and irrevocably
                   All benefits are then lost, and no deed or magic can restore the character to
@@ -1532,8 +1534,8 @@
                      experience the paladin has attained, but laying on hands can be performed but
                      once per day. </item>
                   <item> The ability to cure disease of any sort; this can be done once per week for
-                     each five <rs type="#char_build" ref="#level">level</rs>s of experience the paladin has attained, i.e. at <rs type="#char_build" ref="#level">level</rs>s 1
-                     through 5 one disease per week, at <rs type="#char_build" ref="#level">level</rs>s 6 through 10 two diseases, at <rs type="#char_build" ref="#level">level</rs>s
+                     each five levels of experience the paladin has attained, i.e. at levels 1
+                     through 5 one disease per week, at levels 6 through 10 two diseases, at levels
                      11 through 15 three diseases, ect. </item>
                   <item> The continuing emanation of a protection from evil (see <emph rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the paladin. </item>
                </list>
@@ -1560,7 +1562,7 @@
                      magic) at the <rs type="#char_build" ref="#level">level</rs> of magic use equal to the experience <rs type="#char_build" ref="#level">level</rs> of the paladin. </item>
                   <item> At 9th <rs type="#char_build" ref="#level">level</rs> (through 20th <rs type="#char_build" ref="#level">level</rs>) of experience, paladins gain the ability
                      to employ <rs type="#class_desc" ref="#cleric">cleric</rs> spells (q.v.). They may never use scrolls of spells, however,
-                     except those normally usable by <rs type="#class_desc" ref="#fighter">fighter</rs>s. </item>
+                     except those normally usable by fighters. </item>
                </list>
                <p>The following strictures apply to paladins:</p>
                <list type="numeric" n="1">
@@ -1583,25 +1585,27 @@
                </p>
                <list type="numeric" n="2">
                   <item> They will never retain wealth, keeping only sufficient treasures to support
-                     thems<rs type="#race_desc" ref="#elves">elves</rs> in a modest manner, pay henchmen, men-at-arms, and servitors, and to
+                     themselves in a modest manner, pay henchmen, men-at-arms, and servitors, and to
                      construct or maintain a small castle. (Your DM will give details of this as
                      necessary.) Excess is given away, as is the tithe (see 3. below). </item>
                   <item> An immediate tithe (10%) of all income - be it treasure, wages, or whatever
-                     - must be given to whatever charitable religious institution (not a <rs type="#class_desc" ref="#cleric">cleric</rs>al
-                     player character) of lawful good alignment the paladin selects.</item>
-                  <item> Paladins will have henchmen of lawful good alignment and none other; they
-                     will associate only with characters and creatures of good alignment; paladins
+                     - must be given to whatever charitable religious institution (not a clerical
+                     player character) of <rs type="#align_desc" ref="#lawfulgood">lawful good</rs>
+                     <rs type="#align_desc" ref="#alignment">alignment</rs> the paladin selects.</item>
+                  <item> Paladins will have henchmen of <rs type="#align_desc" ref="#lawfulgood">lawful good</rs>
+                     <rs type="#align_desc" ref="#alignment">alignment</rs> and none other; they
+                     will associate only with characters and creatures of good <rs type="#align_desc" ref="#alignment">alignment</rs>; paladins
                      can join a company of adventurers which contains non-evil neutrals only on a
                      single expedition basis, and only if some end which will further the cause of
-                     lawful good is purposed. </item>
+                     <rs type="#align_desc" ref="#lawfulgood">lawful good</rs> is purposed. </item>
                   <item> If possible, paladins will take service or form an alliance with lawful
-                     good characters, whether players or not, who are <rs type="#class_desc" ref="#cleric">cleric</rs>s or <rs type="#class_desc" ref="#fighter">fighter</rs>s (of noble
+                     good characters, whether players or not, who are clerics or fighters (of noble
                      status). </item>
                </list>
                <p>Paladins do not attract a body of men-at-arms to service as do regular
-                  <rs type="#class_desc" ref="#fighter">fighter</rs>s.</p>
+                  fighters.</p>
                <p>
-                  <emph rend="bold">PALADINS (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S) TABLE I.</emph>
+                  <emph rend="bold">PALADINS (FIGHTERS) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1707,7 +1711,7 @@
                <p>Paladins gain 3 h.p. per <rs type="#char_build" ref="#level">level</rs> after the 9th.</p>
                <p>
                   <emph rend="bold">SPELLS USABLE BY CLASS AND <rs type="#char_build" ref="#level">LEVEL</rs> — PALADINS
-                  (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S)</emph>
+                  (FIGHTERS)</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -1839,8 +1843,8 @@
                   </emph>
                </label>
                <p>Rangers are a sub-class of <rs type="#class_desc" ref="#fighter">fighter</rs> who are adept at woodcraft, tracking, scouting,
-                  and infiltration and spying. All rangers must be of good alignment (q.v.),
-                  although they can be lawful, chaotic, or neutral otherwise. A ranger must have
+                  and infiltration and spying. All rangers must be of good <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.),
+                  although they can be lawful, chaotic, or <rs type="#align_desc" ref="#neutral">neutral</rs> otherwise. A ranger must have
                   <rs type="#char_stats" ref="#str">strength</rs> of not less than 13, <rs type="#char_stats" ref="#int">intelligence</rs> of not less than 13, <rs type="#char_stats" ref="#wis">wisdom</rs> of not less
                   than 14, and a 14 or greater <rs type="#char_stats" ref="#con">constitution</rs>. If the ranger has ability scores of
                   greater than 15 in <rs type="#char_stats" ref="#str">strength</rs>, <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#wis">wisdom</rs>, he or she gains the benefit
@@ -1848,11 +1852,11 @@
                <p>Unlike other <rs type="#class_desc" ref="#fighter">fighter</rs>-types, rangers have eight-sided hit dice (d8) but at first
                   <rs type="#char_build" ref="#level">level</rs> they get two, rather than but one, hit dice. It should also be noted that
                   rangers get 11 hit dice rather than the 9 of other <rs type="#class_desc" ref="#fighter">fighter</rs>-types. In addition to
-                  considerable prowess as <rs type="#class_desc" ref="#fighter">fighter</rs>s, rangers have <rs type="#class_desc" ref="#druid">druid</rs>ic and magical spell
+                  considerable prowess as fighters, rangers have druidic and magical spell
                   capabilities when they attain high <rs type="#char_build" ref="#level">level</rs>; thus, they are very formidable
                   opponents, for they have other abilities and benefits as well:</p>
                <list type="numeric" n="1">
-                  <item>When fighting <rs type="#race_desc" ref="#human">human</rs>oid-type creatures of the "giant class", listed
+                  <item>When fighting humanoid-type creatures of the "giant class", listed
                      hereafter, rangers add 1 hit point for each <rs type="#char_build" ref="#level">level</rs> of experience they have
                      attained to the points of damage scored when they hit in melee <rs type="#combat_desc" ref="#combat">combat</rs>. Giant
                      class creatures are: bugbears, ettins, giants, gnolls, goblins, hobgoblins,
@@ -1860,9 +1864,9 @@
                      bugbear in melee <rs type="#combat_desc" ref="#combat">combat</rs>, and the damage done to the opponent will be according
                      to the ranger's weapon type, modified by <rs type="#char_stats" ref="#str">strength</rs>, and +5 (for his or her
                      experience <rs type="#char_build" ref="#level">level</rs>) because the opponent is a bugbear — a "giant class"
-                     <rs type="#race_desc" ref="#human">human</rs>oid.</item>
+                     humanoid.</item>
                   <item>Rangers surprise (q.v.) opponents 50% of the time (d6, scare 1 through 3)
-                     and are thems<rs type="#race_desc" ref="#elves">elves</rs> surprised only 16⅔% of time (d6, score 1).</item>
+                     and are themselves surprised only 16⅔% of time (d6, score 1).</item>
                   <item>Tracking is possible both outdoors and underground in dungeons and like
                      settings:</item>
                   <item>
@@ -1938,9 +1942,9 @@
                   </f>
                </fs>
                <list type="4" n="4">
-                  <item> At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited <rs type="#class_desc" ref="#druid">druid</rs>ic spell ability, and additional
+                  <item> At 8th <rs type="#char_build" ref="#level">level</rs>, rangers gain limited druidic spell ability, and additional
                      spells are added through 17th <rs type="#char_build" ref="#level">level</rs>. </item>
-                  <item> At 9th <rs type="#char_build" ref="#level">level</rs> rangers gain limited <rs type="#class_desc" ref="#magic-user">magic-user</rs> spell ability, as with <rs type="#class_desc" ref="#druid">druid</rs>ic
+                  <item> At 9th <rs type="#char_build" ref="#level">level</rs> rangers gain limited <rs type="#class_desc" ref="#magic-user">magic-user</rs> spell ability, as with druidic
                      spell ability. Rangers cannot read <rs type="#class_desc" ref="#druid">druid</rs> or <rs type="#class_desc" ref="#magic-user">magic-user</rs> spells from magic
                      scrolls in any event. </item>
                   <item> At 10th <rs type="#char_build" ref="#level">level</rs> (Ranger Lord), rangers are able to employ all non-written
@@ -1952,7 +1956,7 @@
                </list>
                <p>The following restrictions and strictures apply to rangers:</p>
                <list type="4" n="1">
-                  <item> Any change to non-good alignment immediately strips the ranger of all
+                  <item> Any change to non-good <rs type="#align_desc" ref="#alignment">alignment</rs> immediately strips the ranger of all
                      benefits, and the character becomes a <rs type="#class_desc" ref="#fighter">fighter</rs>, with eight-sided hit dice, ever
                      after, and can never regain ranger status.</item>
                   <item> Rangers may not hire men-at-arms, servants, aides, or henchmen until they
@@ -1967,7 +1971,7 @@
                   rangers construct strongholds, they conform to the <rs type="#class_desc" ref="#fighter">fighter</rs> class in other
                   respects</p>
                <p>
-                  <emph rend="bold">RANGERS (<rs type="#class_desc" ref="#fighter">FIGHTER</rs>S) TABLE I.</emph>
+                  <emph rend="bold">RANGERS (FIGHTERS) TABLE I.</emph>
                </p>
                <fs type="table">
                   <f name="row">
@@ -2091,11 +2095,11 @@
                </label>
                <p>The race of dwarves typically dwells in hilly or mountainous regions. For details
                   of the race in general the reader is referred to <emph rend="bold">ADVANCED
-                     DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
+                     DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
                   and their cousins the "mountain dwarves" can be considered.</p>
-               <p>A character of the dwarven race can be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), a thief,
-                  or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a dwarven character
-                  to opt to work simdltaneously in the <rs type="#class_desc" ref="#fighter">fighter</rs> and thief classes; in the latter
+               <p>A character of the <rs type="#race_desc" ref="#dwarven">dwarven</rs> race can be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 9th <rs type="#char_build" ref="#level">level</rs>), a thief,
+                  or an assassin (maximum of 9th <rs type="#char_build" ref="#level">level</rs>). It is also possible for a <rs type="#race_desc" ref="#dwarven">dwarven</rs> character
+                  to opt to work simultaneously in the <rs type="#class_desc" ref="#fighter">fighter</rs> and thief classes; in the latter
                   event the <rs type="#race_desc" ref="#dwarf">dwarf</rs> will be limited to the armor permitted a thief when performing any
                   functions of that class. Experience will always be divided between the two classes
                   also, even though the <rs type="#race_desc" ref="#dwarf">dwarf</rs> may no longer advance upwards in fighting ability
@@ -2107,18 +2111,20 @@
                   (see <emph rend="bold">
                      <rs type="#combat_desc" ref="#combat">COMBAT</rs>, <rs type="#combat_desc" ref="#saving_throws">Saving Throws</rs>)</emph> against attacks by magic
                   wands, staves, rods and spells. This bonus is + 1 for every 3% points of
-                  <rs type="#char_stats" ref="#con">constitution</rs> ability. Thus, if o <rs type="#race_desc" ref="#dwarf">dwarf</rs> had a <rs type="#char_stats" ref="#con">constitution</rs> of 7 he or she would
+                  <rs type="#char_stats" ref="#con">constitution</rs> ability. Thus, if a <rs type="#race_desc" ref="#dwarf">dwarf</rs> had a <rs type="#char_stats" ref="#con">constitution</rs> of 7 he or she would
                   gain a +2 on dice rolls made as <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>, at 14 <rs type="#char_stats" ref="#con">constitution</rs> the bonus would
                   be +4, and at 18 <rs type="#char_stats" ref="#con">constitution</rs> the bonus would be the maximum normally possible,
                   +5.</p>
-               <p>Similarly, dwarves have exceptional <rs type="#char_stats" ref="#con">constitution</rs>al <rs type="#char_stats" ref="#str">strength</rs> with regard to toxic
-                  substances, ingested or injected Therefore, a11 dwarven characters make saving
+               <p>Similarly, dwarves have exceptional constitutional <rs type="#char_stats" ref="#str">strength</rs> with regard to toxic
+                  substances, ingested or injected Therefore, all <rs type="#race_desc" ref="#dwarven">dwarven</rs> characters make saving
                   throws against poison in the same manner and with the same bonuses as they do
                   against magical attacks from wands, staves, rods, and spells.</p>
-               <p>All dwarves are able to speak the following languages (q...): dwarven, <rs type="#race_desc" ref="#gnome">gnome</rs>,
-                  goblin, kobold, and orcish; in addition, dwarven characters are able to speak the
-                  "common tongue" of all <rs type="#race_desc" ref="#human">human</rs>kind. However, except for their alignment language
-                  (see <emph rend="bold">ALIGNMENT</emph>), they are unable to learn more than two
+               <p>All dwarves are able to speak the following languages (q...): <rs type="#race_desc" ref="#dwarven">dwarven</rs>, <rs type="#race_desc" ref="#gnome">gnome</rs>,
+                  goblin, kobold, and orcish; in addition, <rs type="#race_desc" ref="#dwarven">dwarven</rs> characters are able to speak the
+                  "common tongue" of all humankind. However, except for their <rs type="#align_desc" ref="#alignment">alignment</rs> language
+                  (see <emph rend="bold">
+                     <rs type="#align_desc" ref="#alignment">ALIGNMENT</rs>
+                  </emph>), they are unable to learn more than two
                   additional languages regardless of their <rs type="#char_stats" ref="#int">intelligence</rs> ability. </p>
                <p>Dwarves are able to see radiation in the infra-red spectrum, so they can see up to
                   60' in the dark noting varying degrees of heat radiation. This ability is known as
@@ -2159,29 +2165,31 @@
                      </fs>
                   </f>
                </fs>
-               <p>Note that the dwarven character must be actively seeking to determine the
+               <p>
+                  <emph rend="italtics">Note that the <rs type="#race_desc" ref="#dwarven">dwarven</rs> character must be actively seeking to determine the
                   phenomenon in question in order to be able to determine the answer; the
-                  information does not simply spring to mind unbidden. </p>
+                  information does not simply spring to mind unbidden.</emph>
+               </p>
                <p>In melee <rs type="#combat_desc" ref="#combat">combat</rs> (see <emph rend="bold">
                      <rs type="#combat_desc" ref="#combat">COMBAT</rs>),</emph> dwarves add 1 to their dice
-                  rolls to hit opponents who are <rs type="#race_desc" ref="#half-orc">half-orc</rs>s, goblins, hobgoblins, or orcs. When being
+                  rolls to hit opponents who are <rs type="#race_desc" ref="#half-orcs">half-orcs</rs>, goblins, hobgoblins, or orcs. When being
                   attacked by ogres, trolls, ogre magi, giants, and/or titans, dwarves subtract 4
                   from their opponents' "to hit" dice rolls because of the dwarves' small size and
                   <rs type="#combat_desc" ref="#combat">combat</rs> ability against these much bigger creatures.</p>
-               <p>As has already been noted, dwarven characters get a bonus of 1 added to their
+               <p>As has already been noted, <rs type="#race_desc" ref="#dwarven">dwarven</rs> characters get a bonus of 1 added to their
                   initial <rs type="#char_stats" ref="#con">constitution</rs> ability, and a penalty of 1 on their <rs type="#char_stats" ref="#cha">charisma</rs> score due to
                   racial characteristics. It is very important to note the actual <rs type="#char_stats" ref="#cha">charisma</rs> score
-                  prior to racial adjustment, however, for dwarven characters do not suffer <rs type="#char_stats" ref="#cha">charisma</rs>
+                  prior to racial adjustment, however, for <rs type="#race_desc" ref="#dwarven">dwarven</rs> characters do not suffer <rs type="#char_stats" ref="#cha">charisma</rs>
                   penalties, nor are they limited to a 16 <rs type="#char_stats" ref="#cha">charisma</rs> maximum with regard to their own
                   race. For example, let us suppose a player who has rolled a <rs type="#char_stats" ref="#cha">charisma</rs> score of 18
-                  decides to have a dwarven character, thus reducing <rs type="#char_stats" ref="#cha">charisma</rs> score by 1 due to
+                  decides to have a <rs type="#race_desc" ref="#dwarven">dwarven</rs> character, thus reducing <rs type="#char_stats" ref="#cha">charisma</rs> score by 1 due to
                   racial characteristics. However, the highest score possible for a <rs type="#race_desc" ref="#dwarf">dwarf</rs> is 16 (see
                      <emph rend="bold">CHARACTER ABILITIES, <rs type="#char_stats" ref="#cha">CHARISMA</rs> TABLE)</emph>, so the
                   character's <rs type="#char_stats" ref="#cha">charisma</rs> score is recorded as 16 (le), the parenthetical number being
                   the actual score rolled. With regard to non-dwarven henchmen, the character is
                   limited to a maximum of 8, but with regard to dwarves the character has a score of
                   18 <rs type="#char_stats" ref="#cha">charisma</rs>,'so up to 15 henchmen would serve the character if the additional
-                  servitors'(0ver and above 8) were thems<rs type="#race_desc" ref="#elves">elves</rs> dwarves. </p>
+                  servitors (over and above 8) were themselves dwarves. </p>
             </div>
             <div n="elves">
                <label>
@@ -2190,56 +2198,61 @@
                   </emph>
                </label>
                <p>There are many sorts of elves, and descriptions of the differing types are found
-                  in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> Elven
+                  in <emph rend="bold">
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER MANUAL.</emph>
+                  <rs type="#race_desc" ref="#elven">Elven</rs>
                   player characters are always considered to be high elves, the most common sort of
                   <rs type="#race_desc" ref="#elf">elf</rs>. </p>
-               <p>A character of elven stock can opt to be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), o
-                  <rs type="#class_desc" ref="#magic-user">magic-user</rs> (maximum of 11th <rs type="#char_build" ref="#level">level</rs>), a thief, or on assassin (maximum of 10th
-                  <rs type="#char_build" ref="#level">level</rs>). An elven character can also be multi-classed, i.e. a <rs type="#class_desc" ref="#fighter">fighter</rs>/<rs type="#class_desc" ref="#magic-user">magic-user</rs>, a
-                  <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, a <rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief or a <rs type="#class_desc" ref="#fighter">fighter</rs>/<rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief. If the character
-                  is multi-clossed, the following restrictions and strictures apply: Although able
+               <p>A character of <rs type="#race_desc" ref="#elven">elven</rs> stock can opt to be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), a
+                  <rs type="#class_desc" ref="#magic-user">magic-user</rs> (maximum of 11th <rs type="#char_build" ref="#level">level</rs>), a thief, or an assassin (maximum of 10th
+                  <rs type="#char_build" ref="#level">level</rs>). An <rs type="#race_desc" ref="#elven">elven</rs> character can also be multi-classed, i.e. a <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user, a
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, a <rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief or a <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user/thief. If the character
+                  is multi-classed, the following restrictions and strictures apply: Although able
                   to operate freely with the benefits of armor, weapons, and magical items available
                   to the classes the character is operating in, any thieving is restricted to the
                   armor and weaponry usable by the thief class. All earned experience is always
-                  divided equally among the classes of the character, even though the charocter is
-                  no longer able to gain <rs type="#char_build" ref="#level">level</rs>s in one or more of the classes. (More detailed
+                  divided equally among the classes of the character, even though the character is
+                  no longer able to gain levels in one or more of the classes. (More detailed
                   information is given in the <emph rend="bold">CHARACTER CLASSES</emph> section
                   hereafter.) </p>
-               <p>Elven characters have a 90% resistonce to sleep and charm spells (if these spells
+               <p>
+                  <rs type="#race_desc" ref="#elven">Elven</rs> characters have a 90% resistance to sleep and charm spells (if these spells
                   are cost upon them a percentile dice roll of 91% or better is required to allow
                   the magic any chance of having an effect, and even then the saving throw against
                   spells is allowed versus the charm spell). </p>
                <p>When employing either a bow of any sort other than a crossbow, or a short or long
-                  sword, elven characters gain a bonus of +1 on their die rolls "to hit"</p>
-               <p>All elven characters are able to speak the following languoges in addition to that
-                  of their chosen alignment: elvish, <rs type="#race_desc" ref="#gnome">gnome</rs>, holfling, goblin, hobgoblin, orcish,
-                  gnoll, and the "common tongue" of mankind. Elven characters of above 15
+                  sword, <rs type="#race_desc" ref="#elven">elven</rs> characters gain a bonus of +1 on their die rolls "to hit"</p>
+               <p>All <rs type="#race_desc" ref="#elven">elven</rs> characters are able to speak the following languages in addition to that
+                  of their chosen <rs type="#align_desc" ref="#alignment">alignment</rs>: elvish, <rs type="#race_desc" ref="#gnome">gnome</rs>, <rs type="#race_desc" ref="#halfling">halfling</rs>, goblin, hobgoblin, orcish,
+                  gnoll, and the "common tongue" of mankind. <rs type="#race_desc" ref="#elven">Elven</rs> characters of above 15
                   <rs type="#char_stats" ref="#int">intelligence</rs> are able to learn one additional language for every point of
                   <rs type="#char_stats" ref="#int">intelligence</rs> over 15, i.e. a character with an 18 <rs type="#char_stats" ref="#int">intelligence</rs> score could learn
                   three additional languages (q.v.).</p>
-               <p>Elves have the ability to see into the infro-red spectrum, so they are able to see
+               <p>Elves have the ability to see into the infra-red spectrum, so they are able to see
                   up to 60' in darkness, noting varying degrees of heat radiation. </p>
                <p>Secret or concealed doors are difficult to hide from elves. Merely passing within
-                  10' of the latter makes an elven character 16 213% (1 in 6) likely to notice it.
-                  If actively searching for such doors, elven characters are 33 1/3% (2 in 6) likely
-                  to find o secret door and 50% likely (3 in 6) to discover a concealed portal. </p>
-               <p>As has been shown previously, elven choracters add a bonus of + 1 to their initial
-                  <rs type="#char_stats" ref="#dex">dexterity</rs> score. Likewise, os elves are not as sturdy as <rs type="#race_desc" ref="#human">human</rs>s, they deduct 1
+                  10' of the latter makes an <rs type="#race_desc" ref="#elven">elven</rs> character 16 2/3% (1 in 6) likely to notice it.
+                  If actively searching for such doors, <rs type="#race_desc" ref="#elven">elven</rs> characters are 33 1/3% (2 in 6) likely
+                  to find a secret door and 50% likely (3 in 6) to discover a concealed portal. </p>
+               <p>As has been shown previously, <rs type="#race_desc" ref="#elven">elven</rs> characters add a bonus of + 1 to their initial
+                  <rs type="#char_stats" ref="#dex">dexterity</rs> score. Likewise, as elves are not as sturdy as <rs type="#race_desc" ref="#humans">humans</rs>, they deduct 1
                   from their initial <rs type="#char_stats" ref="#con">constitution</rs> score. </p>
                <p>If alone and not in metal armor (or if well in advance- 90' or more - of a party
-                  which does not consist entirely of elves and/or <rs type="#race_desc" ref="#halfling">halfling</rs>s) an elven character
-                  moves so silently that he or she will surprise (q.v.) monsters 66 213% (d6, 1
+                  which does not consist entirely of elves and/or <rs type="#race_desc" ref="#halflings">halflings</rs>) an <rs type="#race_desc" ref="#elven">elven</rs> character
+                  moves so silently that he or she will surprise (q.v.) monsters 66 2/3% (d6, 1
                   through 4) of the time unless some portal must be opened in order to confront the
-                  monster. In the latter case the chance for surprise drops to 33 113% (d6,
+                  monster. In the latter case the chance for surprise drops to 33 1/3% (d6,
                   1-2).</p>
             </div>
             <div n="gnomes">
                <label>
                   <emph rend="bold">
-                     <rs type="#race_desc" ref="#gnome">Gnome</rs>s</emph>
+                     <rs type="#race_desc" ref="#gnomes">Gnomes</rs>
+                  </emph>
                </label>
                <p>A gnome's preferred habitation is an area of rolling, rocky hills, well- wooded
-                  and uninhabited by <rs type="#race_desc" ref="#human">human</rs>s. Details of the race are found in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph>
+                  and uninhabited by <rs type="#race_desc" ref="#humans">humans</rs>. Details of the race are found in <emph rend="bold">
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER MANUAL.</emph>
                </p>
                <p>A character of the gnome race can select to be a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 6th <rs type="#char_build" ref="#level">level</rs>),
                   an illusionist (maximum of 7th <rs type="#char_build" ref="#level">level</rs>), a thief, or an assassin (maximum of 8th
@@ -2247,24 +2260,24 @@
                   time (a <rs type="#class_desc" ref="#fighter">fighter</rs>/illusionist, o <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, or an illusionist/thief, for
                   example). In the latter case, the character is restricted to the wearing of
                   leather armor, regardless of which class combination he or she has chosen, unless
-                  only fighting is performed by the character. As with ony such multi-class
-                  character, gnomes with two charocter classes must always divide earned experience
-                  equally between <rs type="#char_build" ref="#level">level</rs>s, even though it might no longer be possible to advance
+                  only fighting is performed by the character. As with any such multi-class
+                  character, gnomes with two character classes must always divide earned experience
+                  equally between levels, even though it might no longer be possible to advance
                   upwards in <rs type="#char_build" ref="#level">level</rs> in one of the classes. (See <emph rend="bold">CHARACTER
                      CLASSES</emph> for more information regarding this subject </p>
                <p>Similar to their cousins, the <rs type="#race_desc" ref="#dwarves">dwarves</rs>, gnomes are highly magic resistant. A gnome
                   player character gains a bonus of +1 for every 3% points of <rs type="#char_stats" ref="#con">constitution</rs> ability
-                  score, just as dwarven Characters do. A <rs type="#char_stats" ref="#con">constitution</rs> of 4 gains a +1, 7 gains a
+                  score, just as <rs type="#race_desc" ref="#dwarven">dwarven</rs> Characters do. A <rs type="#char_stats" ref="#con">constitution</rs> of 4 gains a +1, 7 gains a
                   +2, 11 gains a +3, 14 gains a $4. and 18 gains a +5 bonus to <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> versus
                   magic wands, stoves, rods, and spells.</p>
                <p>Gnome characters are able to speak the following languages in addition to their
-                  alignment language (q.v.) and the "common tongue" of <rs type="#race_desc" ref="#human">human</rs>ity: dwarvish, gnome,
+                  <rs type="#align_desc" ref="#alignment">alignment</rs> language (q.v.) and the "common tongue" of humanity: dwarvish, gnome,
                   <rs type="#race_desc" ref="#halfling">halfling</rs>, goblin, kobold, and they can also communicate with any burrowing mammal
                   (such as moles, bodgers, ground squirrels, etc.). Gnomes are unable to learn more
                   than two languages in addition to those noted above, regardless of how high their
                   <rs type="#char_stats" ref="#int">intelligence</rs> score is. </p>
                <p>Gnomes have infravision, the ability to see into the infra-red spectrum, so a
-                  gnome character is able to see up io 60' in the dark, noting varying heat
+                  gnome character is able to see up to 60' in the dark, noting varying heat
                   radiation.</p>
                <p>Being miners of exceptional merit, gnomes are able to detect the following facts
                   when within 10' of the area to be examined, or at any time with respect to
@@ -2297,7 +2310,7 @@
                </fs>
                <p>it is important to note that the gnome must be actively seeking to determine the
                   matter in question. The phenomenon does not otherwise become apparent to the
-                  character, for he or she must concentrate on the subiect to get some form of
+                  character, for he or she must concentrate on the subject to get some form of
                   answer.</p>
                <p>In melee <rs type="#combat_desc" ref="#combat">combat</rs>, gnome characters add 1 to their dice rolls to hit opponents who
                   are kobolds or goblins. When being attacked by gnolls, bugbears, ogres, trolls,
@@ -2312,31 +2325,33 @@
                   </emph>
                </label>
                <p>Half-elves do not form a race unto themselves, but rather they can be found
-                  amongst both elvenkind and men. For details of the typical <rs type="#race_desc" ref="#half-elf">half-elf</rs> see <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the
+                  amongst both elvenkind and men. For details of the typical <rs type="#race_desc" ref="#half-elf">half-elf</rs> see <emph rend="bold">
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER MANUAL</emph> under the
                   heading <rs type="#race_desc" ref="#elf">Elf</rs>. </p>
-               <p>A character of half-elven race can play as a <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 5th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#druid">druid</rs>,
+               <p>A character of <rs type="#race_desc" ref="#half-elven">half-elven</rs> race can play as a <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 5th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#druid">druid</rs>,
                   <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#ranger">ranger</rs> (maximum of 8th <rs type="#char_build" ref="#level">level</rs>), <rs type="#class_desc" ref="#magic-user">magic-user</rs> (maximum
                   of 8th <rs type="#char_build" ref="#level">level</rs>), thief, or assassin (maximum of 11th <rs type="#char_build" ref="#level">level</rs>). A character of
-                  half-elven race can also opt to become a multi- classed individual, i.e.
-                  <rs type="#class_desc" ref="#cleric">cleric</rs>l<rs type="#class_desc" ref="#fighter">fighter</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#ranger">ranger</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#magic-user">magic-user</rs>, <rs type="#class_desc" ref="#fighter">fighter</rs>/<rs type="#class_desc" ref="#magic-user">magic-user</rs>,
-                  fighte/thief, <rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief, <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#fighter">fighter</rs>/magic- user, or a
-                  <rs type="#class_desc" ref="#fighter">fighter</rs>/<rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief. Half-elven characters who choose the <rs type="#class_desc" ref="#cleric">cleric</rs> as one of
+                  <rs type="#race_desc" ref="#half-elven">half-elven</rs> race can also opt to become a multi- classed individual, i.e.
+                  <rs type="#class_desc" ref="#cleric">cleric</rs>/fighter, <rs type="#class_desc" ref="#cleric">cleric</rs>/ranger, <rs type="#class_desc" ref="#cleric">cleric</rs>/magic-user, <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user,
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, <rs type="#class_desc" ref="#magic-user">magic-user</rs>/thief, <rs type="#class_desc" ref="#cleric">cleric</rs>/fighter/magic- user, or a
+                  <rs type="#class_desc" ref="#fighter">fighter</rs>/magic-user/thief. <rs type="#race_desc" ref="#half-elven">Half-elven</rs> characters who choose the <rs type="#class_desc" ref="#cleric">cleric</rs> as one of
                   their multi-classes aren't limited by that class' proscriptions upon weapons
-                  usable, but they are quite restricted in <rs type="#char_build" ref="#level">level</rs>. Half-elven characters who choose
+                  usable, but they are quite restricted in <rs type="#char_build" ref="#level">level</rs>. <rs type="#race_desc" ref="#half-elven">Half-elven</rs> characters who choose
                   the thief class as one of their multi-roles are limited to the weaponry and armor
                   of that class when operating as a thief. All earned experience is always divided
                   evenly between the classes of the multi-classed character, even though the
-                  character is no longer able to gain <rs type="#char_build" ref="#level">level</rs>s in one or more of the classes. (See
+                  character is no longer able to gain levels in one or more of the classes. (See
                      <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
-                  more detailed information pertaining to half-elven characters operating within the
+                  more detailed information pertaining to <rs type="#race_desc" ref="#half-elven">half-elven</rs> characters operating within the
                   stated classes.) </p>
-               <p>Half-elven characters have a 30% resistance to sleep and charm spells (if the
+               <p>
+                  <rs type="#race_desc" ref="#half-elven">Half-elven</rs> characters have a 30% resistance to sleep and charm spells (if the
                   spells are cast upon them, a percentile dice roll of 31% or better is required to
                   allow the magic any chance of having an effect, and even then the saving throw
                   against spells is allowed versus the charm spell).</p>
-               <p>All half-elven characters are able to speak the "common tongue" of men, their
-                  alignment language (q.v.), and the following: elvish, <rs type="#race_desc" ref="#gnome">gnome</rs>, <rs type="#race_desc" ref="#halfling">halfling</rs>, goblin,
-                  hobgoblin, orcish, and gnoll. Half-elven characters of above 16 <rs type="#char_stats" ref="#int">intelligence</rs> are
+               <p>All <rs type="#race_desc" ref="#half-elven">half-elven</rs> characters are able to speak the "common tongue" of men, their
+                  <rs type="#align_desc" ref="#alignment">alignment</rs> language (q.v.), and the following: elvish, <rs type="#race_desc" ref="#gnome">gnome</rs>, <rs type="#race_desc" ref="#halfling">halfling</rs>, goblin,
+                  hobgoblin, orcish, and gnoll. <rs type="#race_desc" ref="#half-elven">Half-elven</rs> characters of above 16 <rs type="#char_stats" ref="#int">intelligence</rs> are
                   able to learn one additional language for every point of <rs type="#char_stats" ref="#int">intelligence</rs> above 16, so
                   that a 17 <rs type="#char_stats" ref="#int">intelligence</rs> indicates the character can learn one additional language,
                   and an 18 <rs type="#char_stats" ref="#int">intelligence</rs> indicates two languages can be learned in addition to those
@@ -2345,28 +2360,30 @@
                   to see up to 60' in darkness, noting varying degrees of heat radiation.</p>
                <p>Secret or concealed doors are difficult to hide from half-elves, just as they are
                   noticeable by elves. Merely passing within 10' of a concealed door gives the
-                  half-elven character a 1 in 6 chance (16 213%) chance of spotting it. If the
+                  <rs type="#race_desc" ref="#half-elven">half-elven</rs> character a 1 in 6 chance (16 2/3%) chance of spotting it. If the
                   character is actively seeking to discover such doors, he or she has a 2 in 6
-                  chance (33 1/3%) of spotting a secret door and o 3 in 6 chance (So%) of locating a
+                  chance (33 1/3%) of spotting a secret door and a 3 in 6 chance (50%) of locating a
                   concealed door.</p>
             </div>
             <div n="halflings">
                <label>
                   <emph rend="bold">
-                     <rs type="#race_desc" ref="#halfling">Halfling</rs>s</emph>
+                     <rs type="#race_desc" ref="#halflings">Halflings</rs>
+                  </emph>
                </label>
-               <p>Halflings are very much like small <rs type="#race_desc" ref="#human">human</rs>s, thus their name. As player characters,
+               <p>Halflings are very much like small <rs type="#race_desc" ref="#humans">humans</rs>, thus their name. As player characters,
                   it is assumed that any of the sub-races of the race of halflings can be considered
                   as that of the halfling character in question. Complete information on halflings
-                  is found in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL.</emph>
+                  is found in <emph rend="bold">
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>, MONSTER MANUAL.</emph>
                </p>
                <p>A character of the halfling race can be a <rs type="#class_desc" ref="#fighter">fighter</rs>, a thief, or a <rs type="#class_desc" ref="#fighter">fighter</rs>/thief. As
-                  halflings ore unable to work beyond 6th <rs type="#char_build" ref="#level">level</rs> as <rs type="#class_desc" ref="#fighter">fighter</rs>s, it is most probable
+                  halflings are unable to work beyond 6th <rs type="#char_build" ref="#level">level</rs> as fighters, it is most probable
                   that the character will be a thief or a multi-classed <rs type="#class_desc" ref="#fighter">fighter</rs>/thief. In the latter
                   case the character is limited to the armor and weaponry of a thief whenever any
                   such functions are to be performed during the course of an adventure. Furthermore,
                   earned experience is always divided evenly between the two classes, even though
-                  the character may no longer be able to gain additional <rs type="#char_build" ref="#level">level</rs>s as a <rs type="#class_desc" ref="#fighter">fighter</rs>. </p>
+                  the character may no longer be able to gain additional levels as a <rs type="#class_desc" ref="#fighter">fighter</rs>. </p>
                <p>All halfling characters have a high resistance to magic spells, so for every 3%
                   points of <rs type="#char_stats" ref="#con">constitution</rs> ability the character possesses, he or she gains a +1 on
                   <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> versus wands, staves, rods, and spells. This converts to the
@@ -2377,9 +2394,9 @@
                   they make <rs type="#combat_desc" ref="#saving_throws">saving throws</rs> versus poison, i.e. +1 to +5 depending on <rs type="#char_stats" ref="#con">constitution</rs>
                   score.</p>
                <p>All halfling characters are able to speak the following languages in addition to
-                  mankind's "common tongue" and the alignment language: dwarven, elven, <rs type="#race_desc" ref="#gnome">gnome</rs>,
-                  goblin, halfling, and orcish. Halflings with intelli- gence above 16 can learn one
-                  additional language for every point of intei-, ligence they possess above the 16
+                  mankind's "common tongue" and the <rs type="#align_desc" ref="#alignment">alignment</rs> language: <rs type="#race_desc" ref="#dwarven">dwarven</rs>, <rs type="#race_desc" ref="#elven">elven</rs>, <rs type="#race_desc" ref="#gnome">gnome</rs>,
+                  goblin, halfling, and orcish. Halflings with <rs type="#char_stats" ref="#int">intelligence</rs> above 16 can learn one
+                  additional language for every point of <rs type="#char_stats" ref="#int">intelligence</rs> they possess above the 16
                   minimum, so at 17 <rs type="#char_stats" ref="#int">intelligence</rs> the character can learn one additional language,
                   and at 18 <rs type="#char_stats" ref="#int">intelligence</rs> two can be learned. </p>
                <p>Certain halfling characters have infravision. Those with mixed blood are assumed
@@ -2396,46 +2413,49 @@
                   halfling characters are able to move very silently; thus, if they do not have to
                   open some form of door or other screen, they will surprise (q.v.) a monster 66
                   2/3% (d6, 1-4) of the time. If a door must be opened, chance for surprise drops to
-                  33 1 /3% (d6,l-2). </p>
+                  33 1 /3% (d6, l-2). </p>
                <p>Halfling characters must accept a penalty of -1 from their initially generated
                   <rs type="#char_stats" ref="#str">strength</rs> ability score, and they gain a bonus of + 1 on <rs type="#char_stats" ref="#dex">dexterity</rs>.</p>
             </div>
             <div n="half-orcs">
                <label>
                   <emph rend="bold">
-                     <rs type="#race_desc" ref="#half-orc">Half-Orc</rs>s</emph>
+                     <rs type="#race_desc" ref="#half-orcs">Half-Orcs</rs>
+                  </emph>
                </label>
                <p>Orcs are fecund and create many cross-breeds, most of the offspring of such being
-                  typically orcish. However, some one-tenth of orc-<rs type="#race_desc" ref="#human">human</rs> mongrels ore sufficiently
+                  typically orcish. However, some one-tenth of orc-human mongrels ore sufficiently
                   non-orcish to pass for <rs type="#race_desc" ref="#human">human</rs>. Complete details of orcs and crossbreeds will be
-                  found under the heading Orc in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS,
+                  found under the heading Orc in <emph rend="bold">
+                     <rs type="#game_desc" ref="#adnd">ADVANCED DUNGEONS &amp; DRAGONS</rs>,
                      MONSTER MANUAL</emph>.</p>
                <p>As it is assumed that player characters which are of half-orc race are within the
                   superior lo%, they have certain advantages. A half-orc character can become a
                   <rs type="#class_desc" ref="#cleric">cleric</rs> (maximum of 4th <rs type="#char_build" ref="#level">level</rs>), a <rs type="#class_desc" ref="#fighter">fighter</rs> (maximum of 10th <rs type="#char_build" ref="#level">level</rs>), a thief (maximum
                   of 8th <rs type="#char_build" ref="#level">level</rs>), or an assassin. It is also possible for a half-orc character to
-                  operate in two classes at the same time: <rs type="#class_desc" ref="#cleric">cleric</rs>/<rs type="#class_desc" ref="#fighter">fighter</rs>, <rs type="#class_desc" ref="#cleric">cleric</rs>/thief,
+                  operate in two classes at the same time: <rs type="#class_desc" ref="#cleric">cleric</rs>/fighter, <rs type="#class_desc" ref="#cleric">cleric</rs>/thief,
                   <rs type="#class_desc" ref="#cleric">cleric</rs>/assassin, <rs type="#class_desc" ref="#fighter">fighter</rs>/thief, or <rs type="#class_desc" ref="#fighter">fighter</rs>/assassin. When playing a multi-classed
                   character, the half-orc must abide by the restrictions of the least favorable
                   class with regard only to armor. All earned experience is always divided equally
                   between the player's two classes, even though the character might no longer be
                   able to progress upwards in <rs type="#char_build" ref="#level">level</rs> in one of the two classes. (See <emph rend="bold">CHARACTER CLASSES</emph> for more information regarding this
                   subject.) </p>
-               <p>Half-orc characters are able to speak the "common tongue" of <rs type="#race_desc" ref="#human">human</rs>ity, their
-                  alignment language, and orcish as well. These characters are able to learn a
+               <p>Half-orc characters are able to speak the "common tongue" of humanity, their
+                  <rs type="#align_desc" ref="#alignment">alignment</rs> language, and orcish as well. These characters are able to learn a
                   maximum of two additional languages. </p>
                <p>Half-orcs have infravision, so that they can detect varying degrees of heat
                   radiation up to 60' distant in the dark. </p>
                <p>As has been shown before, half-orc characters have bonuses of + 1 to both their
                   <rs type="#char_stats" ref="#str">strength</rs> and <rs type="#char_stats" ref="#con">constitution</rs> scores initially rolled, but they must subtract a
                   <rs type="#char_stats" ref="#cha">charisma</rs> penalty of -2. Note that this penalty is in regard to those non- player
-                  character henchmen who are not thems<rs type="#race_desc" ref="#elves">elves</rs> of half-orc race, so the initial,
+                  character henchmen who are not themselves of half-orc race, so the initial,
                   unaltered, <rs type="#char_stats" ref="#cha">charisma</rs> ability score should be recorded (cf. <rs type="#race_desc" ref="#dwarves">Dwarves</rs>). </p>
             </div>
             <div n="humans">
                <label>
                   <emph rend="bold">
-                     <rs type="#race_desc" ref="#human">Human</rs>s</emph>
+                     <rs type="#race_desc" ref="#humans">Humans</rs>
+                  </emph>
                </label>
                <p>Human characters are neither given penalties nor bonuses, as they are established
                   as the norm upon which these subtractions or additions for racial stock are based.
@@ -2446,7 +2466,7 @@
                   changes are noted for differences as applicable for non-human or part-human
                   stocks. </p>
             </div>
-            <div n="racetable">
+            <div n="preftable">
                <label>
                   <emph rend="bold">Racial Preferences</emph>
                </label>
@@ -2462,21 +2482,27 @@
                            <rs type="#race_desc" ref="#elves">Elves</rs>
                         </f>
                         <f name="col">
-                           <rs type="#race_desc" ref="#gnome">Gnome</rs>s </f>
+                           <rs type="#race_desc" ref="#gnomes">Gnomes</rs>
+                        </f>
                         <f name="col">
                            <rs type="#race_desc" ref="#half-elves">Half-Elves</rs>
                         </f>
                         <f name="col">
-                           <rs type="#race_desc" ref="#halfling">Halfling</rs>s </f>
+                           <rs type="#race_desc" ref="#halflings">Halflings</rs>
+                        </f>
                         <f name="col">
-                           <rs type="#race_desc" ref="#half-orc">Half-Orc</rs>s </f>
+                           <rs type="#race_desc" ref="#half-orcs">Half-Orcs</rs>
+                        </f>
                         <f name="col">
-                           <rs type="#race_desc" ref="#human">Human</rs>s </f>
+                           <rs type="#race_desc" ref="#humans">Humans</rs>
+                        </f>
                      </fs>
                   </f>
                   <f name="row">
                      <fs>
-                        <f name="col"> DWARVEN </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#dwarven">DWARVEN</rs>
+                        </f>
                         <f name="col"> P </f>
                         <f name="col"> A </f>
                         <f name="col"> G </f>
@@ -2488,7 +2514,9 @@
                   </f>
                   <f name="row">
                      <fs>
-                        <f name="col"> ELVEN </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#elven">ELVEN</rs>
+                        </f>
                         <f name="col"> A </f>
                         <f name="col"> P </f>
                         <f name="col"> T </f>
@@ -2514,7 +2542,9 @@
                   </f>
                   <f name="row">
                      <fs>
-                        <f name="col"> HALF-ELVEN </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-elven">HALF-ELVEN</rs>
+                        </f>
                         <f name="col"> N </f>
                         <f name="col"> P </f>
                         <f name="col"> T </f>
@@ -2569,15 +2599,15 @@
                </fs>
                <p>
                   <emph rend="italics">' - Only with regard to Tallfellows and Stouts, other
-                     <rs type="#race_desc" ref="#halfling">halfling</rs>s are regarded with tolerance (T).</emph>
+                     <rs type="#race_desc" ref="#halflings">halflings</rs> are regarded with tolerance (T).</emph>
                </p>
                <p>
-                  <emph rend="italics">" - Only Stouts regard <rs type="#race_desc" ref="#dwarves">dwarves</rs> as acceptable, other <rs type="#race_desc" ref="#halfling">halfling</rs>s
+                  <emph rend="italics">" - Only Stouts regard <rs type="#race_desc" ref="#dwarves">dwarves</rs> as acceptable, other <rs type="#race_desc" ref="#halflings">halflings</rs>
                      tolerate them (T).</emph>
                </p>
                <p>
                   <emph rend="italics">"' - Only Tallfellows regard <rs type="#race_desc" ref="#elves">elves</rs> as good company, other
-                     <rs type="#race_desc" ref="#halfling">halfling</rs>s are tolerant (T).</emph>
+                     <rs type="#race_desc" ref="#halflings">halflings</rs> are tolerant (T).</emph>
                </p>
                <p>
                   <emph rend="bold">Notes on the Racial Preferences Table:</emph>
@@ -2596,6 +2626,545 @@
                      <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. </item>
                   <item>
                      <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics">hatred</emph> for the race in question. </item>
+               </list>
+            </div>
+            <div n="race-table">
+               <label>
+                  <emph rend="bold">Character Race Tables</emph>
+               </label>
+               <p>
+                  <emph rend="bold">i: CHARACTER CLASS LIMITATIONS</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Class </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#dwarven">Dwarven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#elven">Elven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#gnome">Gnome</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-elven">Half-Elven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#halfling">Halfling</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-orc">Half-Orc</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#human">Human</rs>
+                        </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#cleric">Cleric</rs> (A)* </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#druid">Druid</rs> (N) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#fighter">Fighter</rs> (A) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#paladin">Paladin</rs> (LG) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#ranger">Ranger</rs> (G) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#magic-user">Magic-User</rs> (A) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Illusionist (A) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Thief (N to E) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Assassin (E) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Monk (L) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>
+                  <emph rend="italtics">Character Class names are shown in capital letters if the class is major, sub-classes are shown with the first letter capitalized only. The letter or letters 
+                     appearing after each class indicate the <rs type="#align_desc" ref="#alignment">alignment</rs> (q.v.) possibilities of each character class: <emph rend="bold">(A)</emph> means any, <emph rend="bold">(N)</emph> means <rs type="#align_desc" ref="#neutral">neutral</rs> only, <emph rend="bold">(LG)</emph> means lawful 
+                     good only, <emph rend="bold">(G)</emph> means good only, <emph rend="bold">(N to E)</emph> means any <rs type="#align_desc" ref="#neutral">neutral</rs> to any evil <rs type="#align_desc" ref="#alignment">alignment</rs>, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a <rs type="#class_desc" ref="#cleric">cleric</rs> cannot be 
+                  true <rs type="#align_desc" ref="#neutral">neutral</rs> unless of the <rs type="#class_desc" ref="#druid">druid</rs> subclass.</emph>
+               </p>
+               <p>
+                  <emph rend="bold">ii: CLASS <rs type="#char_build" ref="#level">LEVEL</rs> LIMITATIONS</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Class </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#dwarven">Dwarven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#elven">Elven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#gnome">Gnome</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-elven">Half-Elven</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#halfling">Halfling</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-orc">Half-Orc</rs>
+                        </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#human">Human</rs>
+                        </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#cleric">Cleric</rs>
+                        </f>
+                        <f name="col"> (8) </f>
+                        <f name="col"> (7) </f>
+                        <f name="col"> (7) </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#druid">Druid</rs>
+                        </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                        <f name="col"> (6) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#fighter">Fighter</rs>
+                        </f>
+                        <f name="col"> 9' </f>
+                        <f name="col"> 7" </f>
+                        <f name="col"> 6"' </f>
+                        <f name="col"> 8"" </f>
+                        <f name="col"> 6""' </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#paladin">Paladin</rs>
+                        </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#ranger">Ranger</rs>
+                        </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 8"" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#class_desc" ref="#magic-user">Magic-User</rs>
+                        </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 11""" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 8"""' </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Illusionist </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 7"""" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Thief </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> 8""""' </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Assassin </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Monk </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>
+                  <emph rend="italics">' - <rs type="#race_desc" ref="#dwarven">Dwarven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 7th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 8th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">" - <rs type="#race_desc" ref="#elven">Elven</rs> fighters with less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 5th <rs type="#char_build" ref="#level">level</rs>; those with 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"' - <rs type="#race_desc" ref="#gnome">Gnome</rs> fighters of less than 18 <rs type="#char_stats" ref="#str">strength</rs> are limited to 5th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"" - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> fighters of less than 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those of 17 <rs type="#char_stats" ref="#str">strength</rs> are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""' - <rs type="#race_desc" ref="#halfling">Halfling</rs> fighters of hairfeet sub-race, as well as all other types of sub-races with <rs type="#char_stats" ref="#str">strength</rs> of under 17, are limited to 4th <rs type="#char_build" ref="#level">level</rs>. Tallfellows of 17 <rs type="#char_stats" ref="#str">strength</rs> and 
+                     Stouts of I8 <rs type="#char_stats" ref="#str">strength</rs> can work up to 5th <rs type="#char_build" ref="#level">level</rs>. Tallfellows that somehow obtain 18 <rs type="#char_stats" ref="#str">strength</rs> can work up to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""" - <rs type="#race_desc" ref="#elven">Elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than 17 are limited to 9th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 10th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"""' - <rs type="#race_desc" ref="#half-elven">Half-elven</rs> magic-users with <rs type="#char_stats" ref="#int">intelligence</rs> of less than 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#int">intelligence</rs> of 17 are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"""" - <rs type="#race_desc" ref="#gnome">Gnome</rs> illusionists with <rs type="#char_stats" ref="#int">intelligence</rs> or <rs type="#char_stats" ref="#dex">dexterity</rs> under 17 are limited to 5th <rs type="#char_build" ref="#level">level</rs>; those with both <rs type="#char_stats" ref="#int">intelligence</rs> and <rs type="#char_stats" ref="#dex">dexterity</rs> of 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""""' - <rs type="#race_desc" ref="#half-orc">Half-Orc</rs> thieves with <rs type="#char_stats" ref="#dex">dexterity</rs> of less than 17 are limited to 6th <rs type="#char_build" ref="#level">level</rs>; those with <rs type="#char_stats" ref="#dex">dexterity</rs> of 17 are limited to 7th <rs type="#char_build" ref="#level">level</rs>.</emph>
+               </p>
+               <p>
+                  <emph rend="bold">Notes Regarding Character Race Table ii:</emph>
+               </p>
+               <list type="unordered">
+                  <item>
+                     <emph rend="italics">Numbers in Parentheses ()</emph>  indicate that this class exists only as non-player 
+                     characters in the race in question.</item>
+                  <item>
+                     <emph rend="italics">Numbers</emph> - not in parentheses -  indicate the maximum <rs type="#char_build" ref="#level">level</rs> attainable 
+                     by a character of the race in question.</item>
+                  <item>
+                     <emph rend="italics">U</emph> appearing in a race column indicates that a character of the race in 
+                     question has no limitation as to how high the character can go with regard 
+                     to <rs type="#char_build" ref="#level">level</rs> in the appropriate class</item>
+               </list>
+               <p>
+                  <emph rend="bold">iii: ABILITY SCORE MINIMUMS &amp; MAXIMUMS</emph>
+               </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Ability Scores </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#dwarven">Dwarven</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#dwarven">Dwarven</rs> F </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#elven">Elven</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#elven">Elven</rs> F </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#gnome">Gnome</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#gnome">Gnome</rs> F </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-elven">Half-Elven</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-elven">Half-Elven</rs> F </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#halfling">Halfling</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#halfling">Halfling</rs> F </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-orc">Half-Orc</rs> M </f>
+                        <f name="col">
+                           <rs type="#race_desc" ref="#half-orc">Half-Orc</rs> F </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#str">Strength</rs>
+                        </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/17 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/15 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 6/17 </f>
+                        <f name="col"> 6/14 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#int">Intelligence</rs>
+                        </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 7/18 </f>
+                        <f name="col"> 7/18 </f>
+                        <f name="col"> 4/18 </f>
+                        <f name="col"> 4/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#wis">Wisdom</rs>
+                        </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/14 </f>
+                        <f name="col"> 3/14 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#dex">Dexterity</rs>
+                        </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 7/19 </f>
+                        <f name="col"> 7/19 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#con">Constitution</rs>
+                        </f>
+                        <f name="col"> 12/19 </f>
+                        <f name="col"> 12/19 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 10/19 </f>
+                        <f name="col"> 10/19 </f>
+                        <f name="col"> 13/19 </f>
+                        <f name="col"> 13/19 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col">
+                           <rs type="#char_stats" ref="#cha">Charisma</rs>
+                        </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/12 </f>
+                        <f name="col"> 3/12 </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>
+                  <emph rend="bold">Notes Regarding Character Race Table iii:</emph>
+               </p>
+               <list type="unordered">
+                  <item>
+                     <emph rend="italics">Minimum Scores</emph> indicate the lowest possible roll for consideration of a 
+                        character to be of the racial type indicated. Scores below the minimum 
+                        indicated are not allowable, so any character with less than the minimum 
+                        shown can not be of the appropriate race.</item>
+                  <item>
+                     <emph rend="italics">Maximum Scores</emph> include racial penalties and bonuses; thus, some races 
+                        can exceed the 18 total possible in the initial generation of abilities with 
+                        three six-sided dice. Penalties and bonuses for race are taken before 
+                        adjusting for maximum score. </item>
+                  <item>
+                     <emph rend="italics">The Slash (/)</emph> separates the minimums and maximums possible.</item>
                </list>
             </div>
          </div>

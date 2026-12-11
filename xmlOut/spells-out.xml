@@ -157,9 +157,9 @@
                         be alive and well. Typical command words are: back, halt, flee, run, stop,
                         fall, fly, go, leave, surrender, sleep, rest, etc. Undead are not affected
                         by a command. Creatures with <rs type="#char_stats" ref="#int">intelligence</rs> of 13 or more, and creatures with
-                        6 or more hit dice (or experience <rs type="#char_build" ref="#level">level</rs>s) are entitled to a saving throw
+                        6 or more hit dice (or experience levels) are entitled to a saving throw
                         versus magic. (Creatures with 13 or higher <rs type="#char_stats" ref="#int">intelligence</rs> and 6 hit
-                        dice/<rs type="#char_build" ref="#level">level</rs>s do not get 2 <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>!) </f>
+                        dice/levels do not get 2 <rs type="#combat_desc" ref="#saving_throws">saving throws</rs>!) </f>
                   </fs>
                </f>
             </fs>

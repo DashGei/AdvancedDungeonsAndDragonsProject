@@ -29,10 +29,17 @@
     <!-- ebb: Find the gloss item elements -->
     <xsl:variable name="glossItems" as="element()+" select="$glossary//item/list/item"/>
     
-    <xsl:variable name="glossLabels" as="xs:string+" select="$glossary//item/list/label ! normalize-space() => distinct-values()"/>
+    <!--nrg: Gemini made this sort by string length so it matches longer strings first, i.e. "half-elf" before "elf", etc.-->
+    <xsl:variable name="glossLabels" as="xs:string+" select="
+        sort(
+        distinct-values($glossary//item/list/label ! normalize-space()),
+        (),
+        function($label) { -string-length($label) }
+        )"/>
+    
     <!-- ebb: Okay, turns out we'd better concatenate these into a single ball of string. We'll string-join them with a character
     we don't expect to see in the markup documents. -->
-    <xsl:variable name="glossLabelBallofString" as="xs:string" select="string-join($glossLabels, '|')"/>
+    <xsl:variable name="glossLabelBallofString" as="xs:string" select="'(^|\s)(' || string-join($glossLabels, '|') || ')($|[\s\p{P}])'"/>
     
     <!-- ebb: gloss item xml:ids: normalize-space() to remove any additonal spaces to ease matching -->
     <xsl:variable name="glossIDs" as="xs:string+" select="$glossItems/@xml:id ! normalize-space()"/>
@@ -69,48 +76,56 @@
         </xsl:for-each>
     </xsl:template>
     
-    <xsl:template match="text//*[not(self::* = rs)]/text()[matches(., '\S+')]">
-        <!--ebb: This template matches any (wildcard) element's text nodes nested within the TEI <text> element, 
-            so long as its text() node matches at least one or more NON-SPACE characters. 
-          We'll use an xsl:element constructor and make a copy of its attributes to reset its element name and attributes
-        -->
-   
-            <xsl:variable name="currentNode" as="text()" select="current()"/>
-            <!--ebb: Store the current text node in a variable to call when we shift contexts in xsl:for-each below. -->
-    
-     <xsl:choose> 
-        <xsl:when test="matches($currentNode, $glossLabelBallofString, 'i')">   
-        <xsl:analyze-string select="current()" regex="{$glossLabelBallofString}" flags="i">
-                <xsl:matching-substring>
-                    <xsl:variable name="matchingGloss" as="element()?" 
-                        select="$glossary//label[(normalize-space() ! lower-case(.) = regex-group(0) ! lower-case(.))]"/>
-                    <!-- ebb: Our regex analyze-string matching substring is just regex-group(0) . Lower-case() both sides to ensure matches all round -->
-                    <!--nrg: this <xsl:choose> prevents tooltips on text that matches the section it's in, i.e. "cleric" won't be tooltipped in "The Cleric" section unless it's the label-->
-                    <xsl:choose>
-                        <xsl:when test="$currentNode/ancestor::label or not(contains(lower-case($currentNode/ancestor::div[1]/@n), lower-case(regex-group(0))))">
-                            <rs type="#{$matchingGloss/parent::list/@xml:id}" 
-                                ref="#{$matchingGloss//following-sibling::item[1]/@xml:id}">
-                                <xsl:value-of select="."/>
-                            </rs>
-                        </xsl:when>
-                        <xsl:otherwise>
-                            <xsl:value-of select="."/>
-                        </xsl:otherwise>
-                    </xsl:choose>
-                </xsl:matching-substring>
-                <xsl:non-matching-substring>
-                    <xsl:value-of select="."/>
-                    <!-- ebb: We can't use xsl:apply-templates when we've template matched on text nodes. 
-                        (There can't be any templates to match on these "leaf" text nodes.)
-                    So all of this is returning xsl:value-of.-->
-                </xsl:non-matching-substring>
-            </xsl:analyze-string>
-            </xsl:when>
-        <xsl:otherwise>
-            <xsl:value-of select="."/>
-        </xsl:otherwise>
-     </xsl:choose>
+    <xsl:template match="text//*[not(ancestor-or-self::rs)]/text()[matches(., '\S+')]">
+        <xsl:call-template name="wrapGlossaryTerms">
+            <xsl:with-param name="input" select="string(.)"/>
+            <xsl:with-param name="currentNode" select="current()"/>
+        </xsl:call-template>
     </xsl:template>
     
+    <xsl:template name="wrapGlossaryTerms">
+        <xsl:param name="input" as="xs:string"/>
+        <xsl:param name="currentNode" as="text()"/>
+        <xsl:choose>
+            <xsl:when test="matches($input, $glossLabelBallofString, 'i')">
+                <xsl:analyze-string select="$input" regex="^(.*?)({$glossLabelBallofString})(.*)$" flags="is">
+                    <xsl:matching-substring>
+                        <!-- 1. Text before the match -->
+                        <xsl:value-of select="regex-group(1)"/>
+                        <!-- 2. Leading space or start-of-string (inside group 2) -->
+                        <xsl:value-of select="regex-group(3)"/>
+                        
+                        <xsl:variable name="matchedTerm" select="regex-group(4)"/>
+                        <xsl:variable name="matchingGloss" as="element()?"
+                            select="$glossary//label[lower-case(normalize-space()) = lower-case($matchedTerm)]"/>
+                        
+                        <xsl:choose>
+                            <xsl:when test="exists($matchingGloss) and ($currentNode/ancestor::label or not(contains(lower-case($currentNode/ancestor::div[1]/@n), lower-case($matchedTerm))))">
+                                <rs type="#{$matchingGloss/parent::list/@xml:id}"
+                                    ref="#{$matchingGloss/following-sibling::item[1]/@xml:id}">
+                                    <xsl:value-of select="$matchedTerm"/>
+                                </rs>
+                            </xsl:when>
+                            <xsl:otherwise>
+                                <xsl:value-of select="$matchedTerm"/>
+                            </xsl:otherwise>
+                        </xsl:choose>
+                        
+                        <!-- 3. Pass trailing space/punctuation (group 5) + remainder (group 6) into next pass -->
+                        <xsl:call-template name="wrapGlossaryTerms">
+                            <xsl:with-param name="input" select="regex-group(5) || regex-group(6)"/>
+                            <xsl:with-param name="currentNode" select="$currentNode"/>
+                        </xsl:call-template>
+                    </xsl:matching-substring>
+                    <xsl:non-matching-substring>
+                        <xsl:value-of select="."/>
+                    </xsl:non-matching-substring>
+                </xsl:analyze-string>
+            </xsl:when>
+            <xsl:otherwise>
+                <xsl:value-of select="$input"/>
+            </xsl:otherwise>
+        </xsl:choose>
+    </xsl:template>
 
 </xsl:stylesheet>

@@ -2121,7 +2121,7 @@
 
                <p>The race of dwarves typically dwells in hilly or mountainous regions. For details
                   of the race in general the reader is referred to <emph rend="bold">ADVANCED
-                     DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
+                     DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph> As player characters, both dwarves
                   and their cousins the "mountain dwarves" can be considered.</p>
                <p>A character of the dwarven race can be a fighter (maximum of 9th level), a thief,
                   or an assassin (maximum of 9th level). It is also possible for a dwarven character
@@ -2219,7 +2219,7 @@
                </label>
 
                <p>There are many sorts of elves, and descriptions of the differing types are found
-                  in <emph rend="bold">ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph> Elven
+                  in <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph> Elven
                   player characters are always considered to be high elves, the most common sort of
                   elf. </p>
                <p>A character of elven stock can opt to be a fighter (maximum of 7th level), a
@@ -2270,7 +2270,7 @@
 
                <p>A gnome's preferred habitation is an area of rolling, rocky hills, well- wooded
                   and uninhabited by humans. Details of the race are found in <emph rend="bold"
-                     >ADVANCED DUNGEONS 8 DRAGONS, MONSTER MANUAL.</emph>
+                     >ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph>
                </p>
                <p>A character of the gnome race can select to be a fighter (maximum of 6th level),
                   an illusionist (maximum of 7th level), a thief, or an assassin (maximum of 8th
@@ -2346,7 +2346,7 @@
 
                <p>Half-elves do not form a race unto themselves, but rather they can be found
                   amongst both elvenkind and men. For details of the typical half-elf see <emph
-                     rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL</emph> under the
+                     rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph> under the
                   heading Elf. </p>
                <p>A character of half-elven race can play as a cleric (maximum of 5th level), druid,
                   fighter (maximum of 8th level), ranger (maximum of 8th level), magic-user (maximum
@@ -2393,7 +2393,7 @@
                <p>Halflings are very much like small humans, thus their name. As player characters,
                   it is assumed that any of the sub-races of the race of halflings can be considered
                   as that of the halfling character in question. Complete information on halflings
-                  is found in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS, MONSTER MANUAL.</emph>
+                  is found in <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph>
                </p>
                <p>A character of the halfling race can be a fighter, a thief, or a fighter/thief. As
                   halflings are unable to work beyond 6th level as fighters, it is most probable
@@ -2444,7 +2444,7 @@
                <p>Orcs are fecund and create many cross-breeds, most of the offspring of such being
                   typically orcish. However, some one-tenth of orc-human mongrels ore sufficiently
                   non-orcish to pass for human. Complete details of orcs and crossbreeds will be
-                  found under the heading Orc in <emph rend="bold">ADVANCED DUNGEONS L DRAGONS,
+                  found under the heading Orc in <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS,
                      MONSTER MANUAL</emph>.</p>
                <p>As it is assumed that player characters which are of half-orc race are within the
                   superior lo%, they have certain advantages. A half-orc character can become a
@@ -2621,7 +2621,7 @@
                </list>
             </div>
             
-            <div n="racetable">
+            <div n="race-table">
                <label>
                   <emph rend="bold">Character Race Tables</emph>
                </label>
@@ -2901,16 +2901,16 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italtics">' - Dwarven fighters with less than 17 strength are limited to 7th level; those with 17 strength are limited to 8th level.</emph></p>
-               <p><emph rend="italtics">" - Elven fighters with less than 17 strength are limited to 5th level; those with 17 strength are limited to 6th level.</emph></p>
-               <p><emph rend="italtics">"' - Gnome fighters of less than 18 strength are limited to 5th level.</emph></p>
-               <p><emph rend="italtics">"" - Half-elven fighters of less than 17 strength are limited to 6th level; those of 17 strength are limited to 7th level.</emph></p>
-               <p><emph rend="italtics">""' - Halfling fighters of hairfeet sub-race, as well as all other types of sub-races with strength of under 17, are limited to 4th level. Tallfellows of 17 strength and 
+               <p><emph rend="italics">' - Dwarven fighters with less than 17 strength are limited to 7th level; those with 17 strength are limited to 8th level.</emph></p>
+               <p><emph rend="italics">" - Elven fighters with less than 17 strength are limited to 5th level; those with 17 strength are limited to 6th level.</emph></p>
+               <p><emph rend="italics">"' - Gnome fighters of less than 18 strength are limited to 5th level.</emph></p>
+               <p><emph rend="italics">"" - Half-elven fighters of less than 17 strength are limited to 6th level; those of 17 strength are limited to 7th level.</emph></p>
+               <p><emph rend="italics">""' - Halfling fighters of hairfeet sub-race, as well as all other types of sub-races with strength of under 17, are limited to 4th level. Tallfellows of 17 strength and 
                      Stouts of I8 strength can work up to 5th level. Tallfellows that somehow obtain 18 strength can work up to 6th level.</emph></p>
-               <p><emph rend="italtics">""" - Elven magic-users with intelligence of less than 17 are limited to 9th level; those with intelligence of 17 are limited to 10th level.</emph></p>
-               <p><emph rend="italtics">"""' - Half-elven magic-users with intelligence of less than 17 are limited to 6th level; those with intelligence of 17 are limited to 7th level.</emph></p>
-               <p><emph rend="italtics">"""" - Gnome illusionists with intelligence or dexterity under 17 are limited to 5th level; those with both intelligence and dexterity of 17 are limited to 6th level.</emph></p>
-               <p><emph rend="italtics">""""' - Half-Orc thieves with dexterity of less than 17 are limited to 6th level; those with dexterity of 17 are limited to 7th level.</emph></p>
+               <p><emph rend="italics">""" - Elven magic-users with intelligence of less than 17 are limited to 9th level; those with intelligence of 17 are limited to 10th level.</emph></p>
+               <p><emph rend="italics">"""' - Half-elven magic-users with intelligence of less than 17 are limited to 6th level; those with intelligence of 17 are limited to 7th level.</emph></p>
+               <p><emph rend="italics">"""" - Gnome illusionists with intelligence or dexterity under 17 are limited to 5th level; those with both intelligence and dexterity of 17 are limited to 6th level.</emph></p>
+               <p><emph rend="italics">""""' - Half-Orc thieves with dexterity of less than 17 are limited to 6th level; those with dexterity of 17 are limited to 7th level.</emph></p>
                
                <p><emph rend="bold">Notes Regarding Character Race Table ii:</emph></p>
                <list type="unordered">

@@ -71,25 +71,23 @@
                     </header>
                 </div>
                 <xsl:sequence select="$content"/>
-            </body>
-            <div class="text-frame">
-                <footer>
-                    <a href="https://dashgei.github.io/AdvancedDungeonsAndDragonsProject/">Guide to the AD&amp;D 1e Player's Handbook</a> © 2026   by 
-                    <a href="https://github.com/DashGei">Dash Geiser</a>, <a href="https://github.com/raynerobertson">Rayne Robertson</a>, and <a href="https://codeberg.org/nickGru">Nick Grundman</a> is licensed under
+                    <div class="text-frame">
+                        <footer>
+                        <a href="https://dashgei.github.io/AdvancedDungeonsAndDragonsProject/">Guide to the AD&amp;D 1e Player's Handbook</a> © 2026   by 
+                        <a href="https://github.com/DashGei">Dash Geiser</a>, <a href="https://github.com/raynerobertson">Rayne Robertson</a>, and <a href="https://codeberg.org/nickGru">Nick Grundman</a> is licensed under
                         <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA
-                        4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
-                        alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
-                            src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
-                            style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
-                                src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt=""
-                                style="max-width: 1em;max-height:1em;margin-left: .2em;"><img
-                                    src="https://mirrors.creativecommons.org/presskit/icons/sa.svg"
-                                    alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"
-                                /></img>
-                        </img>
-                    </img>
-                </footer>
-            </div>
+                            4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg"
+                                alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img
+                                    src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt=""
+                                    style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img
+                                        src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt=""
+                                        style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img
+                                            src="https://mirrors.creativecommons.org/presskit/icons/sa.svg"
+                                            alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"
+                                        />
+                        </footer>
+                    </div>
+            </body>
         </html>
     </xsl:template>
 

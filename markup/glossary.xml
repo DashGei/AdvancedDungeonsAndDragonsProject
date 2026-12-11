@@ -590,8 +590,8 @@
             <!--arr: only added the ones that are in content.xml -->
             <item>
                <list xml:id="align_desc" type="gloss">
-                  <label>Dwarf</label>
-                  <item xml:id="allignment" resp="#arr" n="7">
+                  <label>Alignment</label>
+                  <item xml:id="alignment" resp="#arr" n="7">
                      <p n="1" ana="#tto">
                         Your philosophical and moral ethics.
                      </p>
@@ -612,14 +612,14 @@
                   </item>
                </list> 
             </item>
+            <!--
             <label>Language</label>
             <item>
                <list xml:id="common" type="gloss">
                   <label>Common Tongue</label>
                   <item xml:id="common_tongue" resp="#arr" n="34">
                      <p n="1" ana="#tto">
-                        This language is 
-                        spoken by all states in the central campaign area
+                        This language is spoken by all states in the central campaign area
                      </p>
                   </item>
                </list>
@@ -637,6 +637,7 @@
                   </item>
                </list>
             </item>
+            -->
             <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
             <item>
