@@ -2109,7 +2109,7 @@
                <p>325,000 experience points per level for each additional level above the12th</p>
                <p>Rangers gain 2 h.p. per level after the 10th.</p>
             </div>
-            
+
             <div n="illusionist">
                <label>
                   <emph rend="bold">The Illusionist</emph>
@@ -2141,15 +2141,14 @@
                      characters, crystal balls (but not with any added powers), all robes (excluding
                      robe of the arch-rnogi), and books and similar written works readable by
                      magic-users</item>
-                  <item>artifacts which are not proscribed items with respect to 
-                     illusionists (such as armor, swords, axes, etc.)</item>
+                  <item>artifacts which are not proscribed items with respect to illusionists (such
+                     as armor, swords, axes, etc.)</item>
                   <item>Magic daggers</item>
                </list>
-               <p>Illusionists are capable of manufacturing those magical items which create 
-                  or sustain illusion. They may do so at 10th level (Illusionist) and above; this 
-                  is done in much the same manner in which regular magic-users create 
-                  magic items. </p>
-               
+               <p>Illusionists are capable of manufacturing those magical items which create or
+                  sustain illusion. They may do so at 10th level (Illusionist) and above; this is
+                  done in much the same manner in which regular magic-users create magic items. </p>
+
                <p><emph rend="bold">ILLUSIONIST (MAGIC-USERS) TABLE I.</emph></p>
                <fs type="table">
                   <f name="row">
@@ -2257,10 +2256,12 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">220,000 experience points per level of experience beyond the 12th</emph></p>
+               <p><emph rend="italics">220,000 experience points per level of experience beyond the
+                     12th</emph></p>
                <p><emph rend="italics">Illusionists gain 1 h.p. per level after the 10th</emph></p>
-               
-               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS (MAGIC-USERS)</emph></p>
+
+               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS
+                     (MAGIC-USERS)</emph></p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -2588,10 +2589,1124 @@
                   </f>
                </fs>
             </div>
+
             <div n="thief">
                <label>
                   <emph rend="bold">The Thief</emph>
                </label>
+
+               <p>The profession of thief is not dishonorable, albeit is neither honorable nor
+                  highly respected in some quarters. The major ability for a thief is dexterity, and
+                  a character must have not less than a 9 to become a thief. High intelligence is
+                  also desirable. Any thief character with a dexterity greater than 15 gains the
+                  benefit of being able to add a bonus of 10% to experience points awarded to him or
+                  her by the referee. A glance at the <emph rend="bold">CHARACTER ABILITY</emph>
+                  section preceding this will reveal that high dexterity also benefits thieves in
+                  the performance of their class functions. These functions are detailed a bit
+                  later.</p>
+               <p>All thieves are neutral or evil, although they can be neutral good (rarely), and
+                  of lawful or chaotic nature. Most thieves tend towards evil.</p>
+               <p>Thieves are principally meant to take by cunning and stealth. Thieves have
+                  six-sided hit dice (d6). They are, however, able to wear light (leather) armor and
+                  use a fair number of weapons. Although they fight only slightly more effectively
+                  than do magic-users, they are able to use stealth in combat most effectively by
+                  back stabbing. This ability is explained hereafter.</p>
+               <p>The primary functions of a thief are: 1) picking pockets, 2) opening locks, 3)
+                  finding/removing traps, 4) moving silently, and 5) hiding in shadows. These
+                  functions are basically self-explanatory. The chance for success of any
+                  performance is based on the ability level of the thief performing it. This is
+                  modified with respect to picking pockets by the experience level of his or her
+                  victim and by the powers of the observer with respect to hiding in shadows.</p>
+               <p>These functions are detailed as follows:</p>
+
+               <list type="numeric" n="1">
+                  <item> Picking pockets (or folds of a garment or a girdle) also includes such
+                     activities as pilfering and filching small items. It is done by light touch and
+                     sleight of hand. </item>
+                  <item> Opening locks includes figuring out how to open sliding puzzle locks and
+                     foiling magical closures. It is done by picking with tools and by cleverness,
+                     plus knowledge and study of such items. </item>
+                  <item> Finding/removing traps pertains to relatively small mechanical devices such
+                     as poisoned needles, spring blades, and the like. Finding is accomplished by
+                     inspection, and they are nullified by mechanical removal or by being rendered
+                     harmless. </item>
+                  <item> Moving silently is the ability to move with little sound and disturbance,
+                     even across a squeaky wooden floor, for instance. It is an ability which
+                     improves with experience.</item>
+                  <item> Hiding in shadows is the ability to blend into dark areas, to flatten
+                     oneself, and by remaining motionless when in sight, to remain unobserved. It is
+                     a function of dress and practice. </item>
+               </list>
+
+               <p>Secondary functions of a thief are: 1) listening at doors to detect sounds behind
+                  them, 2) ascending and descending vertical surfaces such as walls, and 3)
+                  backstabbing those who happen upon the thief in the performance of his or her
+                  profession.</p>
+               <p>These functions are described as follows:</p>
+
+               <list type="numeric" n="1">
+                  <item>Listening at doors includes like activity at other portals such as windows.
+                     It is accomplished by moving silently to the door and pressing an ear against
+                     it to detect sound. </item>
+                  <item>Ascending and descending vertical surfaces is the ability of the thief to
+                     climb up and down walls. It assumes that the surface is coarse and offers
+                     ledges and cracks for toe and hand holds. </item>
+                  <item>Back stabbing is the striking of a blow from behind, be it with club,
+                     dagger, or sword. The damage done per hit is twice normal for the weapon used
+                     per four experience levels of the thief, i.e. double damage at levels 1-4,
+                     triple at 5-8, quadruple at levels 9-12, and quintuple at levels 13-16. Note
+                     that striking by surprise from behind also increases the hit probability by 20%
+                     (+4 on the thief's "to hit" die roll).</item>
+               </list>
+               <p>Additional abilities which accrue to thieves are:</p>
+
+               <list type="numeric" n="1">
+                  <item>All thieves, regardless of alignment, have their own language, the "Thieves'
+                     Cant". This language is known in addition to others which may be learned
+                     because of race and/or intelligence.</item>
+                  <item>At 4th level (Burglar), thieves are able to read 20% of languages, and this
+                     ability increases by 5% with each additional level of experience until an 80%
+                     probability is attained. This enables the possible reading of instructions and
+                     treasure maps without having to resort to a magic item or spell.</item>
+                  <item>At 10th Level (Master Thief), thieves are able to decipher magical writings
+                     and utilize scrolls of all sorts, excluding those of clerical, but not druidic,
+                     nature. However, the fact that thieves do not fully comprehend magic means that
+                     there is a 25% chance that writings will be misunderstood. Furthermore, magic
+                     spells from scrolls can be mispronounced when uttered, so that there is an
+                     increasing chance per level of the spell that it will be the reverse of its
+                     intent.</item>
+               </list>
+
+               <p>These primary, secondary, and tertiary functions are displayed on a table
+                  hereafter.</p>
+               <p>Thieves cannot build strongholds as some other classes of characters do. They can,
+                  however, build a tower or fortified building of the small castle type (q.v.) for
+                  their own safety; but this construction must be within, or not more than a mile
+                  distant from, a town or city.</p>
+               <p>Any thief character of 10th or greater level may use his small castle type
+                  building to set up a headquarters for a gang of thieves, and he or she will
+                  accordingly attract from 4-24 other thieves. However, this will bring the enmity
+                  of the local Thieves Guild, and they will struggle to do away with the rival
+                  organization. Once begun, warfare will end only when and if all the Master Thieves
+                  on either or both sides are dead, or if the thief character removes to another
+                  locale.</p>
+
+               <p><emph rend="bold">THIEVES TABLE I.</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience Level </f>
+                        <f name="col"> 6-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col"> Level Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0-1,250 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> Rogue (Apprentice) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,251-2,500 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Footpad </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,501-5,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Cutpurse </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5,001-10,000 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Robber </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10,001-20,000 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Burglar </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 20,001-42,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Filcher </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 42,001-70,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Sharper </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 70,001-110,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Magsman </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 110,001-160,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Thief </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 160,001-220,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Master Thief </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 220,001-440,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 10+2 </f>
+                        <f name="col"> Master Thief (11th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 440,001-660,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 10+4 </f>
+                        <f name="col"> Master Thief (12th level) </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p><emph rend="italics">220,000 experience points per level for each additional level
+                     beyond the 12th.</emph></p>
+               <p><emph rend="italics">Thieves gain 2 h.p. per level after the 10th</emph></p>
+
+               <p><emph rend="bold">THIEF FUNCTION TABLE (PLUS RACIAL ADJUSTMENTS</emph></p>
+               <p><emph rend="bold">Base Chance to:</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Level of the Thief </f>
+                        <f name="col"> Pick Pockets </f>
+                        <f name="col"> Open Locks </f>
+                        <f name="col"> Find/Remove Traps </f>
+                        <f name="col"> Move Silently </f>
+                        <f name="col"> Hide in Shadows </f>
+                        <f name="col"> Hear Noise </f>
+                        <f name="col"> Climb Walls </f>
+                        <f name="col"> Read Languages </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 30% </f>
+                        <f name="col"> 25% </f>
+                        <f name="col"> 20% </f>
+                        <f name="col"> 15% </f>
+                        <f name="col"> 10% </f>
+                        <f name="col"> 10% </f>
+                        <f name="col"> 85% </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 35% </f>
+                        <f name="col"> 29% </f>
+                        <f name="col"> 25% </f>
+                        <f name="col"> 21% </f>
+                        <f name="col"> 15% </f>
+                        <f name="col"> 10% </f>
+                        <f name="col"> 86% </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 40% </f>
+                        <f name="col"> 33% </f>
+                        <f name="col"> 30% </f>
+                        <f name="col"> 27% </f>
+                        <f name="col"> 20% </f>
+                        <f name="col"> 15% </f>
+                        <f name="col"> 87% </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 45% </f>
+                        <f name="col"> 37% </f>
+                        <f name="col"> 35% </f>
+                        <f name="col"> 33% </f>
+                        <f name="col"> 25% </f>
+                        <f name="col"> 15% </f>
+                        <f name="col"> 88% </f>
+                        <f name="col"> 20% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 50% </f>
+                        <f name="col"> 42% </f>
+                        <f name="col"> 40% </f>
+                        <f name="col"> 40% </f>
+                        <f name="col"> 31% </f>
+                        <f name="col"> 20% </f>
+                        <f name="col"> 90% </f>
+                        <f name="col"> 25% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 55% </f>
+                        <f name="col"> 47% </f>
+                        <f name="col"> 45% </f>
+                        <f name="col"> 47% </f>
+                        <f name="col"> 37% </f>
+                        <f name="col"> 20% </f>
+                        <f name="col"> 92% </f>
+                        <f name="col"> 30% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 60% </f>
+                        <f name="col"> 52% </f>
+                        <f name="col"> 50% </f>
+                        <f name="col"> 55% </f>
+                        <f name="col"> 43% </f>
+                        <f name="col"> 25% </f>
+                        <f name="col"> 94% </f>
+                        <f name="col"> 35% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 65% </f>
+                        <f name="col"> 57% </f>
+                        <f name="col"> 55% </f>
+                        <f name="col"> 62% </f>
+                        <f name="col"> 49% </f>
+                        <f name="col"> 25% </f>
+                        <f name="col"> 96% </f>
+                        <f name="col"> 40% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 70% </f>
+                        <f name="col"> 62% </f>
+                        <f name="col"> 60% </f>
+                        <f name="col"> 70% </f>
+                        <f name="col"> 56% </f>
+                        <f name="col"> 30% </f>
+                        <f name="col"> 98% </f>
+                        <f name="col"> 45% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 80% </f>
+                        <f name="col"> 67% </f>
+                        <f name="col"> 65% </f>
+                        <f name="col"> 78% </f>
+                        <f name="col"> 63% </f>
+                        <f name="col"> 30% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 50% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 90% </f>
+                        <f name="col"> 72% </f>
+                        <f name="col"> 70% </f>
+                        <f name="col"> 86% </f>
+                        <f name="col"> 70% </f>
+                        <f name="col"> 35% </f>
+                        <f name="col"> 99.1% </f>
+                        <f name="col"> 55% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 100% </f>
+                        <f name="col"> 77% </f>
+                        <f name="col"> 75% </f>
+                        <f name="col"> 94% </f>
+                        <f name="col"> 77% </f>
+                        <f name="col"> 35% </f>
+                        <f name="col"> 99.2% </f>
+                        <f name="col"> 60% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 105% </f>
+                        <f name="col"> 82% </f>
+                        <f name="col"> 80% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 85% </f>
+                        <f name="col"> 40% </f>
+                        <f name="col"> 99.3% </f>
+                        <f name="col"> 65% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 110% </f>
+                        <f name="col"> 87% </f>
+                        <f name="col"> 85% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 93% </f>
+                        <f name="col"> 40% </f>
+                        <f name="col"> 99.4% </f>
+                        <f name="col"> 70% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 115% </f>
+                        <f name="col"> 92% </f>
+                        <f name="col"> 90% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 50% </f>
+                        <f name="col"> 99.5% </f>
+                        <f name="col"> 75% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 16 </f>
+                        <f name="col"> 125% </f>
+                        <f name="col"> 97% </f>
+                        <f name="col"> 95% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 50% </f>
+                        <f name="col"> 99.6% </f>
+                        <f name="col"> 80% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 17 </f>
+                        <f name="col"> 125% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 99% </f>
+                        <f name="col"> 55% </f>
+                        <f name="col"> 99.7% </f>
+                        <f name="col"> 80% </f>
+                     </fs>
+                  </f>
+               </fs>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Race of the Thief </f>
+                        <f name="col"> Pick Pockets </f>
+                        <f name="col"> Open Locks </f>
+                        <f name="col"> Find/Remove Traps </f>
+                        <f name="col"> Move Silently </f>
+                        <f name="col"> Hide in Shadows </f>
+                        <f name="col"> Hear Noise </f>
+                        <f name="col"> Climb Walls </f>
+                        <f name="col"> Read Languages </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Dwarf </f>
+                        <f name="col"> - </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> +15% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> -10% </f>
+                        <f name="col"> -5% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Elf </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> -5% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Gnome </f>
+                        <f name="col"> - </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> -15% </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Half-Elf </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Halfling </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +10% </f>
+                        <f name="col"> +15% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> -15% </f>
+                        <f name="col"> -5% </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Half-Orc </f>
+                        <f name="col"> -5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> +5% </f>
+                        <f name="col"> -10% </f>
+                     </fs>
+                  </f>
+               </fs>
+
+               <p><emph rend="bold">Notes Regarding Thief Function Table:</emph></p>
+               <list type="unordered">
+                  <item>
+                     <emph rend="italics">Percentile</emph> dice are rolled to determine whether the
+                     thief is successful or not. Any score equal to or less than the percentage
+                     shown for the appropriate level of thief performing the designated function
+                     will indicate success. </item>
+                  <item>
+                     <emph rend="italics">Picking Pockets</emph> fails if a score above the
+                     percentage shown for the level of thief attempting the function is generated.
+                     If the score is 21% or more above the number shown, the victim notices the
+                     thief's attempt. The potential victim reduces the thief's chances for success
+                     by 5% for every level of experience he or she is above the 3rd, i.e. -5% at 4th
+                     level, etc. For example, a high level thief (Master Thief, 12th level) is
+                     planning to pick the pockets of a magic-user he has noticed nearby. The base
+                     chance for success is 100%, the thief is a half-elf and adds 10% for racial
+                     ability; the thief also has 18 dexterity ability score, so another 10% is
+                     added. This totals a nice, safe 120%—can't fail. However, the victim happens to
+                     be 12th level also, so the subtraction is 9 X -5% = -45%. This brings the
+                     chance for success down to 75%. A good chance, but if 96% or higher is rolled,
+                     the thief will be noticed, and . . . Success gains an item from the victim; the
+                     item is determined at random from a list of possessions unless the exact
+                     location of a particular item is known by the thief. </item>
+                  <item>
+                     <emph rend="italics">Opening Locks</emph> may be attempted by any given thief
+                     but once per lock. If the score generated exceeds the adjusted (for ability and
+                     race) base score, the thief has failed; and no amount of trying will ever
+                     enable him or her to succeed with that lock, although the thief may try again
+                     when he or she has risen to a higher level of experience. Success opens the
+                     lock. </item>
+                  <item>
+                     <emph rend="italics">Finding/Removing Traps</emph> is accomplished in exactly
+                     the same manner as opening locks. Roll for each function separately (a trap
+                     must be located before removal can be attempted). One try only per thief is
+                     allowed. Success deactivates the trap. </item>
+                  <item>
+                     <emph rend="italics">Moving Silently</emph> can be attempted each time the
+                     thief moves. It can be used to approach an area where some creature is
+                     expected, thus increasing chances for surprise (9.v.). or to approach to back
+                     stab, or simply done to pass some guard or watchman. Failure (a dice score in
+                     excess of the adjusted base chance) means that movement was not silent <emph
+                        rend="bold">(see SURPRISE)</emph>. Success means movement was silent.</item>
+                  <item>
+                     <emph rend="italics">Hiding in Shadows</emph> cannot be accomplished under
+                     direct observation. It can be accomplished with respect to creatures with
+                     infravision (q.v.) only if some heat producing light source is near to the
+                     creature or to the thief attempting to so hide. Success makes the thief
+                     virtually invisible until he or she moves. Note that spells such as Detect
+                     Invisibility or True Seeing will reveal a thief hiding in shadows if such sight
+                     is directed towards him or her. </item>
+                  <item>
+                     <emph rend="italics">Hearing Noise</emph> is simply listening intently. The
+                     thief and his or her accomplices must themselves be quiet (but not silent as in
+                     moving). This function can be repeated as often as desired. It requires a full
+                     minute to listen, i.e. one-tenth of a normal turn, or time equal to a melee
+                     round. Note that sleeping creatures, undead, and many other creatures do not
+                     make sounds discernible through a portal. Success informs the hearer that
+                     someone or something awaits beyond the portal. </item>
+                  <item>
+                     <emph rend="italics">Climbing Walls</emph> is attempted whenever needed and
+                     desired. It is assumed that the thief is successful until the mid point of the
+                     climb. At that point the dice are rolled to determine continued success. A
+                     score in excess of the adjusted base chance indicates the thief has slipped and
+                     fallen. (Your referee will inform you of what amount of damage has been done
+                     from the fall.) Success indicates that safe ascent or descent has been
+                     accomplished. Note that in some cases a third d10 will have to be rolled to
+                     determine the success or failure. </item>
+                  <item>
+                     <emph rend="italics">Reading Languages</emph> can be attempted but once.
+                     Failure - a score greater than the percentage chance shown for the experience
+                     level of the thief - means that the language is not understood and no amount of
+                     reading will make it comprehensible. However, the thief can try again with each
+                     new experience level he or she gains. </item>
+               </list>
+            </div>
+
+            <div n="assassin">
+               <label>
+                  <emph rend="bold">The Assassin</emph>
+               </label>
+
+               <p>Assassins are a sub-class of the thieves, and they have the functions of the
+                  latter as well as their own. Thus, to be an assassin, a character must have a
+                  minimum strength of 12, an intelligence of 11 or more, and a dexterity score of
+                  not less than 12. Assassins do not gain any experience bonuses for having high
+                  ability scores. </p>
+               <p>Just as do thieves, assassins have six-sided dice (d6) for determining the number
+                  of hit points (q.v.) they can sustain. Assassins are evil in alignment (perforce,
+                  as the killing of humans and other intelligent life forms for the purpose of
+                  profit is basically held to be the antithesis of wealth). They can, of course, be
+                  neutral as regards lawful and chaotic evil. As mentioned above, assassins have
+                  thieving capabilities and their own ability functions. Because they can use any
+                  sort of shield and weapon, they are generally superior to thieves in combat.</p>
+               <p>An assassin character need not be a member of the Assassins Guild of the town or
+                  city he or she dwells in, but all non-player assassin characters are members of
+                  such guilds. There is one such guild in most towns and cities, and each controls
+                  an area of from 10 to 100 miles radius around the headquarters town or city. Any
+                  assassin discovered in a guild area who is not a member of the local Assassins
+                  Guild will be invited to join, thus coming under the authority and command of the
+                  Guildmoster Assassin. The assassin character need not join, but he or she will be
+                  under sentence of death if the character performs an assassination while not a
+                  guild member. Further discussion of Assassins' Guilds is given later. </p>
+               <p>The primary function of assassins is killing. They may use poison - ingested or
+                  insinuated by weapon. Poison ingested must be put into the food or drink, and the
+                  character performing this action must detail exactly when, where, and how the
+                  poisoning will be done. The DM will then adjudicate the action. Poisoned weapons
+                  (see <emph rend="bold">POISON</emph>) used run the risk of being noticed by
+                  others. All non-assassins within 10' of the bared weapon have a 10% cumulative
+                  chance each per melee round (q.v.) of noting the poison and attacking the
+                  poison-using assassin and/or calling for the city watch. (There is a 20% chance
+                  for attacking the assassin, a 50% chance for calling for the watch, and a 30%
+                  chance for shouting for the watch and then attacking the assassin.) </p>
+               <p><emph rend="italics">Example:</emph> An assassin draws a dagger with a poisoned
+                  blade. The first melee round it can be seen by two persons. The percentile dice
+                  are rolled for each, but unless 10 or less is rolled, they do not notice the
+                  venom. The next melee round the two first seeing the weapon have a 20% chance of
+                  noticing the poison, and any others seeing it for the first time have but a 10%
+                  chance. If only one onlooker does see the poison, percentile dice are rolled: a
+                  score of 01 to 20 indicates attack, 21 to 70 indicates a hue and cry for the
+                  watch, and 71-00 indicates both.</p>
+               <p>Assassins attack on the same combat tables as thieves do, including back stabbing.
+                  However, if they surprise (q.v.) a victim, they may attack on the ASSASSINATION
+                  TABLE. This gives a roughly 50% chance of immediately killing the victim; and if
+                  this fails, normal damage according to weapon type and strength ability modifiers
+                  still accrues to the victim. Thus, if a poisoned weapon is used, the victim must
+                  also make the saving throw versus poison or die. The assassin decides which attack
+                  mode he or she will use: assassination, back stabbing, or normal melee combat.</p>
+               <p>Primary abilities of assassins which enhance their function are those of being
+                  able to speak alignment languages and being able to disguise, as follows:</p>
+               <list type="numeric" n="1">
+                  <item>Assassins with intelligence of 15 or more are able to learn an alignment
+                     tongue (even those special languages of druids and thieves). This ability is
+                     gained at 9th level (Assassin) and with each advance in experience level
+                     thereafter. The maximum number of alignment languages which can be spoken by an
+                     assassin is four - one for each point of intelligence above 14, i.e. one at 15,
+                     two at 16, three ot 17, and four at 18 intelligence. Note: An assassin would
+                     have to be of 12th level (Chief Assassin) and have 18 intelligence to be able
+                     to speak four alignment languages. The assassin may select from the following
+                     languages: CHAOTIC EVIL, CHAOTIC GOOD, CHAOTIC NEUTRALITY, LAWFUL EVIL, LAWFUL
+                     GOOD, LAWFUL NEUTRALITY, NEUTRAL EVIL, NEUTRAL GOOD, NEUTRALITY, DRUIDIC, &amp;
+                     THIEVES' CANT</item>
+                  <item>Disguise can be donned in order to gain the opportunity to poison or
+                     surprise a victim - or for other reasons. The assassin can disguise himself or
+                     herself so as to appear to be a human, semi-human, or humanoid creature of
+                     either sex. Disguise can lower height by two or three inches, or raise it by up
+                     to four or five inches. It can make the assassin look slimmer or appear much
+                     heavier. Disguise can make the assassin appear to be virtually any class of
+                     character, a simple pilgrim, a merchant, etc. There is a chance, however, that
+                     the victim, or one of his or her henchmen or guards, will notice the disguise.
+                     There is a base chance of 2% per day of a disguised assassin being spotted.
+                     This chance goes upwards by 2% if the assassin is posing as another class,
+                     another race, and/or the opposite sex (maximum of 8% chance). Each concerned
+                     party (victim, henchmen, bodyguards) in proximity to the assassin will be
+                     checked for, immediately upon meeting the disguised assassin and each 24 hour
+                     period thereafter. The chance for spotting a disguised assassin goes downward
+                     by 1% for each point below 24 of combined intelligence and wisdom of the
+                     observer concerned, i.e. a victim with an intelligence and wisdom combined
+                     total of 20 has reduced his or her chances of spotting the disguised assassin
+                     by 4%. The reverse is also true; intelligence and wisdom above a combined total
+                     of 30 increase the chance of detection by 1% per point. Note: True seeing or a
+                     wand of enemy detection will discover an assassin, as will detect evil, or know
+                     alignment in some cases.</item>
+               </list>
+               <p>The secondary function of the assassin is spying. This mission can be coupled with
+                  the stealing of some item. </p>
+               <p>Tertiary functions of assassins are the same as thieves. They have all abilities
+                  and functions of thieves; but, except for back stabbing, assassins perform
+                  thieving at two levels below their assassin level, i.e. a 3rd level assossin has
+                  the thieving abilities of a 1st level thief, a 4th level assassin the abilities of
+                  a 2nd level thief, etc.</p>
+               <p>Performing an assassination will gain experience points for the character -
+                  awarded for both the fee paid and the level of the victim. These awards are
+                  determined by the referee on the basis of a formula given in <emph rend="bold"
+                     >ADVANCED DUNGEONS I DRAGONS, DUNGEON MASTERS GUIDE.</emph></p>
+               <p>Typical fees paid (in gold pieces) for assassination are:</p>
+
+               <p><emph rend="bold">MINIMUM FEES FOR ASSASSINATION</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Level of Assassin </f>
+                        <f name="col"> Level of Victim: 0 </f>
+                        <f name="col"> 1-2 </f>
+                        <f name="col"> 3-4 </f>
+                        <f name="col"> 5-6 </f>
+                        <f name="col"> 7-9 </f>
+                        <f name="col"> 10-12 </f>
+                        <f name="col"> 13-15 </f>
+                        <f name="col"> 16+ </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 50 </f>
+                        <f name="col"> 100 </f>
+                        <f name="col"> 150 </f>
+                        <f name="col"> 200 </f>
+                        <f name="col"> 250 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 60 </f>
+                        <f name="col"> 120 </f>
+                        <f name="col"> 175 </f>
+                        <f name="col"> 250 </f>
+                        <f name="col"> 300 </f>
+                        <f name="col"> 350 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 75 </f>
+                        <f name="col"> 150 </f>
+                        <f name="col"> 225 </f>
+                        <f name="col"> 300 </f>
+                        <f name="col"> 400 </f>
+                        <f name="col"> 500 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 100 </f>
+                        <f name="col"> 200 </f>
+                        <f name="col"> 300 </f>
+                        <f name="col"> 450 </f>
+                        <f name="col"> 600 </f>
+                        <f name="col"> 750 </f>
+                        <f name="col"> 1000 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 150 </f>
+                        <f name="col"> 300 </f>
+                        <f name="col"> 450 </f>
+                        <f name="col"> 700 </f>
+                        <f name="col"> 900 </f>
+                        <f name="col"> 1100 </f>
+                        <f name="col"> 1300 </f>
+                        <f name="col"> 1500 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 250 </f>
+                        <f name="col"> 500 </f>
+                        <f name="col"> 750 </f>
+                        <f name="col"> 1000 </f>
+                        <f name="col"> 1300 </f>
+                        <f name="col"> 1600 </f>
+                        <f name="col"> 2000 </f>
+                        <f name="col"> 2500 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 400 </f>
+                        <f name="col"> 800 </f>
+                        <f name="col"> 1200 </f>
+                        <f name="col"> 1600 </f>
+                        <f name="col"> 2000 </f>
+                        <f name="col"> 2500 </f>
+                        <f name="col"> 3500 </f>
+                        <f name="col"> 4500 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 600 </f>
+                        <f name="col"> 1200 </f>
+                        <f name="col"> 1800 </f>
+                        <f name="col"> 2400 </f>
+                        <f name="col"> 3000 </f>
+                        <f name="col"> 3750 </f>
+                        <f name="col"> 5000 </f>
+                        <f name="col"> 7500 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 850 </f>
+                        <f name="col"> 1700 </f>
+                        <f name="col"> 2600 </f>
+                        <f name="col"> 3500 </f>
+                        <f name="col"> 4400 </f>
+                        <f name="col"> 6000 </f>
+                        <f name="col"> 7500 </f>
+                        <f name="col"> 10000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 1200 </f>
+                        <f name="col"> 2400 </f>
+                        <f name="col"> 3600 </f>
+                        <f name="col"> 4800 </f>
+                        <f name="col"> 6000 </f>
+                        <f name="col"> 8000 </f>
+                        <f name="col"> 10000 </f>
+                        <f name="col"> 15000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 1700 </f>
+                        <f name="col"> 3500 </f>
+                        <f name="col"> 5100 </f>
+                        <f name="col"> 7000 </f>
+                        <f name="col"> 9000 </f>
+                        <f name="col"> 12000 </f>
+                        <f name="col"> 15000 </f>
+                        <f name="col"> 20000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 2500 </f>
+                        <f name="col"> 5000 </f>
+                        <f name="col"> 7500 </f>
+                        <f name="col"> 10000 </f>
+                        <f name="col"> 13000 </f>
+                        <f name="col"> 17500 </f>
+                        <f name="col"> 20000 </f>
+                        <f name="col"> 25000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 3500 </f>
+                        <f name="col"> 7000 </f>
+                        <f name="col"> 11000 </f>
+                        <f name="col"> 15000 </f>
+                        <f name="col"> 19000 </f>
+                        <f name="col"> 25000 </f>
+                        <f name="col"> 32500 </f>
+                        <f name="col"> 40000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 5000 </f>
+                        <f name="col"> 10000 </f>
+                        <f name="col"> 15000 </f>
+                        <f name="col"> 20000 </f>
+                        <f name="col"> 27500 </f>
+                        <f name="col"> 35000 </f>
+                        <f name="col"> 45000 </f>
+                        <f name="col"> 60000 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 10000 </f>
+                        <f name="col"> 20000 </f>
+                        <f name="col"> 35000 </f>
+                        <f name="col"> 50000 </f>
+                        <f name="col"> 75000 </f>
+                        <f name="col"> 100000 </f>
+                        <f name="col"> 150000 </f>
+                        <f name="col"> 250000 </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p><emph rend="italics">*Important, popular, and/or noble victims will be considered
+                     as being above their actual level with respect to fee. for example, an elder of
+                     a town who is generous and just (thus popular) might be only 4th level, but for
+                     purposes of payment for assassination the character would be considered at
+                     three times actual level.</emph></p>
+
+               <p>An assassin character cannot have any hirelings until he or she attains 4th level;
+                  at that time lower level assassins may be taken into service. Upon attaining 8th
+                  level, the character may also include thieves amongst his or her hirelings. Upon
+                  attaining 12th level, the character may hire any class desired. Of course, only
+                  neutral or evil characters will serve an assassin. The total number of henchmen is
+                  that dictated by the character's charisma score. "Followers" are also possible,
+                  but these come only at the two uppermost levels of the assassin class. </p>
+               <p>In order for an assassin character to gain experience levels above the 13th (Prime
+                  Assassin), he or she must have the requisite experience paints and then either
+                  assassinate the local Guildmaster Assassin (14th level) or challenge him or her to
+                  a duel to the death. likewise, a 14th level player character assassin can journey
+                  to the place where the Grandfather of Assassins (15th level) has his or her
+                  headquarters and slay him or her by assassination or in a duel. Note that
+                  duplicity, trickery, ambush, and all forms of treachery are considered as fair by
+                  assassins. A higher level character can accept a challenge and then have the
+                  challenger slain by archers, for instance. </p>
+               <p>As Guildmaster (or Guildmistress) Assassin, a character will have a body of guild
+                  members which numbers between 7-28. Upon change of leadership it is 75% likely
+                  that each guild member will leave the area. Thus, it will be necessary far the new
+                  Guildmaster to allow new members into the guild. These new assassins will all be
+                  1st level and must be worked up in experience levels. The maximum number of such
+                  "followers" of the local guild will be set by your referee. They are in addition
+                  to normal henchmen. Note that guild members are loyal only to strength, power, and
+                  profit.</p>
+               <p>The headquarters of a guild is always within a large town or big city. It must not
+                  be a noticeable fortress or an ostentatious place. It is typically a warehouse or
+                  other nondescript structure, with safeguards and traps added. This avoids
+                  attention and unwanted notoriety. All expenses of maintaining the guild and its
+                  members - excluding the Guildmaster - are assumed to be fully paid for by normal
+                  guild activities. Any improvements, changes, the expenses of the leader, and all
+                  other special costs must be borne by the Guildmaster Assassin. </p>
+               <p>The headquarters of the Grandfather of Assassins can be virtually anywhere and of
+                  any form - cavern, castle, monastery, palace, temple, you name it. However, if it
+                  is a large and obvious place, the headquarters must be located well away from all
+                  communities - such as in the midst of a murky woods, a dismal marsh or fen, a
+                  lonely moor, a deserted island, a remote coast, or far into forsaken hills or atop
+                  a mountain. Upon attaining the headship of all assassins, the new grandfather or
+                  grandmother must pay all remaining followers of the former head 1000 gold pieces
+                  for each of their experience levels, destroy the old headquarters, and construct a
+                  new one somewhere else.</p>
+               
+               <p><emph rend="bold">ASSASSINS (THIEVES) TABLE</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience Level </f>
+                        <f name="col"> 6-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col"> Level Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0-1,500 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> Bravo (Apprentice) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,501-3,000 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Rutterkin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3,001-6,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Waghalter </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 6,001-12,000 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Murderer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 12,001-25,000 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Thug </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 25,001-50,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Killer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 50,001-100,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Cutthroat </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 100,001-200,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Executioner </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 200,001-300,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 300,001-425,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Expert Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 425,001-575,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> Senior Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 575,001-750,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> Chief Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 750,001-1,000,000 </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> Prime Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,000,001-1,500,000 </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> Guildmaster Assassin </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,500,001 and Over </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> Grandfather of Assassins </f>
+                     </fs>
+                  </f>
+               </fs>
+            </div>
+            
+            <div n="monk">
+               <label>
+                  <emph rend="bold">The Monk</emph>
+               </label>
+               
+               <p></p>
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
