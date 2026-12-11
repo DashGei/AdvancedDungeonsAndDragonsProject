@@ -41,14 +41,14 @@
                <figure type="graphic">
                   <graphic url="content/essay.png"/>
                </figure>
-            <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
+               <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
                most recent 5th edition, our project looks at its earliest* inception in Advanced Dungeons &amp; Dragons.
-            </p>
-            <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
+               </p>
+               <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
                quickly acess the PDF version of the handbook by clicking on them.</p>
-            <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
+               <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
                would be players to more quickly build characters.</p>
-            <p>And mind you, increasing the accessibility of this game is no joke, this game was at the forefront of RPG
+               <p>And mind you, increasing the accessibility of this game is no joke, this game was at the forefront of RPG
                design and culture for its time. This definitely shows up in the game's rules, which can be very
                convoluted and arbitrary at points. One such point is with races and the restrictions it places on player
                choice. Those unfamiliar with old-school RPGs might be surprised by races limiting the most impactful
@@ -58,8 +58,8 @@
                unititiated with role playing games (RPGs), nowadays most systems encourage player creativity and
                expression, and telling a player no they may not use magic because of their character's dwarven lineage
                is discouraged.
-            </p>
-            <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
+               </p>
+               <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
             </div>
             <div n="intro" resp="#nrg">
                <label>Encoding Decisions</label>
@@ -72,14 +72,12 @@
                      tables, and other TEI elements like &lt;emph&gt; for bold and &lt;label&gt; for
                      titles</item>
                   <item>Run an <emph rend="bold">XSLT</emph> identity transformation on the initial
-                        <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each
+                     <emph rend="bold">XML</emph> file that adds &lt;rs&gt; elements to each
                      tool-tippable phrase with attribute IDs matching the tooltip in our glossary.
                      This also allows us to easily scan for the number of tooltips in a section and
                      record it in the Table of Contents without sacrificing readability on our
                      hand-coded document.</item>
-                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph
-                        rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph
-                        rend="bold">XML</emph> into fully functional pages such as this one.</item>
+                  <item>Run that transformed <emph rend="bold">XML</emph> file through an <emph rend="bold">XHTML</emph> transformation, converting the tool-tipped <emph rend="bold">XML</emph> into fully functional pages such as this one.</item>
                </list>
                <figure type="graphic">
                   <graphic url="content/awesome_guys.png"/>
@@ -93,13 +91,12 @@
                <p>Keep in mind, all of these images are mere snippets of the whole code of each
                   document. First, we start out with the grunt work. We transcribe the PDF into a
                   simple, hand-coded and easily-readable section of basic TEI with nothing but text
-                  formatting. Here's a short snippet from this very document, <emph rend="italics"
-                     >content.xml</emph>:</p>
+                  formatting. Here's a short snippet from this very document, <emph rend="italics">content.xml</emph>:
+               </p>
                <figure type="graphic">
                   <graphic url="content/cleric-example.png"/>
                </figure>
-               <p>Next, we need to get tooltips on that code. The file for us now is <emph
-                     rend="italics">idTransform-analyze-string.xsl</emph>, shown partially here: </p>
+               <p>Next, we need to get tooltips on that code. The file for us now is <emph rend="italics">idTransform-analyze-string.xsl</emph>, shown partially here: </p>
                <figure type="graphic">
                   <graphic url="content/analyze-string-example.png"/>
                </figure>
@@ -114,9 +111,7 @@
                   expand the tooltip if you wanted more data, so these earlier tooltips all have
                   multiple numbered &lt;p&gt; elements despite only the first being used for
                   now.</p>
-               <p>The final step in this process is to send the modified XML file, <emph
-                     rend="italics">content-out.xml</emph>, through <emph rend="italics"
-                     >htmlifier.xsl</emph>, which processes every single TEI element and transforms
+               <p>The final step in this process is to send the modified XML file, <emph rend="italics">content-out.xml</emph>, through <emph rend="italics">htmlifier.xsl</emph>, which processes every single TEI element and transforms
                   all of it into well-formed HTML across three separate pages. Here's what it looks
                   like:</p>
                <figure type="graphic">
@@ -176,26 +171,35 @@
                   <graphic url="content/encoders.png"/>
                </figure>
                <label>About The Encoders</label>
-               <p><emph rend="bold">Dash Geiser</emph></p>
-               <p><emph rend="bold">Rayne Robertson</emph></p>
+               <p>
+                  <emph rend="bold">Dash Geiser</emph>
+               </p>
+               <p>Dash did the CSS work, filled out class information, and completed some glossary terms, and made the JS for tooltips.</p>
+               <p>
+                  <emph rend="bold">Rayne Robertson</emph>
+               </p>
                <p>For this project, Rayne filled out information about races, some class
                   information, some of the tooltips, and was a cutie patootie :3 </p>
-               <p><emph rend="bold">Nick Grundman</emph></p>
+               <p>
+                  <emph rend="bold">Nick Grundman</emph>
+               </p>
                <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
                   lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
                   of the basic organization on the home page, and got on everyone's nerves. </p>
             </div>
             <div n="sources">
                <label>Sources</label>
-               <p><ref source="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
+               <p>
+                  <ref source="https://archive.org/details/tsr02100addplayershandbook/mode/2up">The
                      Handbook itself</ref>, from the Internet Archive</p>
-               <p><ref source="https://www.transparenttextures.com/">Background image</ref>, from
+               <p>
+                  <ref source="https://www.transparenttextures.com/">Background image</ref>, from
                   transparenttextures.com</p>
-               <p><ref
-                     source="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn"
-                     >Title font</ref> and <ref source="https://fonts.google.com/specimen/Spectral"
-                     >text font</ref>, both from Google Fonts</p>
-               <p><ref source="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</ref></p>
+               <p>
+                  <ref source="https://fonts.google.com/specimen/Montenegrin+Gothic+One?preview.script=Latn">Title font</ref> and <ref source="https://fonts.google.com/specimen/Spectral">text font</ref>, both from Google Fonts</p>
+               <p>
+                  <ref source="https://tei-c.org/release/doc/tei-p5-doc/en/html/index.html">TEI Documentation</ref>
+               </p>
                <figure type="graphic">
                   <graphic url="content/sources.png"/>
                </figure>
@@ -263,8 +267,8 @@
                   cleric has the ability to wear armor, carry effective weaponry, and engage in
                   hand-to-hand (melee) combat with a reasonable chance of success. Another important
                   attribute of the cleric is the ability to turn away (or actually command into
-                  service) the <emph rend="italics">undead</emph> and less powerful <emph
-                     rend="italics">demons</emph> and <emph rend="italics">devils</emph>.</p>
+                  service) the <emph rend="italics">undead</emph> and less powerful <emph rend="italics">demons</emph> and <emph rend="italics">devils</emph>.
+               </p>
 
                <p>The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
@@ -794,8 +798,12 @@
                   </f>
                </fs>
 
-               <p><emph rend="italics">*Usable only by clerics of 17 or greater wisdom</emph></p>
-               <p><emph rend="italics">**Usable only by clerics of 18 or greater wisdom</emph></p>
+               <p>
+                  <emph rend="italics">*Usable only by clerics of 17 or greater wisdom</emph>
+               </p>
+               <p>
+                  <emph rend="italics">**Usable only by clerics of 18 or greater wisdom</emph>
+               </p>
             </div>
 
             <div n="druid">
@@ -804,7 +812,7 @@
                </label>
 
                <p>The druid is a sub-class of clerics. They are the only absolute neutrals (see
-                     <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as
+                  <emph rend="bold">ALIGNMENT</emph>), viewing good and evil, law and chaos, as
                   balancing forces of nature which are necessary for the continuation of all things.
                   As priests of nature, they must have a minimum wisdom of 12 and a charisma of 15.
                   Both of these major attributes must exceed 15 if a druid is to gain a 10% bonus to
@@ -1445,8 +1453,7 @@
                      each five levels of experience the paladin has attained, i.e. at levels 1
                      through 5 one disease per week, at levels 6 through 10 two diseases, at levels
                      11 through 15 three diseases, ect. </item>
-                  <item> The continuing emanation of a protection from evil (see <emph rend="bold"
-                        >CHARACTER SPELLS</emph>) in a 1" radius round the paladin. </item>
+                  <item> The continuing emanation of a protection from evil (see <emph rend="bold">CHARACTER SPELLS</emph>) in a 1" radius round the paladin. </item>
                </list>
 
                <p>Furthermore:</p>
@@ -1483,10 +1490,14 @@
                   <item> weapons*, 4 </item>
                   <item> any other magic items, 4 </item>
                </list>
-               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic
-                     bows and magic arrows are considered as but 1 weapon</emph></p>
-               <p><emph rend="italics">*these include daggers, swords, etc.; and such items as magic
-                     bows and magic arrows are considered as but 1 weapon</emph></p>
+               <p>
+                  <emph rend="italics">*these include daggers, swords, etc.; and such items as magic
+                     bows and magic arrows are considered as but 1 weapon</emph>
+               </p>
+               <p>
+                  <emph rend="italics">*these include daggers, swords, etc.; and such items as magic
+                     bows and magic arrows are considered as but 1 weapon</emph>
+               </p>
                <list type="numeric" n="2">
                   <item> They will never retain wealth, keeping only sufficient treasures to support
                      themselves in a modest manner, pay henchmen, men-at-arms, and servitors, and to
@@ -1609,8 +1620,10 @@
                </fs>
                <p>350,000 experience points per level for each additional level above the 11th.</p>
                <p>Paladins gain 3 h.p. per level after the 9th.</p>
-               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL — PALADINS
-                  (FIGHTERS)</emph></p>
+               <p>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL — PALADINS
+                  (FIGHTERS)</emph>
+               </p>
 
                <fs type="table">
                   <f name="row">
@@ -1733,10 +1746,14 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">*Maximum spell ability</emph></p>
+               <p>
+                  <emph rend="italics">*Maximum spell ability</emph>
+               </p>
             </div>
             <div n="ranger">
-               <label><emph rend="bold">The Ranger</emph></label>
+               <label>
+                  <emph rend="bold">The Ranger</emph>
+               </label>
                <p>Rangers are a sub-class of fighter who are adept at woodcraft, tracking, scouting,
                   and infiltration and spying. All rangers must be of good alignment (q.v.),
                   although they can be lawful, chaotic, or neutral otherwise. A ranger must have
@@ -2191,7 +2208,9 @@
                </fs>
                <p>375,000 experience points per level for each additional level beyond the 18th</p>
                <p>Magic-Users gain 1 h.p. per level after the 11th</p>
-               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - MAGIC-USERS</emph></p>
+               <p>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - MAGIC-USERS</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -2533,8 +2552,7 @@
                   dexterity.</p>
                <p>While being equal, or even slightly inferior, to normal magic-users in most
                   respects, illusionists have different and highly effective spells to employ. A
-                  perusal of the number and types of spells usable by illusionists (see <emph
-                     rend="bold">CHARACTER SPELLS)</emph> will reveal that they are at least as
+                  perusal of the number and types of spells usable by illusionists (see <emph rend="bold">CHARACTER SPELLS)</emph> will reveal that they are at least as
                   powerful as normal magic-users and possibly slightly more potent at very high
                   levels. The power of illusionists due to their spells is offset, however, by the
                   limitations placed upon the magic items they can use. The magical items usable by
@@ -2558,7 +2576,9 @@
                   sustain illusion. They may do so at 10th level (Illusionist) and above; this is
                   done in much the same manner in which regular magic-users create magic items. </p>
 
-               <p><emph rend="bold">ILLUSIONIST (MAGIC-USERS) TABLE I.</emph></p>
+               <p>
+                  <emph rend="bold">ILLUSIONIST (MAGIC-USERS) TABLE I.</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -2665,12 +2685,18 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">220,000 experience points per level of experience beyond the
-                     12th</emph></p>
-               <p><emph rend="italics">Illusionists gain 1 h.p. per level after the 10th</emph></p>
+               <p>
+                  <emph rend="italics">220,000 experience points per level of experience beyond the
+                     12th</emph>
+               </p>
+               <p>
+                  <emph rend="italics">Illusionists gain 1 h.p. per level after the 10th</emph>
+               </p>
 
-               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS
-                     (MAGIC-USERS)</emph></p>
+               <p>
+                  <emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - ILLUSIONISTS
+                     (MAGIC-USERS)</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -3100,7 +3126,9 @@
                   on either or both sides are dead, or if the thief character removes to another
                   locale.</p>
 
-               <p><emph rend="bold">THIEVES TABLE I.</emph></p>
+               <p>
+                  <emph rend="bold">THIEVES TABLE I.</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -3207,12 +3235,20 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">220,000 experience points per level for each additional level
-                     beyond the 12th.</emph></p>
-               <p><emph rend="italics">Thieves gain 2 h.p. per level after the 10th</emph></p>
+               <p>
+                  <emph rend="italics">220,000 experience points per level for each additional level
+                     beyond the 12th.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">Thieves gain 2 h.p. per level after the 10th</emph>
+               </p>
 
-               <p><emph rend="bold">THIEF FUNCTION TABLE (PLUS RACIAL ADJUSTMENTS</emph></p>
-               <p><emph rend="bold">Base Chance to:</emph></p>
+               <p>
+                  <emph rend="bold">THIEF FUNCTION TABLE (PLUS RACIAL ADJUSTMENTS</emph>
+               </p>
+               <p>
+                  <emph rend="bold">Base Chance to:</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -3543,7 +3579,9 @@
                   </f>
                </fs>
 
-               <p><emph rend="bold">Notes Regarding Thief Function Table:</emph></p>
+               <p>
+                  <emph rend="bold">Notes Regarding Thief Function Table:</emph>
+               </p>
                <list type="unordered">
                   <item>
                      <emph rend="italics">Percentile</emph> dice are rolled to determine whether the
@@ -3583,8 +3621,7 @@
                      thief moves. It can be used to approach an area where some creature is
                      expected, thus increasing chances for surprise (9.v.). or to approach to back
                      stab, or simply done to pass some guard or watchman. Failure (a dice score in
-                     excess of the adjusted base chance) means that movement was not silent <emph
-                        rend="bold">(see SURPRISE)</emph>. Success means movement was silent.</item>
+                     excess of the adjusted base chance) means that movement was not silent <emph rend="bold">(see SURPRISE)</emph>. Success means movement was silent.</item>
                   <item>
                      <emph rend="italics">Hiding in Shadows</emph> cannot be accomplished under
                      direct observation. It can be accomplished with respect to creatures with
@@ -3655,7 +3692,8 @@
                   poison-using assassin and/or calling for the city watch. (There is a 20% chance
                   for attacking the assassin, a 50% chance for calling for the watch, and a 30%
                   chance for shouting for the watch and then attacking the assassin.) </p>
-               <p><emph rend="italics">Example:</emph> An assassin draws a dagger with a poisoned
+               <p>
+                  <emph rend="italics">Example:</emph> An assassin draws a dagger with a poisoned
                   blade. The first melee round it can be seen by two persons. The percentile dice
                   are rolled for each, but unless 10 or less is rolled, they do not notice the
                   venom. The next melee round the two first seeing the weapon have a 20% chance of
@@ -3715,11 +3753,13 @@
                   a 2nd level thief, etc.</p>
                <p>Performing an assassination will gain experience points for the character -
                   awarded for both the fee paid and the level of the victim. These awards are
-                  determined by the referee on the basis of a formula given in <emph rend="bold"
-                     >ADVANCED DUNGEONS I DRAGONS, DUNGEON MASTERS GUIDE.</emph></p>
+                  determined by the referee on the basis of a formula given in <emph rend="bold">ADVANCED DUNGEONS I DRAGONS, DUNGEON MASTERS GUIDE.</emph>
+               </p>
                <p>Typical fees paid (in gold pieces) for assassination are:</p>
 
-               <p><emph rend="bold">MINIMUM FEES FOR ASSASSINATION</emph></p>
+               <p>
+                  <emph rend="bold">MINIMUM FEES FOR ASSASSINATION</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -3930,11 +3970,13 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">*Important, popular, and/or noble victims will be considered
+               <p>
+                  <emph rend="italics">*Important, popular, and/or noble victims will be considered
                      as being above their actual level with respect to fee. for example, an elder of
                      a town who is generous and just (thus popular) might be only 4th level, but for
                      purposes of payment for assassination the character would be considered at
-                     three times actual level.</emph></p>
+                     three times actual level.</emph>
+               </p>
 
                <p>An assassin character cannot have any hirelings until he or she attains 4th level;
                   at that time lower level assassins may be taken into service. Upon attaining 8th
@@ -3977,7 +4019,9 @@
                   for each of their experience levels, destroy the old headquarters, and construct a
                   new one somewhere else.</p>
 
-               <p><emph rend="bold">ASSASSINS (THIEVES) TABLE</emph></p>
+               <p>
+                  <emph rend="bold">ASSASSINS (THIEVES) TABLE</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -4207,10 +4251,11 @@
                   during the descent. The wall is used by the monk to slow the fall so that no hit
                   points of damage are sustained from the fall. Note that when reference to a wall
                   is made, any similar surface, such as a tree trunk, cliff face, and the like, are
-                  equally useful to the monk. The other abilities of monks are shown on the <emph
-                     rend="bold">MONKS ABILITY TABLE</emph> below.</p>
+                  equally useful to the monk. The other abilities of monks are shown on the <emph rend="bold">MONKS ABILITY TABLE</emph> below.</p>
 
-               <p><emph rend="bold">MONKS TABLE I. EXPERIENCE POINTS AND LEVELS</emph></p>
+               <p>
+                  <emph rend="bold">MONKS TABLE I. EXPERIENCE POINTS AND LEVELS</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -4358,7 +4403,9 @@
                   </f>
                </fs>
 
-               <p><emph rend="bold">MONKS TABLE II. MONKS ABILITY TABLE</emph></p>
+               <p>
+                  <emph rend="bold">MONKS TABLE II. MONKS ABILITY TABLE</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -4559,49 +4606,63 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">*Listings with a slash indicate extra attacks after the
+               <p>
+                  <emph rend="italics">*Listings with a slash indicate extra attacks after the
                      appropriate number of rounds, i.e. 5/4 means 5 attacks per 4 rounds, with the
-                     additional attack coming at the end of the round sequence.</emph></p>
+                     additional attack coming at the end of the round sequence.</emph>
+               </p>
 
-               <p><emph rend="bold">Notes Regarding Special Abilities:</emph></p>
+               <p>
+                  <emph rend="bold">Notes Regarding Special Abilities:</emph>
+               </p>
                <p>Each special obility is designoted by a capital letter.</p>
 
-               <p><emph rend="bold">A</emph> - The ability to speak with animals as druids do which
+               <p>
+                  <emph rend="bold">A</emph> - The ability to speak with animals as druids do which
                   begins at 3rd level of experience.</p>
-               <p><emph rend="bold">B</emph> - The ability to mask the mind so that ESP has only a
+               <p>
+                  <emph rend="bold">B</emph> - The ability to mask the mind so that ESP has only a
                   30% chance of success. This power begins at 4th level, and with each level of
                   experience which the monk gains thereafter, the chance for success of ESPing the
                   monk's thoughts drops by 2%, i.e. 28% chance of success on a 5th level monk, 26%
                   on a 6th level, etc.</p>
-               <p><emph rend="bold">C</emph> - At 5th experience level a monk is not subject to
+               <p>
+                  <emph rend="bold">C</emph> - At 5th experience level a monk is not subject to
                   diseases of any sort, nor is he ever affected by haste or slow spells. </p>
-               <p><emph rend="bold">D</emph> - The ability to use self-induced catalepsy to appear
+               <p>
+                  <emph rend="bold">D</emph> - The ability to use self-induced catalepsy to appear
                   dead. This can be done perfectly, as the 6th (or higher) level monk is able to
                   lower his or her body temperature and heart rate. The monk is able to maintain
                   this state for twice the number of turns (10 minute periods) which equal his
                   level, i.e. 12 turns at 6th level, 14 at 7th, etc.</p>
-               <p><emph rend="bold">E</emph> - At 7th level the monk gains the ability to heal
+               <p>
+                  <emph rend="bold">E</emph> - At 7th level the monk gains the ability to heal
                   damage on his or her body. The amount of damage which can be healed is 2- 5 hit
                   points (d4 + l), and this amount increases by 1 hit point with each experience
                   level gained thereafter, i.e. 3-6 HP at 8th level, 4-7 at 9th, etc. This may be
                   done once per day.</p>
-               <p><emph rend="bold">F</emph> - The ability to speak with plants as druids do. This
+               <p>
+                  <emph rend="bold">F</emph> - The ability to speak with plants as druids do. This
                   power is attained at 8th level.</p>
-               <p><emph rend="bold">G</emph> - Beguiling, charms, hypnosis, and suggestion spells
+               <p>
+                  <emph rend="bold">G</emph> - Beguiling, charms, hypnosis, and suggestion spells
                   have only a 50% chance of affecting a monk of the 9th level of experience. That
                   is, the monk is 50% resistant to such magic. This resistance increases 5% per
                   level thereafter, so that at 10th level such spells have but a 45% chance of
                   affecting the monk, 40% at 11th level, and so on. Saving throws apply if
                   resistance fails.</p>
-               <p><emph rend="bold">H</emph> - Telepathic and mind blast attacks (see <emph
-                     rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph>, Mind
+               <p>
+                  <emph rend="bold">H</emph> - Telepathic and mind blast attacks (see <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph>, Mind
                   Flayer) upon a monk of 10th or higher level are made as if the character had an 18
                   intelligence, due to the monk's mental discipline.</p>
-               <p><emph rend="bold">I</emph> - At 11th and higher levels of experience monks are not
+               <p>
+                  <emph rend="bold">I</emph> - At 11th and higher levels of experience monks are not
                   affected by poison of any type.</p>
-               <p><emph rend="bold">J</emph> - Geas and quest spells have no effect upon monks of
+               <p>
+                  <emph rend="bold">J</emph> - Geas and quest spells have no effect upon monks of
                   12th or higher level.</p>
-               <p><emph rend="bold">K</emph> - The last ability gained, and perhaps the most
+               <p>
+                  <emph rend="bold">K</emph> - The last ability gained, and perhaps the most
                   terrible power, is that fabled attack which enables the monk to set up vibrations
                   in the body of the victim, and the monk can then control such vibrations so as to
                   cause death to occur when the monk stops them. Known as the "quivering palm", the
@@ -4670,7 +4731,8 @@
                      case and must then work upwards once again.</item>
                </list>
 
-               <p><emph rend="italics">Followers:</emph> When a monk player character attains the
+               <p>
+                  <emph rend="italics">Followers:</emph> When a monk player character attains the
                   8th level of experience, he or she will gain a number of monks as followers upon
                   defeating the monk which held the 8th level position that the player character has
                   now gotten. He or she will attract from 2-5 1st level monks if the player
@@ -4690,8 +4752,10 @@
                   higher level. In the latter case, the monk may retain up to 250,000 gold pieces
                   value in treasure in order to finance construction of the place. He or she may
                   also retain sufficient funds thereafter to maintain such a place.</p>
-               <p><emph rend="italics">Note that monk followers require no support, upkeep, or pay
-                     of any sort.</emph></p>
+               <p>
+                  <emph rend="italics">Note that monk followers require no support, upkeep, or pay
+                     of any sort.</emph>
+               </p>
             </div>
          </div>
          <!--nrg: here and beyond is handled by mode="races" in the htmlifier-->
@@ -4712,7 +4776,8 @@
                   functions of that class. Experience will always be divided between the two classes
                   also, even though the dwarf may no longer advance upwards in fighting ability
                   level. (Complete information regarding this subject is given hereunder in the
-                  section dealing with <emph rend="bold">CHARACTER CLASSES.</emph></p>
+                  section dealing with <emph rend="bold">CHARACTER CLASSES.</emph>
+               </p>
                <p>Because of their very nature, dwarves are non-magical and do not ever use magical
                   spells. However, this nature gives them a bonus with regard to their saving throws
                   (see <emph rend="bold">COMBAT, Saving Throws)</emph> against attacks by magic
@@ -4771,9 +4836,11 @@
                   </f>
                </fs>
 
-               <p><emph rend="italtics">Note that the dwarven character must be actively seeking to
+               <p>
+                  <emph rend="italtics">Note that the dwarven character must be actively seeking to
                      determine the phenomenon in question in order to be able to determine the
-                     answer; the information does not simply spring to mind unbidden.</emph></p>
+                     answer; the information does not simply spring to mind unbidden.</emph>
+               </p>
                <p>In melee combat (see <emph rend="bold">COMBAT),</emph> dwarves add 1 to their dice
                   rolls to hit opponents who are half-orcs, goblins, hobgoblins, or orcs. When being
                   attacked by ogres, trolls, ogre magi, giants, and/or titans, dwarves subtract 4
@@ -4787,7 +4854,7 @@
                   race. For example, let us suppose a player who has rolled a charisma score of 18
                   decides to have a dwarven character, thus reducing charisma score by 1 due to
                   racial characteristics. However, the highest score possible for a dwarf is 16 (see
-                     <emph rend="bold">CHARACTER ABILITIES, CHARISMA TABLE)</emph>, so the
+                  <emph rend="bold">CHARACTER ABILITIES, CHARISMA TABLE)</emph>, so the
                   character's charisma score is recorded as 16 (le), the parenthetical number being
                   the actual score rolled. With regard to non-dwarven henchmen, the character is
                   limited to a maximum of 8, but with regard to dwarves the character has a score of
@@ -4851,8 +4918,7 @@
                </label>
 
                <p>A gnome's preferred habitation is an area of rolling, rocky hills, well- wooded
-                  and uninhabited by humans. Details of the race are found in <emph rend="bold"
-                     >ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph>
+                  and uninhabited by humans. Details of the race are found in <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL.</emph>
                </p>
                <p>A character of the gnome race can select to be a fighter (maximum of 6th level),
                   an illusionist (maximum of 7th level), a thief, or an assassin (maximum of 8th
@@ -4927,8 +4993,7 @@
                </label>
 
                <p>Half-elves do not form a race unto themselves, but rather they can be found
-                  amongst both elvenkind and men. For details of the typical half-elf see <emph
-                     rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph> under the
+                  amongst both elvenkind and men. For details of the typical half-elf see <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS, MONSTER MANUAL</emph> under the
                   heading Elf. </p>
                <p>A character of half-elven race can play as a cleric (maximum of 5th level), druid,
                   fighter (maximum of 8th level), ranger (maximum of 8th level), magic-user (maximum
@@ -4943,7 +5008,7 @@
                   of that class when operating as a thief. All earned experience is always divided
                   evenly between the classes of the multi-classed character, even though the
                   character is no longer able to gain levels in one or more of the classes. (See
-                     <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
+                  <emph rend="bold">CHARACTER CLASSES</emph>, and consult the various classes for
                   more detailed information pertaining to half-elven characters operating within the
                   stated classes.) </p>
                <p>Half-elven characters have a 30% resistance to sleep and charm spells (if the
@@ -5028,7 +5093,8 @@
                   typically orcish. However, some one-tenth of orc-human mongrels ore sufficiently
                   non-orcish to pass for human. Complete details of orcs and crossbreeds will be
                   found under the heading Orc in <emph rend="bold">ADVANCED DUNGEONS &amp; DRAGONS,
-                     MONSTER MANUAL</emph>.</p>
+                     MONSTER MANUAL</emph>.
+               </p>
                <p>As it is assumed that player characters which are of half-orc race are within the
                   superior lo%, they have certain advantages. A half-orc character can become a
                   cleric (maximum of 4th level), a fighter (maximum of 10th level), a thief (maximum
@@ -5038,8 +5104,7 @@
                   character, the half-orc must abide by the restrictions of the least favorable
                   class with regard only to armor. All earned experience is always divided equally
                   between the player's two classes, even though the character might no longer be
-                  able to progress upwards in level in one of the two classes. (See <emph
-                     rend="bold">CHARACTER CLASSES</emph> for more information regarding this
+                  able to progress upwards in level in one of the two classes. (See <emph rend="bold">CHARACTER CLASSES</emph> for more information regarding this
                   subject.) </p>
                <p>Half-orc characters are able to speak the "common tongue" of humanity, their
                   alignment language, and orcish as well. These characters are able to learn a
@@ -5173,34 +5238,37 @@
                   </f>
                </fs>
 
-               <p><emph rend="italics">' - Only with regard to Tallfellows and Stouts, other
-                     halflings are regarded with tolerance (T).</emph></p>
-               <p><emph rend="italics">" - Only Stouts regard dwarves as acceptable, other halflings
-                     tolerate them (T).</emph></p>
-               <p><emph rend="italics">"' - Only Tallfellows regard elves as good company, other
-                     halflings are tolerant (T).</emph></p>
+               <p>
+                  <emph rend="italics">' - Only with regard to Tallfellows and Stouts, other
+                     halflings are regarded with tolerance (T).</emph>
+               </p>
+               <p>
+                  <emph rend="italics">" - Only Stouts regard dwarves as acceptable, other halflings
+                     tolerate them (T).</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"' - Only Tallfellows regard elves as good company, other
+                     halflings are tolerant (T).</emph>
+               </p>
 
-               <p><emph rend="bold">Notes on the Racial Preferences Table:</emph></p>
+               <p>
+                  <emph rend="bold">Notes on the Racial Preferences Table:</emph>
+               </p>
                <list type="unordered">
                   <item>
-                     <emph rend="bold">P:</emph> P indicates that the race is generally <emph
-                        rend="italics">preferred</emph>, and dealings with the members of the race
+                     <emph rend="bold">P:</emph> P indicates that the race is generally <emph rend="italics">preferred</emph>, and dealings with the members of the race
                      will be reflected accordingly. </item>
                   <item>
-                     <emph rend="bold">G:</emph> G means that considerable <emph rend="italics"
-                        >goodwill</emph> exists towards the race.</item>
+                     <emph rend="bold">G:</emph> G means that considerable <emph rend="italics">goodwill</emph> exists towards the race.</item>
                   <item>
-                     <emph rend="bold">T:</emph> T indicates that the race is viewed with <emph
-                        rend="italics">tolerance</emph> and generolly acceptable, if not loved. </item>
+                     <emph rend="bold">T:</emph> T indicates that the race is viewed with <emph rend="italics">tolerance</emph> and generolly acceptable, if not loved. </item>
                   <item>
-                     <emph rend="bold">N:</emph> N shows that the race is thought of <emph
-                        rend="italics">neutrally</emph>, although some suspicion will be evidenced. </item>
+                     <emph rend="bold">N:</emph> N shows that the race is thought of <emph rend="italics">neutrally</emph>, although some suspicion will be evidenced. </item>
                   <item>
-                     <emph rend="bold">A:</emph> A means that the race is greeted with <emph
-                        rend="italics">antipathy</emph>. </item>
+                     <emph rend="bold">A:</emph> A means that the race is greeted with <emph rend="italics">antipathy</emph>. 
+                  </item>
                   <item>
-                     <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics"
-                        >hatred</emph> for the race in question. </item>
+                     <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics">hatred</emph> for the race in question. </item>
                </list>
             </div>
 
@@ -5209,7 +5277,9 @@
                   <emph rend="bold">Character Race Tables</emph>
                </label>
 
-               <p><emph rend="bold">i: CHARACTER CLASS LIMITATIONS</emph></p>
+               <p>
+                  <emph rend="bold">i: CHARACTER CLASS LIMITATIONS</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -5344,19 +5414,20 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italtics">Character Class names are shown in capital letters if the
+               <p>
+                  <emph rend="italtics">Character Class names are shown in capital letters if the
                      class is major, sub-classes are shown with the first letter capitalized only.
                      The letter or letters appearing after each class indicate the alignment (q.v.)
                      possibilities of each character class: <emph rend="bold">(A)</emph> means any,
-                        <emph rend="bold">(N)</emph> means neutral only, <emph rend="bold"
-                        >(LG)</emph> means lawful good only, <emph rend="bold">(G)</emph> means good
+                     <emph rend="bold">(N)</emph> means neutral only, <emph rend="bold">(LG)</emph> means lawful good only, <emph rend="bold">(G)</emph> means good
                      only, <emph rend="bold">(N to E)</emph> means any neutral to any evil
-                     alignment, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold"
-                        >(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a cleric cannot
+                     alignment, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a cleric cannot
                      be true neutral unless of the druid subclass.</emph>
                </p>
 
-               <p><emph rend="bold">ii: CLASS LEVEL LIMITATIONS</emph></p>
+               <p>
+                  <emph rend="bold">ii: CLASS LEVEL LIMITATIONS</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -5491,33 +5562,53 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="italics">' - Dwarven fighters with less than 17 strength are limited
-                     to 7th level; those with 17 strength are limited to 8th level.</emph></p>
-               <p><emph rend="italics">" - Elven fighters with less than 17 strength are limited to
-                     5th level; those with 17 strength are limited to 6th level.</emph></p>
-               <p><emph rend="italics">"' - Gnome fighters of less than 18 strength are limited to
-                     5th level.</emph></p>
-               <p><emph rend="italics">"" - Half-elven fighters of less than 17 strength are limited
-                     to 6th level; those of 17 strength are limited to 7th level.</emph></p>
-               <p><emph rend="italics">""' - Halfling fighters of hairfeet sub-race, as well as all
+               <p>
+                  <emph rend="italics">' - Dwarven fighters with less than 17 strength are limited
+                     to 7th level; those with 17 strength are limited to 8th level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">" - Elven fighters with less than 17 strength are limited to
+                     5th level; those with 17 strength are limited to 6th level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"' - Gnome fighters of less than 18 strength are limited to
+                     5th level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"" - Half-elven fighters of less than 17 strength are limited
+                     to 6th level; those of 17 strength are limited to 7th level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""' - Halfling fighters of hairfeet sub-race, as well as all
                      other types of sub-races with strength of under 17, are limited to 4th level.
                      Tallfellows of 17 strength and Stouts of I8 strength can work up to 5th level.
                      Tallfellows that somehow obtain 18 strength can work up to 6th
-                  level.</emph></p>
-               <p><emph rend="italics">""" - Elven magic-users with intelligence of less than 17 are
+                  level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""" - Elven magic-users with intelligence of less than 17 are
                      limited to 9th level; those with intelligence of 17 are limited to 10th
-                     level.</emph></p>
-               <p><emph rend="italics">"""' - Half-elven magic-users with intelligence of less than
+                     level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"""' - Half-elven magic-users with intelligence of less than
                      17 are limited to 6th level; those with intelligence of 17 are limited to 7th
-                     level.</emph></p>
-               <p><emph rend="italics">"""" - Gnome illusionists with intelligence or dexterity
+                     level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">"""" - Gnome illusionists with intelligence or dexterity
                      under 17 are limited to 5th level; those with both intelligence and dexterity
-                     of 17 are limited to 6th level.</emph></p>
-               <p><emph rend="italics">""""' - Half-Orc thieves with dexterity of less than 17 are
+                     of 17 are limited to 6th level.</emph>
+               </p>
+               <p>
+                  <emph rend="italics">""""' - Half-Orc thieves with dexterity of less than 17 are
                      limited to 6th level; those with dexterity of 17 are limited to 7th
-                     level.</emph></p>
+                     level.</emph>
+               </p>
 
-               <p><emph rend="bold">Notes Regarding Character Race Table ii:</emph></p>
+               <p>
+                  <emph rend="bold">Notes Regarding Character Race Table ii:</emph>
+               </p>
                <list type="unordered">
                   <item>
                      <emph rend="italics">Numbers in Parentheses ()</emph> indicate that this class
@@ -5531,7 +5622,9 @@
                      character can go with regard to level in the appropriate class</item>
                </list>
 
-               <p><emph rend="bold">iii: ABILITY SCORE MINIMUMS &amp; MAXIMUMS</emph></p>
+               <p>
+                  <emph rend="bold">iii: ABILITY SCORE MINIMUMS &amp; MAXIMUMS</emph>
+               </p>
                <fs type="table">
                   <f name="row">
                      <fs>
@@ -5653,7 +5746,9 @@
                      </fs>
                   </f>
                </fs>
-               <p><emph rend="bold">Notes Regarding Character Race Table iii:</emph></p>
+               <p>
+                  <emph rend="bold">Notes Regarding Character Race Table iii:</emph>
+               </p>
                <list type="unordered">
                   <item>
                      <emph rend="italics">Minimum Scores</emph> indicate the lowest possible roll
