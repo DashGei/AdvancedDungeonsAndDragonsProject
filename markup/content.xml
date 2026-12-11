@@ -36,6 +36,20 @@
       <body>
          <!--nrg: this div is handled by mode="index" in the htmlifier-->
          <div n="index">
+            <div n="history" resp="#nrg">
+               <figure type="graphic">
+                  <graphic url="content/essay.png"/>
+               </figure>
+               <label>About The Project (literary version)</label>
+               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
+                  unresolved the game used to be versus now. Dash should write this
+                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
+                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            </div>
             <div n="intro" resp="#nrg">
                <label>About The Project (techy version)</label>
                <p>All of the pages on this site are contained within one TEI-compliant XML file,
@@ -60,36 +74,6 @@
                   <graphic url="content/awesome_guys.png"/>
                </figure>
             </div>
-            <div n="history" resp="#nrg">
-               <figure type="graphic">
-                  <graphic url="content/essay.png"/>
-               </figure>
-               <label>About AD&amp;D (literary version)</label>
-               <p>AD&amp;D history and essay. connection to 5e, how the game has evolved, how
-                  unresolved the game used to be versus now. Dash should write this
-                  !!!!!!!!!!!!!!!!!!!!!!!!!! Lorem ipsum dolor sit amet, consectetur adipiscing
-                  elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-                  ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
-                  commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-                  cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
-                  proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-            </div>
-            <div n="coders" resp="#nrg">
-
-               <label>About The Encoders</label>
-               <p><emph rend="bold">Dash Geiser</emph></p>
-               <p><emph rend="bold">Rayne Robertson</emph></p>
-               <p>For this project, Rayne wrote about the races and race tables, some of the
-                  tooltips, and was a cutie patootie :3 </p>
-               <p><emph rend="bold">Nick Grundman</emph></p>
-               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
-                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
-                  of the basic organization on the home page, and got on everyone's nerves. </p>
-               <figure type="graphic">
-                  <graphic url="content/encoders.png"/>
-               </figure>
-            </div>
             <div n="code-view" resp="#nrg">
                <label>Project Code</label>
                <figure type="graphic">
@@ -98,18 +82,18 @@
                <p>Keep in mind, all of these images are mere snippets of the whole code of each
                   document. First, we start out with the grunt work. We transcribe the PDF into a
                   simple, hand-coded and easily-readable section of basic TEI with nothing but text
-                  formatting. Here's a short snippet from this very document, <emph rend="italic"
+                  formatting. Here's a short snippet from this very document, <emph rend="italics"
                      >content.xml</emph>:</p>
                <figure type="graphic">
                   <graphic url="content/cleric-example.png"/>
                </figure>
                <p>Next, we need to get tooltips on that code. The file for us now is <emph
-                     rend="italic">idTransform-analyze-string.xsl</emph>, shown here: </p>
+                     rend="italics">idTransform-analyze-string.xsl</emph>, shown partially here: </p>
                <figure type="graphic">
                   <graphic url="content/analyze-string-example.png"/>
                </figure>
                <p>which searches through all of the text letter-by-letter to see if it matches any
-                  of the xml:ids in our glossary file, <emph rend="italic">glossary.xml</emph>, and
+                  of the xml:ids in our glossary file, <emph rend="italics">glossary.xml</emph>, and
                   adds &lt;rs&gt; elements surrounding the matching text whilst preserving the
                   existing structure of the document. The glossary looks like this:</p>
                <figure type="graphic">
@@ -120,7 +104,7 @@
                   multiple numbered &lt;p&gt; elements despite only the first being used for
                   now.</p>
                <p>The final step in this process is to send the modified XML file, <emph
-                     rend="italic">content-out.xml</emph>, through <emph rend="italic"
+                     rend="italics">content-out.xml</emph>, through <emph rend="italics"
                      >htmlifier.xsl</emph>, which processes every single TEI element and transforms
                   all of it into well-formed HTML across three separate pages. Here's what it looks
                   like:</p>
@@ -135,13 +119,18 @@
                <label>Analysis of the Text</label>
                <p>Using XSLT, we were able to count the number of tooltips in each section of both
                   races and classes and organize them in the Table of Contents below. Some
-                  interesting things we found in doing this was how the count blah blah blah Lorem
-                  ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
-                  exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
-                  irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
-                  pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
-                  officia deserunt mollit anim id est laborum.</p>
+                  interesting things we found in doing this was how the counts of each tooltip
+                  differed by class.</p>
+               <p> For instance, in Paladin, a subclass of Fighter that also shares features with
+                  Cleric, mentions those two classes more than any other. Paladin also mentions
+                  "lawful good" quite often, as that is a requirement for the class. </p>
+               <p> Another interesting example is Dwarves. Regarding character traits, their section
+                  mentions Charisma most and Constitution second. If you look closer, you see the
+                  references to Charisma are from a single, detailed paragraph on the penalties to
+                  Charisma you will receive if you play a dwarf. Constitution is similarly mentioned
+                  because they have buffs in that category relative to the baseline human stats. </p>
+               <p>In general, the Table of Contents represents a clean, easy way to get a good grasp
+                  of each class or race's base mechanics and playstyle.</p>
                <figure type="graphic">
                   <graphic url="content/analysis.png"/>
                </figure>
@@ -165,6 +154,20 @@
                   clicking on any tooltip if you want a fullscreen version. </p>
                <figure type="handbook"/>
                <!--nrg: location of the player's handbook-->
+            </div>
+            <div n="coders" resp="#nrg">
+               <figure type="graphic">
+                  <graphic url="content/encoders.png"/>
+               </figure>
+               <label>About The Encoders</label>
+               <p><emph rend="bold">Dash Geiser</emph></p>
+               <p><emph rend="bold">Rayne Robertson</emph></p>
+               <p>For this project, Rayne wrote about the races and race tables, some of the
+                  tooltips, and was a cutie patootie :3 </p>
+               <p><emph rend="bold">Nick Grundman</emph></p>
+               <p>For this project, Nick filled out a lot of the tooltip info in the glossary, did
+                  lots of XSLT and Javascripting, did the code for the Table of Contents, did lots
+                  of the basic organization on the home page, and got on everyone's nerves. </p>
             </div>
             <div n="ai-disclosure" resp="#nrg">
                <label>AI Disclosure</label>
@@ -434,8 +437,8 @@
                   cleric has the ability to wear armor, carry effective weaponry, and engage in
                   hand-to-hand (melee) combat with a reasonable chance of success. Another important
                   attribute of the cleric is the ability to turn away (or actually command into
-                  service) the <emph rend="italic">undead</emph> and less powerful <emph
-                     rend="italic">demons</emph> and <emph rend="italic">devils</emph>.</p>
+                  service) the <emph rend="italics">undead</emph> and less powerful <emph
+                     rend="italics">demons</emph> and <emph rend="italics">devils</emph>.</p>
 
                <p>The undead are: ghasts, ghosts, ghouls, liches, mummies, shadows, skeletons,
                   spectres, wights, wraiths, vampires, and zombies. These creatures, as well as
@@ -451,7 +454,7 @@
 
                <p>Clerics have nearly as good a prospect of success in melee combat as fighters (the
                   best in such situations). They move upwards in combat ability in steps consisting
-                  of three ability levels. Similarly, they make <emph rend="italic">saving
+                  of three ability levels. Similarly, they make <emph rend="italics">saving
                      throws</emph> (q.v.) against magical and poison attacks in like steps.</p>
 
                <p>Clerics can employ a fair number of magic items including most potions; clerical
@@ -465,7 +468,7 @@
                   not less than 2,000 square feet in floor area and serve without pay so long as the
                   cleric does not change deities and/or alignment. These followers number between 20
                   and 200 (2d10, totaled, and multiplied by 10). In addition, there will be
-                  followers who are <emph rend="italic">men-at-arms</emph> (q.v.), and your referee
+                  followers who are <emph rend="italics">men-at-arms</emph> (q.v.), and your referee
                   will relay the types and numbers at the appropriate time.</p>
 
                <p>Upon reaching 9th level (High Priest or High Priestess), the cleric has the option
@@ -1605,7 +1608,8 @@
                   <item> Detect evil at up to 60' distance, as often as desired, but only when the
                      paladin is concentrating on determining the presence of evil and seeking to
                      detect it in the right general direction. </item>
-                  <item> Make all <emph rend="italic">saving throws</emph> (q.v.) at +2 on the dice. </item>
+                  <item> Make all <emph rend="italics">saving throws</emph> (q.v.) at +2 on the
+                     dice. </item>
                   <item> Immunity to all forms of disease </item>
                   <item> The ability to "lay on hands", either on others, or on his or her own
                      person, to cure wounds; this heals 2 hit points of damage per level of
