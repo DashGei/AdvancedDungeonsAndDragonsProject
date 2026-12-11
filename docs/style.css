@@ -159,6 +159,11 @@ span.encoders {
     text-shadow: 0.5px 0.5px 2px #F5F4BF;
 }
 
+span.align_desc {
+    color: #917F7A;
+    text-shadow: 0.5px 0.5px 2px #917F7A;
+}
+
 .tooltip-trigger {
     position: relative;
     cursor: help;
