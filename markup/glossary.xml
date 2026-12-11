@@ -591,9 +591,9 @@
             <item>
                <list xml:id="align_desc" type="gloss">
                   <label>Dwarf</label>
-                  <item xml:id="allignment" resp="#arr" n="15">
+                  <item xml:id="allignment" resp="#arr" n="7">
                      <p n="1" ana="#tto">
-                        The race of dwarves typically dwells in hilly or mountainous regions... As player characters, both dwarves and their cousins the "mountain dwarves" can be considered.
+                        Your philosophical and moral ethics.
                      </p>
                   </item>
                   <label>Neutral</label>
@@ -611,6 +611,31 @@
                      </p>
                   </item>
                </list> 
+            </item>
+            <label>Language</label>
+            <item>
+               <list xml:id="common" type="gloss">
+                  <label>Common Tongue</label>
+                  <item xml:id="common_tongue" resp="#arr" n="34">
+                     <p n="1" ana="#tto">
+                        This language is 
+                        spoken by all states in the central campaign area
+                     </p>
+                  </item>
+               </list>
+            </item>
+            <label>Abilities</label>
+            <item>
+               <list xml:id="abilities" type="gloss">
+                  <label>Infravision</label>
+                  <item xml:id="infravision" resp="#arr" n="102">
+                     <p n="1" ana="#tto">
+                        The ability to see radiation in the infra-red spectrum, is an 
+                        ability possessed by most of the creatures dwelling below ground and 
+                        nocturnal animals.
+                     </p>
+                  </item>
+               </list>
             </item>
             <!--nrg: copy-paste to add new items
             <label>Example Descriptions</label>
