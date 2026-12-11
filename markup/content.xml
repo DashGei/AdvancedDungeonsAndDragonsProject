@@ -223,211 +223,6 @@
          </div>
          <!--nrg: here and beyond is handled by mode="classes" in the htmlifier-->
          <div n="classes">
-            <div n="magic-user">
-               <label>The Magic-user</label>
-               <p>It is absolutely essential to have high intelligence for a character who is a
-                  magic-user - especially if a broad selection of spells is to be had, as well as
-                  the use of the highest level spells. A magic-user must have an intelligence of no
-                  less than 9 and a minimum dexterity of 6. For details of the effects of
-                  intelligence an spell use, see <emph rend="bold">CHARACTER ABILITIES</emph>. A
-                  magic-user with intelligence of 16 or more also gains the benefit of adding 10% to
-                  experience points awarded to him or her by the Dungeon Master.</p>
-               <p>Magic-users draw upon arcane powers in order to exercise their profession. While
-                  they have mighty spells of offensive, defensive, and informational nature,
-                  magic-users are very weak in combat. They have but four-sided dice (d4) to
-                  determine how many hit points of damage they can withstand, and magic-users have
-                  the least favorable table and progression as regards missile and melee combat.
-                  Furthermore, they can wear no armor and have few weapons they can use, for martial
-                  training is so foreign to magic-use as to make the two almost mutually exclusive.
-                  Magic-users can be of any alignment (explained hereafter). </p>
-               <p>When a magic-user begins his or her profession, the character is usually assumed
-                  to possess a strange tome in which he or she has scribed the formulae for some of
-                  the spells known to the character. This spell book, and each book later added (as
-                  the magic-user advances in levels of ability, a book of spells for each higher
-                  level of spells which become usable will have to have been prepared through study
-                  and research), must be maintained by the magic-user. He or she must memorize and
-                  prepare for the use of each spell, and its casting makes it necessary to reabsorb
-                  the incantation by consulting the proper book of spells before it can again be
-                  cast. (See <emph rend="bold">CHARACTER SPELLS</emph> for more details.) As with
-                  a11 other types of spells, those of magic-users must be spoken or read aloud. </p>
-               <p>There are many powerful items of magic which only this class of character can
-                  employ. Most magic scrolls, wands, staves, and many of the miscellaneous items of
-                  magic are usable only by this class. Thus, while magic-users are not strong in
-                  combat with weapons, they are possibly the most fearsome of all character classes
-                  when high levels of ability are finally attained. Survival to that point can be a
-                  problem, however, as low-level magic-users are quite weak. </p>
-               <p>When a magic-user attains 11th level (Wizard) or higher, he or she may enchant
-                  items or scribe magic scrolls. This process requires the undivided attention of
-                  the magic-user for quite long periods of time - weeks to months - and it is also
-                  costly. As the Dungeon Master is carefully instructed to keep exact record of game
-                  time spent in such activity, the magic-user will effectively remove himself or
-                  herself from a number of adventures while enchanting items or inscribing scrolls
-                  of magic spells. As this relative inactivity means that the character will not get
-                  experience points and treasure (monetary or magical) gained from adventures which
-                  take place during the inactive period, it is not usual for a Wizard to manufacture
-                  many items or scrolls. However, as occasional enchantment of items or penning of
-                  magic scrolls will take place, your referee has complete information on the
-                  process, including probabilities, time required, materials needed, and costs. </p>
-               <p>It is possible for a magic-user of 12th or higher level to construct a stronghold
-                  and clear the countryside in a 10 or 20 mile radius of all monsters, thus ruling
-                  an area much as a noble. If this is accomplished, a revenue of 5 silver pieces per
-                  inhabitant per month is generated in the territory ruled. </p>
-               <fs type="table">
-                  <f name="row">
-                     <fs>
-                        <f name="col"> Experience Points </f>
-                        <f name="col"> Experience Level </f>
-                        <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
-                        <f name="col"> Level Title </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 0 - 2,500 </f>
-                        <f name="col"> 1 </f>
-                        <f name="col"> 1 </f>
-                        <f name="col"> Prestigidator </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 2,501 - 5,000 </f>
-                        <f name="col"> 2 </f>
-                        <f name="col"> 2 </f>
-                        <f name="col"> Evoker </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 5,000 - 10,000 </f>
-                        <f name="col"> 3 </f>
-                        <f name="col"> 3 </f>
-                        <f name="col"> Conjurer </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 10,001 - 22,500 </f>
-                        <f name="col"> 4 </f>
-                        <f name="col"> 4 </f>
-                        <f name="col"> Theurgist </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 22,501 - 40,000 </f>
-                        <f name="col"> 5 </f>
-                        <f name="col"> 5 </f>
-                        <f name="col"> Thaumaturgist </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 40,001 - 60,000 </f>
-                        <f name="col"> 6 </f>
-                        <f name="col"> 6 </f>
-                        <f name="col"> Magician </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 60,001 - 90,000 </f>
-                        <f name="col"> 7 </f>
-                        <f name="col"> 7 </f>
-                        <f name="col"> Enchanter </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 90,001 - 135,000 </f>
-                        <f name="col"> 8 </f>
-                        <f name="col"> 8 </f>
-                        <f name="col"> Warlock </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 135,001 - 250,000 </f>
-                        <f name="col"> 9 </f>
-                        <f name="col"> 9 </f>
-                        <f name="col"> Sorcerer </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 250,001 - 375,000 </f>
-                        <f name="col"> 10 </f>
-                        <f name="col"> 10 </f>
-                        <f name="col"> Necromancer </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 375,001 - 750,000 </f>
-                        <f name="col"> 11 </f>
-                        <f name="col"> 11 </f>
-                        <f name="col"> Wizard </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 750,001 - 1,125,000 </f>
-                        <f name="col"> 12 </f>
-                        <f name="col"> 11 +1 </f>
-                        <f name="col"> Wizard (12th level) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 1,125,001 - 1,500,000 </f>
-                        <f name="col"> 13 </f>
-                        <f name="col"> 11 + 2 </f>
-                        <f name="col"> Wizard (13th level) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 1,500,001 - 1,875,000 </f>
-                        <f name="col"> 14 </f>
-                        <f name="col"> 11 + 3 </f>
-                        <f name="col"> Wizard (14th level) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 1,875,001 - 2,250,000 </f>
-                        <f name="col"> 15 </f>
-                        <f name="col"> 11 + 4 </f>
-                        <f name="col"> Wizard (15th level) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 2,250,001 - 2,625,000 </f>
-                        <f name="col"> 16 </f>
-                        <f name="col"> 11 + 5 </f>
-                        <f name="col"> Wizard (16th level, or Mage) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 2,625,001 - 3,000,000 </f>
-                        <f name="col"> 17 </f>
-                        <f name="col"> 11 + 6 </f>
-                        <f name="col"> Wizard (17th level) </f>
-                     </fs>
-                  </f>
-                  <f name="row">
-                     <fs>
-                        <f name="col"> 3,000,001 - 3,375,000 </f>
-                        <f name="col"> 18 </f>
-                        <f name="col"> 11 + 7 </f>
-                        <f name="col"> Wizard (18th level or Arch-Mage) </f>
-                     </fs>
-                  </f>
-               </fs>
-            </div>
-
             <div n="cleric">
                <label>
                   <emph rend="bold">The Cleric</emph>
@@ -2191,7 +1986,539 @@
                <p>325,000 experience points per level for each additional level above the12th</p>
                <p>Rangers gain 2 h.p. per level after the 10th.</p>
             </div>
-
+            <div n="magic-user">
+               <label>The Magic-user</label>
+               <p>It is absolutely essential to have high intelligence for a character who is a
+                  magic-user - especially if a broad selection of spells is to be had, as well as
+                  the use of the highest level spells. A magic-user must have an intelligence of no
+                  less than 9 and a minimum dexterity of 6. For details of the effects of
+                  intelligence an spell use, see <emph rend="bold">CHARACTER ABILITIES</emph>. A
+                  magic-user with intelligence of 16 or more also gains the benefit of adding 10% to
+                  experience points awarded to him or her by the Dungeon Master.</p>
+               <p>Magic-users draw upon arcane powers in order to exercise their profession. While
+                  they have mighty spells of offensive, defensive, and informational nature,
+                  magic-users are very weak in combat. They have but four-sided dice (d4) to
+                  determine how many hit points of damage they can withstand, and magic-users have
+                  the least favorable table and progression as regards missile and melee combat.
+                  Furthermore, they can wear no armor and have few weapons they can use, for martial
+                  training is so foreign to magic-use as to make the two almost mutually exclusive.
+                  Magic-users can be of any alignment (explained hereafter). </p>
+               <p>When a magic-user begins his or her profession, the character is usually assumed
+                  to possess a strange tome in which he or she has scribed the formulae for some of
+                  the spells known to the character. This spell book, and each book later added (as
+                  the magic-user advances in levels of ability, a book of spells for each higher
+                  level of spells which become usable will have to have been prepared through study
+                  and research), must be maintained by the magic-user. He or she must memorize and
+                  prepare for the use of each spell, and its casting makes it necessary to reabsorb
+                  the incantation by consulting the proper book of spells before it can again be
+                  cast. (See <emph rend="bold">CHARACTER SPELLS</emph> for more details.) As with
+                  a11 other types of spells, those of magic-users must be spoken or read aloud. </p>
+               <p>There are many powerful items of magic which only this class of character can
+                  employ. Most magic scrolls, wands, staves, and many of the miscellaneous items of
+                  magic are usable only by this class. Thus, while magic-users are not strong in
+                  combat with weapons, they are possibly the most fearsome of all character classes
+                  when high levels of ability are finally attained. Survival to that point can be a
+                  problem, however, as low-level magic-users are quite weak. </p>
+               <p>When a magic-user attains 11th level (Wizard) or higher, he or she may enchant
+                  items or scribe magic scrolls. This process requires the undivided attention of
+                  the magic-user for quite long periods of time - weeks to months - and it is also
+                  costly. As the Dungeon Master is carefully instructed to keep exact record of game
+                  time spent in such activity, the magic-user will effectively remove himself or
+                  herself from a number of adventures while enchanting items or inscribing scrolls
+                  of magic spells. As this relative inactivity means that the character will not get
+                  experience points and treasure (monetary or magical) gained from adventures which
+                  take place during the inactive period, it is not usual for a Wizard to manufacture
+                  many items or scrolls. However, as occasional enchantment of items or penning of
+                  magic scrolls will take place, your referee has complete information on the
+                  process, including probabilities, time required, materials needed, and costs. </p>
+               <p>It is possible for a magic-user of 12th or higher level to construct a stronghold
+                  and clear the countryside in a 10 or 20 mile radius of all monsters, thus ruling
+                  an area much as a noble. If this is accomplished, a revenue of 5 silver pieces per
+                  inhabitant per month is generated in the territory ruled. </p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Experience Points </f>
+                        <f name="col"> Experience Level </f>
+                        <f name="col"> 4-Sided Dice for Accumulated Hit Points </f>
+                        <f name="col"> Level Title </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 0 - 2,500 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> Prestigidator </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,501 - 5,000 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> Evoker </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5,000 - 10,000 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> Conjurer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10,001 - 22,500 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> Theurgist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 22,501 - 40,000 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> Thaumaturgist </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 40,001 - 60,000 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> Magician </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 60,001 - 90,000 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> Enchanter </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 90,001 - 135,000 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> Warlock </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 135,001 - 250,000 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> Sorcerer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 250,001 - 375,000 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> Necromancer </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 375,001 - 750,000 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> Wizard </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 750,001 - 1,125,000 </f>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 11 +1 </f>
+                        <f name="col"> Wizard (12th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,125,001 - 1,500,000 </f>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 11 + 2 </f>
+                        <f name="col"> Wizard (13th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,500,001 - 1,875,000 </f>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 11 + 3 </f>
+                        <f name="col"> Wizard (14th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1,875,001 - 2,250,000 </f>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 11 + 4 </f>
+                        <f name="col"> Wizard (15th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,250,001 - 2,625,000 </f>
+                        <f name="col"> 16 </f>
+                        <f name="col"> 11 + 5 </f>
+                        <f name="col"> Wizard (16th level, or Mage) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2,625,001 - 3,000,000 </f>
+                        <f name="col"> 17 </f>
+                        <f name="col"> 11 + 6 </f>
+                        <f name="col"> Wizard (17th level) </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3,000,001 - 3,375,000 </f>
+                        <f name="col"> 18 </f>
+                        <f name="col"> 11 + 7 </f>
+                        <f name="col"> Wizard (18th level or Arch-Mage) </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p>375,000 experience points per level for each additional level beyond the 18th</p>
+               <p>Magic-Users gain 1 h.p. per level after the 11th</p>
+               <p><emph rend="bold">SPELLS USABLE BY CLASS AND LEVEL - MAGIC-USERS</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Magic-Users Level </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 7 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 1 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 11 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 12 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 13 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> - </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 14 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 1 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 15 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 16 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 17 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 18 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 19 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 2 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 20 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                        <f name="col"> 3 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 21 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> 3 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 22 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 4 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 23 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 24 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> 5 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 25 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> 26 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 7 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                        <f name="col"> 6 </f>
+                     </fs>
+                  </f>
+               </fs>
+            </div>
             <div n="illusionist">
                <label>
                   <emph rend="bold">The Illusionist</emph>
