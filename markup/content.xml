@@ -2485,7 +2485,7 @@
                   stocks. </p>
             </div>
 
-            <div n="racetable">
+            <div n="preftable">
                <label>
                   <emph rend="bold">Racial Preferences</emph>
                </label>
@@ -2618,6 +2618,450 @@
                   <item>
                      <emph rend="bold">H:</emph> H tokens a strong <emph rend="italics"
                         >hatred</emph> for the race in question. </item>
+               </list>
+            </div>
+            
+            <div n="racetable">
+               <label>
+                  <emph rend="bold">Character Race Tables</emph>
+               </label>
+               
+               <p><emph rend="bold">i: CHARACTER CLASS LIMITATIONS</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Class </f>
+                        <f name="col"> Dwarven </f>
+                        <f name="col"> Elven </f>
+                        <f name="col"> Gnome </f>
+                        <f name="col"> Half-Elven </f>
+                        <f name="col"> Halfling </f>
+                        <f name="col"> Half-Orc </f>
+                        <f name="col"> Human </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Cleric (A)* </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Druid (N) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Fighter (A) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Paladin (LG) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Ranger (G) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Magic-User (A) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Illusionist (A) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Thief (N to E) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Assassin (E) </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Monk (L) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> yes </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p><emph rend="italtics">Character Class names are shown in capital letters if the class is major, sub-classes are shown with the first letter capitalized only. The letter or letters 
+                     appearing after each class indicate the alignment (q.v.) possibilities of each character class: <emph rend="bold">(A)</emph> means any, <emph rend="bold">(N)</emph> means neutral only, <emph rend="bold">(LG)</emph> means lawful 
+                     good only, <emph rend="bold">(G)</emph> means good only, <emph rend="bold">(N to E)</emph> means any neutral to any evil alignment, <emph rend="bold">(E)</emph> means evil only, and <emph rend="bold">(L)</emph> means lawful only. <emph rend="bold">(A)*</emph> a cleric cannot be 
+                  true neutral unless of the druid subclass.</emph> </p>
+               
+               <p><emph rend="bold">ii: CLASS LEVEL LIMITATIONS</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Class </f>
+                        <f name="col"> Dwarven </f>
+                        <f name="col"> Elven </f>
+                        <f name="col"> Gnome </f>
+                        <f name="col"> Half-Elven </f>
+                        <f name="col"> Halfling </f>
+                        <f name="col"> Half-Orc </f>
+                        <f name="col"> Human </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Cleric </f>
+                        <f name="col"> (8) </f>
+                        <f name="col"> (7) </f>
+                        <f name="col"> (7) </f>
+                        <f name="col"> 5 </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 4 </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Druid </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                        <f name="col"> (6) </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Fighter </f>
+                        <f name="col"> 9' </f>
+                        <f name="col"> 7" </f>
+                        <f name="col"> 6"' </f>
+                        <f name="col"> 8"" </f>
+                        <f name="col"> 6""' </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Paladin </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Ranger </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 8"" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Magic-User </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 11""" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 8"""' </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Illusionist </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> 7"""" </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Thief </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                        <f name="col"> 8""""' </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Assassin </f>
+                        <f name="col"> 9 </f>
+                        <f name="col"> 10 </f>
+                        <f name="col"> 8 </f>
+                        <f name="col"> 11 </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Monk </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> no </f>
+                        <f name="col"> U </f>
+                     </fs>
+                  </f>
+               </fs>
+               <p><emph rend="italtics">' - Dwarven fighters with less than 17 strength are limited to 7th level; those with 17 strength are limited to 8th level.</emph></p>
+               <p><emph rend="italtics">" - Elven fighters with less than 17 strength are limited to 5th level; those with 17 strength are limited to 6th level.</emph></p>
+               <p><emph rend="italtics">"' - Gnome fighters of less than 18 strength are limited to 5th level.</emph></p>
+               <p><emph rend="italtics">"" - Half-elven fighters of less than 17 strength are limited to 6th level; those of 17 strength are limited to 7th level.</emph></p>
+               <p><emph rend="italtics">""' - Halfling fighters of hairfeet sub-race, as well as all other types of sub-races with strength of under 17, are limited to 4th level. Tallfellows of 17 strength and 
+                     Stouts of I8 strength can work up to 5th level. Tallfellows that somehow obtain 18 strength can work up to 6th level.</emph></p>
+               <p><emph rend="italtics">""" - Elven magic-users with intelligence of less than 17 are limited to 9th level; those with intelligence of 17 are limited to 10th level.</emph></p>
+               <p><emph rend="italtics">"""' - Half-elven magic-users with intelligence of less than 17 are limited to 6th level; those with intelligence of 17 are limited to 7th level.</emph></p>
+               <p><emph rend="italtics">"""" - Gnome illusionists with intelligence or dexterity under 17 are limited to 5th level; those with both intelligence and dexterity of 17 are limited to 6th level.</emph></p>
+               <p><emph rend="italtics">""""' - Half-Orc thieves with dexterity of less than 17 are limited to 6th level; those with dexterity of 17 are limited to 7th level.</emph></p>
+               
+               <p><emph rend="bold">Notes Regarding Character Race Table ii:</emph></p>
+               <list type="unordered">
+                  <item>
+                     <emph rend="italics">Numbers in Parentheses ()</emph>  indicate that this class exists only as non-player 
+                     characters in the race in question.</item>
+                  <item>
+                     <emph rend="italics">Numbers</emph> - not in parentheses -  indicate the maximum level attainable 
+                     by a character of the race in question.</item>
+                  <item>
+                     <emph rend="italics">U</emph> appearing in a race column indicates that a character of the race in 
+                     question has no limitation as to how high the character can go with regard 
+                     to level in the appropriate class</item>
+               </list>
+               
+               <p><emph rend="bold">iii: ABILITY SCORE MINIMUMS &amp; MAXIMUMS</emph></p>
+               <fs type="table">
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Character Ability Scores </f>
+                        <f name="col"> Dwarven M </f>
+                        <f name="col"> Dwarven F </f>
+                        <f name="col"> Elven M </f>
+                        <f name="col"> Elven F </f>
+                        <f name="col"> Gnome M </f>
+                        <f name="col"> Gnome F </f>
+                        <f name="col"> Half-Elven M </f>
+                        <f name="col"> Half-Elven F </f>
+                        <f name="col"> Halfling M </f>
+                        <f name="col"> Halfling F </f>
+                        <f name="col"> Half-Orc M </f>
+                        <f name="col"> Half-Orc F </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Strength </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/17 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/15 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 6/17 </f>
+                        <f name="col"> 6/14 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Intelligence </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 7/18 </f>
+                        <f name="col"> 7/18 </f>
+                        <f name="col"> 4/18 </f>
+                        <f name="col"> 4/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Wisdom </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/14 </f>
+                        <f name="col"> 3/14 </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Dexterity </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 7/19 </f>
+                        <f name="col"> 7/19 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 3/17 </f>
+                        <f name="col"> 3/17 </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Constitution </f>
+                        <f name="col"> 12/19 </f>
+                        <f name="col"> 12/19 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 6/18 </f>
+                        <f name="col"> 10/19 </f>
+                        <f name="col"> 10/19 </f>
+                        <f name="col"> 13/19 </f>
+                        <f name="col"> 13/19 </f>
+                     </fs> 
+                  </f>
+                  <f name="row">
+                     <fs>
+                        <f name="col"> Charisma </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 3/16 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 8/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/18 </f>
+                        <f name="col"> 3/12 </f>
+                        <f name="col"> 3/12 </f>
+                     </fs> 
+                  </f>
+               </fs>
+               <p><emph rend="bold">Notes Regarding Character Race Table iii:</emph></p>
+               <list type="unordered">
+                  <item>
+                     <emph rend="italics">Minimum Scores</emph> indicate the lowest possible roll for consideration of a 
+                        character to be of the racial type indicated. Scores below the minimum 
+                        indicated are not allowable, so any character with less than the minimum 
+                        shown can not be of the appropriate race.</item>
+                  <item>
+                     <emph rend="italics">Maximum Scores</emph> include racial penalties and bonuses; thus, some races 
+                        can exceed the 18 total possible in the initial generation of abilities with 
+                        three six-sided dice. Penalties and bonuses for race are taken before 
+                        adjusting for maximum score. </item>
+                  <item>
+                     <emph rend="italics">The Slash (/)</emph> separates the minimums and maximums possible.</item>
                </list>
             </div>
          </div>
