@@ -38,6 +38,28 @@
          <div n="index">
             <div n="history" resp="#wdg">
                <figure type="graphic">
+                        
+               <label>About AD&amp;D</label>
+
+            <p>While the modern zeitgeist surrounding surrounding Dungeons &amp; Dragons is inextricably linked to its
+               most recent 5th edition, our project looks at its earliest* inception in Advanced Dungeons &amp; Dragons.
+            </p>
+            <p>Functionally, this site applies tooltips which give helpful context as you browse and allow you to
+               quickly acess the PDF version of the handbook by clicking on them.</p>
+            <p>This also has the added benefit of allowing some interesting analysis of the text, and of course enabling
+               would be players to more quickly build characters.</p>
+            <p>And mind you, increasing the accessibility of this game is no joke, this game was at the forefront of RPG
+               design and culture for its time. This definetly shows up in the game's rules, which can be very
+               convoluted and arbitrary at points. One such point is with races and the restrictions it places on player
+               choice. Those unfamiliar with old-school RPGs might be surprised by races limiting the most impactful
+               choice one could make in D&amp;D, but
+               along side other constraints surrounding character creation it was simply how the game was built. For
+               those
+               unititiated with role playing games (RPGs), nowadays most systems encourage player creativity and
+               expression, and telling a player no they may not use magic because of their character's dwarven lineage
+               is discouraged.
+            </p>
+            <p>*Earliest in that it is the earliest complete edition that most resembles today's TTRPGs.</p>
                   <graphic url="content/essay.png"/>
                </figure>
                <label>About The Project (literary version)</label>
